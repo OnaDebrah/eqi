@@ -1,6 +1,7 @@
 """Small dense reference optimizers; not an execution engine."""
 import numpy as np
 from scipy.optimize import minimize
+from ..errors import SolverError
 from .markowitz import _inputs
 
 def allocate(mu,cov,previous,gamma=1.,radius=0.,cost=0.,turnover=2.):
@@ -13,5 +14,5 @@ def allocate(mu,cov,previous,gamma=1.,radius=0.,cost=0.,turnover=2.):
     def slack(z):
         w,u=z[:n],z[n:]; return np.r_[u-w+p,u+w-p,turnover-u.sum()]
     r=minimize(obj,np.r_[p,np.zeros(n)],jac=jac,bounds=[(0,1)]*n+[(0,2)]*n,constraints=[{'type':'eq','fun':lambda z:z[:n].sum()-1},{'type':'ineq','fun':slack}],method='SLSQP',options={'ftol':1e-12,'maxiter':500})
-    if not r.success or min(slack(r.x)) < -1e-7 or abs(r.x[:n].sum()-1)>1e-7: raise RuntimeError(r.message)
+    if not r.success or min(slack(r.x)) < -1e-7 or abs(r.x[:n].sum()-1)>1e-7: raise SolverError(r.message)
     return r.x[:n]

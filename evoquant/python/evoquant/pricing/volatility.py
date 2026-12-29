@@ -9,6 +9,7 @@ import numpy as np
 from scipy.special import ndtr
 from scipy.stats import poisson
 from scipy.optimize import brentq
+from ..errors import NumericalError
 
 
 def garch_filter(residuals, omega: float, alpha: float, beta: float, h0: float):
@@ -25,7 +26,7 @@ def garch_filter(residuals, omega: float, alpha: float, beta: float, h0: float):
     for t, x in enumerate(e):
         h[t+1] = omega + alpha*x*x + beta*h[t]
     if not np.all(np.isfinite(h)):
-        raise FloatingPointError('variance overflow')
+        raise NumericalError('variance overflow')
     return h
 
 

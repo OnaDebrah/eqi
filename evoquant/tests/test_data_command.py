@@ -65,6 +65,16 @@ class CommandTests(unittest.TestCase):
         self.assertEqual([b["t"][:10] for b in record["payload"]["bars"]], DAYS[:3])      # stops at the book's last day
         self.assertEqual(record["payload"]["bars"][0]["Adj Close"], 8.0)
 
+    def test_the_log_file_records_failures_and_successes(self):
+        self.write("AAA"); record = self.dir / "downloads.log"
+        self.assertEqual(self.small("--log", str(record))[0], "Failed: small")
+        self.write("BBB"); get_data.prices.__defaults__[0].clear()
+        self.assertIsNone(self.small("--log", str(record))[0])
+        text = record.read_text()
+        self.assertIn("ERROR   evoquant.get_data: set small failed", text)
+        self.assertIn("INFO    evoquant.get_data: set small saved", text)
+        self.assertEqual(self.small("--log", str(self.dir / "no/such/folder.log"))[0], 2)
+
     def test_nothing_is_saved_when_one_ticker_fails(self):
         self.write("AAA")
         code, text = self.small()

@@ -1,4 +1,4 @@
-# evstrats
+# eqi
 
 The code for the book ***The Evolution of Quantitative Investing*** by Onassis Debrah: the
 EvoQuant library, in Python and C++, and the experiments behind the chapters.
@@ -43,6 +43,36 @@ price(100, 105, 0.20, 0.5, 0.03)   # call: spot, strike, volatility, years, rate
 | `solutions/solutions.pdf` | worked solutions to the exercises in all three volumes |
 | `scripts/recorded_charts.py` | draws ten of the book's charts, as LaTeX, from the recorded results |
 
+### Errors
+
+Bad arguments raise `ValueError`. The library's own errors are in `evoquant.errors`:
+
+| Error | Raised when | Also caught by |
+|---|---|---|
+| `InputError` | data passed to a checked solver is missing or unusable | `ValueError` |
+| `SolverError` | a solver fails | `RuntimeError` |
+| `ConvergenceError` | a solver stops before its tolerance; a kind of `SolverError` | `RuntimeError` |
+| `NumericalError` | a result overflows or is not finite | `FloatingPointError` |
+| `ProviderError` | a download fails | `RuntimeError` |
+
+`except EvoQuantError` catches all five, but not a plain `ValueError`.
+
+For your own data, use the portfolio solvers in `evoquant.strategies.checked`: `robust_weights`,
+`erc_weights`, `inverse_vol` and `scenario_weights`. They raise an error when a value is missing or
+the answer is not close enough to the best one. The functions of the same name in `robust` and
+`risk_parity` do not; they are kept unchanged because the recorded market tests depend on them.
+
+### Logging
+
+The library logs nothing until you ask. API keys are never logged.
+
+```python
+from evoquant.logs import enable_logging
+
+enable_logging()                               # on the screen
+enable_logging("DEBUG", file="evoquant.log")   # more detail, added to a file
+```
+
 ## Get market data
 
 ```bash
@@ -58,6 +88,8 @@ Yahoo Finance is the default source. For the price sets you can choose another:
 python datasets/scripts/get_data.py etfs --provider alpaca
 python datasets/scripts/get_data.py etfs --provider csv --from my_prices/
 ```
+
+Add `--log downloads.log` to keep a dated record of what was downloaded and what failed.
 
 - **Alpaca** needs keys, and its history starts in 2016, too late for some of the studies.
 - **csv** accepts files from any provider: one `SYMBOL.csv` per ticker with the columns `Date`,

@@ -6,6 +6,7 @@ are currency per unit underlying. Trinomial groups two CRR half steps.
 from dataclasses import dataclass
 from collections.abc import Iterable
 import numpy as np
+from ..errors import NumericalError
 
 @dataclass(frozen=True)
 class LatticeResult:
@@ -87,5 +88,5 @@ def lattice_price(spot: float,strike: float,volatility: float,maturity: float,
                 boundary.append((i,i*dt,float(exercised.min()),float(exercised.max()),int(active.sum())))
             value=np.maximum(intrinsic,continuation)
         else:value=continuation
-    if not np.isfinite(value[0]):raise FloatingPointError("nonfinite lattice value")
+    if not np.isfinite(value[0]):raise NumericalError("nonfinite lattice value")
     return LatticeResult(float(value[0]),tuple(reversed(boundary)))

@@ -8,6 +8,7 @@
 Prices come from Yahoo Finance unless you choose another source:
 
     --provider alpaca              Alpaca (keys in .env; history starts in 2016)
+    --log FILE                     add a dated record of the downloads to FILE
     --provider csv --from FOLDER   your own files, FOLDER/SYMBOL.csv, with the columns
                                    Date, Open, High, Low, Close, Adj Close, Volume
 
@@ -21,6 +22,7 @@ import argparse
 import csv
 import hashlib
 import json
+import logging
 import math
 import os
 import shutil
@@ -37,6 +39,9 @@ RAW, PRIVATE, EXPERIMENTS = ROOT / "datasets/raw", ROOT / "datasets/private", RO
 sys.path.insert(0, str(ROOT / "evoquant/python"))
 from evoquant.data.providers import (AlpacaMarketDataClient, FREDClient, ProviderError,  # noqa: E402
                                      YahooFinanceClient)
+from evoquant.logs import disable_logging, enable_logging  # noqa: E402
+
+log = logging.getLogger("evoquant.get_data")
 
 BOOK_END = "2026-12-11"
 FIELDS = ("Open", "High", "Low", "Close", "Adj Close", "Volume")
@@ -146,6 +151,8 @@ def prices(symbol: str, args, cache={}) -> list[dict]:
 def describe(symbol: str, rows: list[dict], end: str) -> str:
     last = rows[-1]["t"][:10]
     late = date.fromisoformat(min(end, date.today().isoformat())) - date.fromisoformat(last) > timedelta(days=7)
+    if late:
+        log.warning("%s ends early, on %s", symbol, last)
     return f"  {symbol:<6} {len(rows):>6} days  {rows[0]['t'][:10]} to {last}" + ("  WARNING: ends early" if late else "")
 
 
@@ -213,10 +220,11 @@ def get_own(symbols: list[str], args) -> None:
         try:
             rows = prices(symbol, args)
         except ProviderError as error:
-            failed.append(str(error)); continue
+            log.error("%s failed: %s", symbol, error); failed.append(str(error)); continue
         with (out / f"{symbol}.csv").open("w", newline="") as handle:
             writer = csv.writer(handle); writer.writerow(["Date", *FIELDS])
             writer.writerows([r["t"][:10], *(r.get(c) for c in FIELDS)] for r in rows)
+        log.info("%s saved: %d days", symbol, len(rows))
         print(describe(symbol, rows, args.end) + f"  -> {(out / symbol).relative_to(ROOT)}.csv")
     if failed:
         raise SystemExit("Not saved:\n  " + "\n  ".join(failed))
@@ -302,6 +310,7 @@ def main() -> None:
     parser.add_argument("--start", default="1900-01-01", help="first day, YYYY-MM-DD")
     parser.add_argument("--end", help=f"last day; {BOOK_END} for the book's sets, today for your own tickers")
     parser.add_argument("--force", action="store_true", help="replace a set you already have")
+    parser.add_argument("--log", metavar="FILE", help="add a dated record of the downloads to FILE")
     args = parser.parse_args()
     own = args.what[0] == "prices"
     args.end = args.end or (date.today().isoformat() if own else BOOK_END)
@@ -315,9 +324,25 @@ def main() -> None:
     load_env()
     if args.what == ["list"]:
         return show()
+    if own and len(args.what) == 1:
+        parser.error("name at least one ticker, for example: prices MSFT")
+    if not args.log:
+        return get_all(parser, args, own)
+    try:
+        enable_logging("INFO", args.log)
+    except OSError as error:
+        parser.error(f"cannot write the log file: {error}")
+    try:
+        get_all(parser, args, own)
+    except Exception:
+        log.exception("stopped by an unexpected error")
+        raise
+    finally:
+        disable_logging()
+
+
+def get_all(parser, args, own: bool) -> None:
     if own:
-        if len(args.what) == 1:
-            parser.error("name at least one ticker, for example: prices MSFT")
         return get_own(args.what[1:], args)
     names = NO_KEY if args.what == ["all"] else args.what
     unknown = [n for n in names if n not in PRICE_SETS and n not in OTHER_SETS]
@@ -328,9 +353,12 @@ def main() -> None:
         print(name)
         try:
             get_price_set(name, args) if name in PRICE_SETS else get_other(name, args)
+            log.info("set %s saved", name)
         except AlreadyHere as note:
+            log.info("set %s skipped: %s", name, note)
             print(f"  {note}")
         except (ProviderError, subprocess.CalledProcessError) as error:
+            log.error("set %s failed: %s", name, error)
             print(f"  FAILED: {error}"); failed.append(name)
     if failed:
         raise SystemExit("Failed: " + ", ".join(failed))
