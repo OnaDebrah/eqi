@@ -1,0 +1,33 @@
+# Keys
+.env
+.env.*
+!.env.example
+
+# Downloaded and derived market data: never commit
+datasets/raw/*
+!datasets/raw/french-vol1-20261228T042314Z/
+datasets/raw/french-vol1-20261228T042314Z/*
+!datasets/raw/french-vol1-20261228T042314Z/manifest.json
+datasets/private/
+research/experiments/ch11/ecb_fx.csv
+research/experiments/ch11/forecasts.csv
+research/experiments/ch15/monthly.csv
+research/experiments/ch43/alfred_pit_revisions.csv
+research/experiments/ch64/event_illustration/event_paths.csv
+research/experiments/ch69/market_monthly_returns.csv
+
+# Figures and tables redrawn by the experiments
+research/experiments/**/*.pdf
+research/experiments/**/*.png
+research/experiments/**/*.tex
+
+# Build output
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
