@@ -1,6 +1,7 @@
 """Educational adaptive integration and one-dimensional diffusion solvers."""
 import numpy as np
 from scipy.linalg import solve_banded
+from .errors import ConvergenceError
 from .numerical import integrate
 
 def adaptive_rk4(f, y0, t0, t1, atol=1e-8, rtol=1e-6):
@@ -10,7 +11,7 @@ def adaptive_rk4(f, y0, t0, t1, atol=1e-8, rtol=1e-6):
     if not np.isfinite(y).all(): raise ValueError('invalid initial state')
     for _ in range(100000):
         end=min(t+h,t1); h=end-t
-        if h<=0: raise RuntimeError('step underflow')
+        if h<=0: raise ConvergenceError('step underflow')
         coarse=integrate(f,y,t,end,1); fine=integrate(f,y,t,end,2)
         err=np.max(np.abs(fine-coarse)/15/(atol+rtol*np.maximum(np.abs(y),np.abs(fine))))
         if err<=1:
@@ -18,7 +19,7 @@ def adaptive_rk4(f, y0, t0, t1, atol=1e-8, rtol=1e-6):
             if t==t1: return y,accepted,rejected
         else: rejected+=1
         h*=np.clip(.9*max(err,1e-16)**(-.2),.2,5.)
-    raise RuntimeError('step limit')
+    raise ConvergenceError('step limit')
 
 def diffusion(initial,n,steps,T,theta=.5,kappa=1.,left=lambda t:0.,right=lambda t:0.,source=lambda x,t:0.):
     if not isinstance(n,int) or not isinstance(steps,int) or n<2 or steps<1 or not np.isfinite([T,theta,kappa]).all() or T<=0 or kappa<=0 or not 0<=theta<=1:

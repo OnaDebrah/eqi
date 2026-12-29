@@ -1,5 +1,6 @@
 """Educational dense linear algebra kernels; float64, real inputs."""
 import numpy as np
+from .errors import ConvergenceError
 
 
 def cholesky(a):
@@ -56,4 +57,4 @@ def cg(a,b,tol=1e-10,maxiter=None):
         ap=a@p; alpha=rr/(p@ap); x+=alpha*p; r-=alpha*ap
         new=r@r; p=r+(new/rr)*p; rr=new
     if np.linalg.norm(b-a@x)<=target: return x,limit
-    raise RuntimeError('CG did not converge')
+    raise ConvergenceError('CG did not converge')

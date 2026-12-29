@@ -1,5 +1,6 @@
 """Reference mean-variance optimization; returns and covariance use matching periods."""
 import numpy as np
+from ..errors import SolverError
 
 
 def _inputs(mu, cov):
@@ -51,5 +52,5 @@ def long_only_minimum_variance(cov):
                    bounds=[(0.,1.)]*n, constraints=[{'type':'eq','fun':lambda w:w.sum()-1,'jac':lambda w:np.ones(n)}],
                    method='SLSQP', options={'ftol':1e-12,'maxiter':1000})
     if not res.success or abs(res.x.sum()-1)>1e-8 or min(res.x)<-1e-8:
-        raise RuntimeError(res.message)
+        raise SolverError(res.message)
     return res.x

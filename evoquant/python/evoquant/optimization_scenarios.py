@@ -2,6 +2,7 @@
 from itertools import combinations
 import numpy as np
 from scipy.optimize import linprog
+from .errors import SolverError
 
 
 def tail_loss_weights(returns, level):
@@ -21,7 +22,7 @@ def tail_loss_weights(returns, level):
     result = linprog(cost, A_ub=excess, b_ub=np.zeros(n), A_eq=budget,
                      b_eq=[1.], bounds=bounds, method="highs")
     if not result.success:
-        raise RuntimeError(result.message)
+        raise SolverError(result.message)
     return result.x[:d], float(result.fun)
 
 

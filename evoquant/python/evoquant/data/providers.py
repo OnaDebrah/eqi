@@ -9,16 +9,19 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import datetime, timezone
+from http.client import HTTPException
 import json
+import logging
 import os
+import time
 from typing import Any, Mapping
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
+from ..errors import ProviderError
 
-class ProviderError(RuntimeError):
-    """Provider request or response failure with credentials redacted."""
+log = logging.getLogger(__name__)
 
 
 @dataclass(frozen=True)
@@ -73,6 +76,7 @@ class YahooFinanceClient:
             "auto_adjust": str(bool(auto_adjust)).lower(),
             "actions": str(bool(actions)).lower(),
         }
+        began = time.monotonic()
         try:
             frame = yf.Ticker(symbol).history(
                 period=use_period,
@@ -84,9 +88,12 @@ class YahooFinanceClient:
                 timeout=self.timeout,
             )
         except Exception as exc:
+            log.warning("Yahoo %s: request failed (%s)", symbol, type(exc).__name__)
             raise ProviderError(f"Yahoo history request failed: {type(exc).__name__}") from None
         if frame is None or frame.empty:   # Yahoo answers an unknown ticker with an empty table
+            log.warning("Yahoo %s: no prices returned", symbol)
             raise ProviderError(f"Yahoo returned no prices for {symbol!r}; check the ticker and the dates")
+        log.info("Yahoo %s: %d rows in %.1f s", symbol, len(frame), time.monotonic() - began)
         return RetrievedPayload(
             provider="yahoo_finance_yfinance",
             fetched_at=datetime.now(timezone.utc),
@@ -97,18 +104,24 @@ class YahooFinanceClient:
 
 def _read_json(url: str, headers: Mapping[str, str], timeout: float) -> Mapping[str, Any]:
     request = Request(url, headers=dict(headers), method="GET")
+    where = url.split("?")[0]   # never log the query string: FRED puts the key there
+    began = time.monotonic()
     try:
         with urlopen(request, timeout=timeout) as response:
             data = json.loads(response.read().decode("utf-8"))
     except HTTPError as exc:
         # Do not include the URL: some vendors permit credentials in query strings.
+        log.warning("%s: HTTP %s", where, exc.code)
         raise ProviderError(f"provider returned HTTP {exc.code}") from None
-    except (URLError, TimeoutError, OSError) as exc:
+    except (URLError, TimeoutError, OSError, HTTPException) as exc:
+        log.warning("%s: request failed (%s)", where, type(exc).__name__)
         raise ProviderError(f"provider request failed: {type(exc).__name__}") from None
     except (UnicodeDecodeError, json.JSONDecodeError):
+        log.warning("%s: the response is not JSON", where)
         raise ProviderError("provider returned invalid JSON") from None
     if not isinstance(data, dict):
         raise ProviderError("provider response must be a JSON object")
+    log.info("%s: answered in %.1f s", where, time.monotonic() - began)
     return data
 
 

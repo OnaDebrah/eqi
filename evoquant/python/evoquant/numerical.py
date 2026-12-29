@@ -1,5 +1,6 @@
 """Reference deterministic numerical methods."""
 import numpy as np
+from .errors import ConvergenceError
 
 def bisect(f,a,b,tol=1e-10):
     if not a<b or tol<=0: raise ValueError('invalid interval')
@@ -14,7 +15,7 @@ def bisect(f,a,b,tol=1e-10):
         if fm==0 or b-a<=tol or m==a or m==b: return m
         if np.sign(fm)==np.sign(fa): a,fa=m,fm
         else: b=m
-    raise RuntimeError('iteration limit')
+    raise ConvergenceError('iteration limit')
 
 def integrate(f,y0,t0,t1,n,method='rk4'):
     if not isinstance(n,int) or n<1 or t1<=t0 or method not in ('euler','midpoint','rk4'): raise ValueError('invalid grid or method')

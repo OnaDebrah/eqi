@@ -4,6 +4,7 @@ import numpy as np
 from numpy.typing import ArrayLike,NDArray
 from scipy.special import ndtr
 from scipy.linalg import solve_banded
+from ..errors import ConvergenceError
 
 def _inputs(spot,strike,volatility,maturity,rate,yield_rate):
     s=np.asarray(spot,dtype=float)
@@ -100,7 +101,7 @@ def implied_vol(spot: float,strike: float,premium: float,maturity: float,
         else:hi=mid
         if hi-lo<=vol_tolerance and abs(residual)<=price_tolerance:
             return IVResult(mid,iteration,residual,hi-lo)
-    raise RuntimeError("implied volatility did not satisfy both tolerances")
+    raise ConvergenceError("implied volatility did not satisfy both tolerances")
 
 def fd_call(spot: float,strike: float,volatility: float,maturity: float,
             rate: float=0.,yield_rate: float=0.,s_max: float=400.,

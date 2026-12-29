@@ -19,12 +19,15 @@ calibrated parameter is an estimate of a stable economic quantity. Numerical
 values returned by the fitting helpers are conditional on the supplied quotes
 and on the stated objective.
 """
+import logging
 from typing import NamedTuple
 
 import numpy as np
 from numpy.typing import ArrayLike, NDArray
 from scipy.optimize import brentq, least_squares, minimize
 from scipy.special import ndtr
+
+log = logging.getLogger(__name__)
 
 __all__ = [
     "BondRisk",
@@ -641,6 +644,8 @@ def cir_quasi_mle(paths: NDArray[np.float64], dt: float,
                            (np.log(1e-5), np.log(2.0)),
                            (np.log(1e-5), np.log(2.0))],
                    options={"maxiter": max_iter, "ftol": 1e-14, "gtol": 1e-10})
+    if not fit.success:
+        log.warning("maximum-likelihood fit did not converge: %s", fit.message)
     kappa, theta, sigma = np.exp(fit.x)
     return {"kappa": float(kappa), "theta": float(theta),
             "sigma": float(sigma), "success": bool(fit.success)}
