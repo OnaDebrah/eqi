@@ -1,0 +1,35 @@
+{
+  "experiment_id": "C65-AGENT-01",
+  "chapter": 65,
+  "title": "Equal-budget comparison of synthetic strategy-search controllers",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-11",
+  "execution_date": "2026-12-11",
+  "question": "Does a structured tool-using planner select better feasible candidates than random search or a greedy mutation controller under the same evaluator-call budget?",
+  "evidence_grade": "E3 synthetic methods illustration; not market evidence",
+  "data_source": "Generated objective and evaluation noise only; no market, personal, or proprietary data",
+  "design": {
+    "replications": 300,
+    "candidate_dimensions": 4,
+    "candidate_domain": "each coordinate in [0,1]",
+    "evaluation_budget_per_method_per_replication": 24,
+    "seed": 6501,
+    "constraints": ["risk coordinate x2 <= 0.55", "turnover coordinate x1 <= 0.65"],
+    "development_observation": "latent utility plus independent Normal(0,0.04^2) evaluator noise",
+    "locked_holdout": "noise-free known synthetic utility for the single development-selected candidate",
+    "methods": {
+      "random": "24 uniform candidates",
+      "greedy_mutation": "4 uniform initial candidates then 20 one-coordinate Gaussian mutations around the best development candidate",
+      "tool_planner": "4 uniform initial candidates, 4 fixed one-coordinate probes around the center, then 16 coordinate refinement proposals guided by the best feasible development result"
+    }
+  },
+  "primary_outcomes": ["mean selected latent holdout utility", "mean selected development score", "feasible proposal rate", "selected feasibility rate"],
+  "hypotheses": [
+    "H1: all methods select candidates with higher mean latent utility than the uniform-domain baseline due to screening and selection.",
+    "H2: the tool planner's feasibility-aware refinement improves selected latent utility relative to random search under equal evaluator calls.",
+    "H3: development-selected scores exceed selected latent utility on average because of evaluator noise and adaptive selection."
+  ],
+  "analysis_plan": "For each replication, run all three methods with an independent deterministic seed stream. Count every scored proposal toward the same budget. Select the highest development score among feasible candidates; if none is feasible, select the least-violating candidate and record failure. Summarize means, standard deviations, percentile intervals across replications, and paired method differences. Do not interpret utility as financial performance.",
+  "artifacts": ["run_agent_search.py", "results.json", "replications.csv", "figure.tex"]
+}

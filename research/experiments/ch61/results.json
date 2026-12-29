@@ -1,0 +1,374 @@
+{
+  "experiment_id": "C61-TEXT-01",
+  "status": "executed",
+  "replications": 20,
+  "training_days": 4000,
+  "test_days": 2000,
+  "metrics": {
+    "price_mse": {
+      "mean": 0.00010121488930603366,
+      "ci95": [
+        9.979441474403613e-05,
+        0.0001026353638680312
+      ]
+    },
+    "available_text_mse": {
+      "mean": 0.00010116477489318482,
+      "ci95": [
+        9.975968383594477e-05,
+        0.00010256986595042488
+      ]
+    },
+    "event_date_leak_mse": {
+      "mean": 0.00010107476788484416,
+      "ci95": [
+        9.967860755481892e-05,
+        0.0001024709282148694
+      ]
+    },
+    "delta_mse_available": {
+      "mean": 5.011441284884214e-08,
+      "ci95": [
+        -1.9507263372618097e-08,
+        1.1973608907030237e-07
+      ]
+    },
+    "delta_mse_event_date_leak": {
+      "mean": 1.4012142118950777e-07,
+      "ci95": [
+        6.30455156700551e-08,
+        2.1719732670896044e-07
+      ]
+    },
+    "r2_price": {
+      "mean": 0.017820639700644837,
+      "ci95": [
+        0.015797612631367267,
+        0.019843666769922406
+      ]
+    },
+    "r2_available_text": {
+      "mean": 0.018296594000951866,
+      "ci95": [
+        0.016088754097530803,
+        0.02050443390437293
+      ]
+    },
+    "r2_event_date_leak": {
+      "mean": 0.019164345221074852,
+      "ci95": [
+        0.01684118222750572,
+        0.021487508214643986
+      ]
+    },
+    "test_text_coverage": {
+      "mean": 0.8017749999999999,
+      "ci95": [
+        0.798225719413871,
+        0.8053242805861288
+      ]
+    }
+  },
+  "replication_metrics": [
+    {
+      "mse": {
+        "price": 0.00010460710204112878,
+        "available": 0.00010456865173600203,
+        "event_date_leak": 0.00010449794507002776
+      },
+      "delta_mse_available": 3.8450305126752735e-08,
+      "delta_mse_event_date_leak": 1.0915697110102946e-07,
+      "r2": {
+        "price": 0.013146120080577361,
+        "available": 0.01350885675961766,
+        "event_date_leak": 0.014175897011104999
+      },
+      "text_coverage": 0.8115
+    },
+    {
+      "mse": {
+        "price": 9.706835210496011e-05,
+        "available": 9.706628487660705e-05,
+        "event_date_leak": 9.69074985993624e-05
+      },
+      "delta_mse_available": 2.0672283530565353e-09,
+      "delta_mse_event_date_leak": 1.60853505597712e-07,
+      "r2": {
+        "price": 0.017973136889726238,
+        "available": 0.017994050748165735,
+        "event_date_leak": 0.019600469177716517
+      },
+      "text_coverage": 0.795
+    },
+    {
+      "mse": {
+        "price": 9.915732808943885e-05,
+        "available": 9.921059211202446e-05,
+        "event_date_leak": 9.926331756667718e-05
+      },
+      "delta_mse_available": -5.326402258560821e-08,
+      "delta_mse_event_date_leak": -1.0598947723833069e-07,
+      "r2": {
+        "price": 0.012994663793738037,
+        "available": 0.01246447731601863,
+        "event_date_leak": 0.01193965170707123
+      },
+      "text_coverage": 0.8055
+    },
+    {
+      "mse": {
+        "price": 0.00010120033314518136,
+        "available": 0.00010116670426088942,
+        "event_date_leak": 0.00010115823378845127
+      },
+      "delta_mse_available": 3.362888429193683e-08,
+      "delta_mse_event_date_leak": 4.2099356730088805e-08,
+      "r2": {
+        "price": 0.009309221592635697,
+        "available": 0.009638428271316779,
+        "event_date_leak": 0.00972134913404954
+      },
+      "text_coverage": 0.792
+    },
+    {
+      "mse": {
+        "price": 0.00010036120159360727,
+        "available": 0.00010018961804658669,
+        "event_date_leak": 0.0001001551629437293
+      },
+      "delta_mse_available": 1.715835470205828e-07,
+      "delta_mse_event_date_leak": 2.0603864987796673e-07,
+      "r2": {
+        "price": 0.007817442180556244,
+        "available": 0.009513737161678248,
+        "event_date_leak": 0.009854364331741472
+      },
+      "text_coverage": 0.785
+    },
+    {
+      "mse": {
+        "price": 0.00010052363225248802,
+        "available": 0.00010066454114183208,
+        "event_date_leak": 0.00010051663424866322
+      },
+      "delta_mse_available": -1.4090888934405817e-07,
+      "delta_mse_event_date_leak": 6.998003824804002e-09,
+      "r2": {
+        "price": 0.019047654815171455,
+        "available": 0.017672605959870857,
+        "event_date_leak": 0.019115944311976607
+      },
+      "text_coverage": 0.8115
+    },
+    {
+      "mse": {
+        "price": 0.00010169297006020235,
+        "available": 0.00010162730965016203,
+        "event_date_leak": 0.00010152903154073298
+      },
+      "delta_mse_available": 6.566041004031392e-08,
+      "delta_mse_event_date_leak": 1.6393851946936626e-07,
+      "r2": {
+        "price": 0.019541957186231307,
+        "available": 0.020175012520148305,
+        "event_date_leak": 0.02112254667875535
+      },
+      "text_coverage": 0.804
+    },
+    {
+      "mse": {
+        "price": 9.865479082989318e-05,
+        "available": 9.838723392636686e-05,
+        "event_date_leak": 9.818684087972712e-05
+      },
+      "delta_mse_available": 2.6755690352632153e-07,
+      "delta_mse_event_date_leak": 4.6794995016606286e-07,
+      "r2": {
+        "price": 0.024174529711548542,
+        "available": 0.0268210189394531,
+        "event_date_leak": 0.028803169398997852
+      },
+      "text_coverage": 0.8145
+    },
+    {
+      "mse": {
+        "price": 0.00010052400854169081,
+        "available": 0.00010050733017688817,
+        "event_date_leak": 0.00010061863688429052
+      },
+      "delta_mse_available": 1.6678364802639165e-08,
+      "delta_mse_event_date_leak": -9.462834259971501e-08,
+      "r2": {
+        "price": 0.022966707719705326,
+        "available": 0.023128811458994813,
+        "event_date_leak": 0.022046976777271965
+      },
+      "text_coverage": 0.806
+    },
+    {
+      "mse": {
+        "price": 0.00010567736667219536,
+        "available": 0.00010573030042846103,
+        "event_date_leak": 0.00010557043228959736
+      },
+      "delta_mse_available": -5.293375626567358e-08,
+      "delta_mse_event_date_leak": 1.0693438259800291e-07,
+      "r2": {
+        "price": 0.0219704827522752,
+        "available": 0.021480588106743248,
+        "event_date_leak": 0.022960145779306607
+      },
+      "text_coverage": 0.807
+    },
+    {
+      "mse": {
+        "price": 0.00010188685187466134,
+        "available": 0.00010160109096405391,
+        "event_date_leak": 0.0001015219303717967
+      },
+      "delta_mse_available": 2.857609106074325e-07,
+      "delta_mse_event_date_leak": 3.64921502864641e-07,
+      "r2": {
+        "price": 0.01800429686273708,
+        "available": 0.020758489196467167,
+        "event_date_leak": 0.02152144692873681
+      },
+      "text_coverage": 0.803
+    },
+    {
+      "mse": {
+        "price": 9.757052908048655e-05,
+        "available": 9.767660007237743e-05,
+        "event_date_leak": 9.744969155820154e-05
+      },
+      "delta_mse_available": -1.0607099189087542e-07,
+      "delta_mse_event_date_leak": 1.2083752228500978e-07,
+      "r2": {
+        "price": 0.018272875544863454,
+        "available": 0.01720561916285457,
+        "event_date_leak": 0.019488708587864445
+      },
+      "text_coverage": 0.8055
+    },
+    {
+      "mse": {
+        "price": 0.00010510461387340471,
+        "available": 0.00010531248420019563,
+        "event_date_leak": 0.00010502921491183994
+      },
+      "delta_mse_available": -2.0787032679092155e-07,
+      "delta_mse_event_date_leak": 7.539896156476863e-08,
+      "r2": {
+        "price": 0.014889609819773164,
+        "available": 0.01294131077575078,
+        "event_date_leak": 0.015596299066885644
+      },
+      "text_coverage": 0.796
+    },
+    {
+      "mse": {
+        "price": 9.490721002440054e-05,
+        "available": 9.49692543258936e-05,
+        "event_date_leak": 9.504169226421432e-05
+      },
+      "delta_mse_available": -6.204430149305711e-08,
+      "delta_mse_event_date_leak": -1.3448223981377821e-07,
+      "r2": {
+        "price": 0.017908653169086852,
+        "available": 0.017266624269482334,
+        "event_date_leak": 0.01651704294274481
+      },
+      "text_coverage": 0.793
+    },
+    {
+      "mse": {
+        "price": 0.00010174355861351946,
+        "available": 0.00010167567157938892,
+        "event_date_leak": 0.00010142952577215848
+      },
+      "delta_mse_available": 6.788703413053963e-08,
+      "delta_mse_event_date_leak": 3.140328413609757e-07,
+      "r2": {
+        "price": 0.01998487071188848,
+        "available": 0.020638772751850998,
+        "event_date_leak": 0.023009700389766352
+      },
+      "text_coverage": 0.804
+    },
+    {
+      "mse": {
+        "price": 0.00010227364423422891,
+        "available": 0.000102296722064938,
+        "event_date_leak": 0.00010220317533284117
+      },
+      "delta_mse_available": -2.307783070909118e-08,
+      "delta_mse_event_date_leak": 7.046890138774728e-08,
+      "r2": {
+        "price": 0.01976405483760635,
+        "available": 0.01954286667748162,
+        "event_date_leak": 0.02043946002800101
+      },
+      "text_coverage": 0.8065
+    },
+    {
+      "mse": {
+        "price": 0.00010189886830999919,
+        "available": 0.00010174604582040693,
+        "event_date_leak": 0.0001017125468038159
+      },
+      "delta_mse_available": 1.5282248959225665e-07,
+      "delta_mse_event_date_leak": 1.863215061832904e-07,
+      "r2": {
+        "price": 0.01720276308279367,
+        "available": 0.018676709977406447,
+        "event_date_leak": 0.01899980228933429
+      },
+      "text_coverage": 0.794
+    },
+    {
+      "mse": {
+        "price": 0.00010019063528378584,
+        "available": 0.00010013309828311004,
+        "event_date_leak": 0.00010004445673678669
+      },
+      "delta_mse_available": 5.753700067579533e-08,
+      "delta_mse_event_date_leak": 1.4617854699914765e-07,
+      "r2": {
+        "price": 0.022649748915282708,
+        "available": 0.023211016960922648,
+        "event_date_leak": 0.024075706932298435
+      },
+      "text_coverage": 0.801
+    },
+    {
+      "mse": {
+        "price": 0.00010769768995578266,
+        "available": 0.00010730209519092666,
+        "event_date_leak": 0.00010725856924883846
+      },
+      "delta_mse_available": 3.9559476485600317e-07,
+      "delta_mse_event_date_leak": 4.391207069441962e-07,
+      "r2": {
+        "price": 0.02058496140262689,
+        "available": 0.024182545176702597,
+        "event_date_leak": 0.024578375043320944
+      },
+      "text_coverage": 0.796
+    },
+    {
+      "mse": {
+        "price": 0.00010155709953961824,
+        "available": 0.00010146386900658574,
+        "event_date_leak": 0.00010140082088513107
+      },
+      "delta_mse_available": 9.323053303249718e-08,
+      "delta_mse_event_date_leak": 1.5627865448716968e-07,
+      "r2": {
+        "price": 0.018209042944072662,
+        "available": 0.01911033782811078,
+        "event_date_leak": 0.019719847904552168
+      },
+      "text_coverage": 0.8045
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "experiment_id": "C50-SHRINK-01",
+  "chapter": 50,
+  "title": "Shrinkage under correlated predictors and limited samples",
+  "status": "aborted_no_results",
+  "registered_before_execution": true,
+  "purpose": "Compare OLS, ridge, lasso, and elastic-net test prediction error as predictor dimension and noise change in a synthetic correlated design.",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "In the high-dimensional p>n design, the best validation-selected ridge, lasso, or elastic-net model will have lower test MSE than minimum-norm OLS on average.",
+      "statistic": "paired replication-level test MSE difference for each regularized model minus minimum-norm OLS",
+      "support_rule": "A central 95 percent Monte Carlo percentile interval lies entirely below zero for at least one regularized model."
+    },
+    {
+      "id": "H2",
+      "claim": "Increasing observation noise raises test MSE for every model family.",
+      "statistic": "paired replication-level high-noise minus low-noise MSE within each dimension and method",
+      "support_rule": "The central 95 percent Monte Carlo percentile interval lies entirely above zero."
+    },
+    {
+      "id": "H3",
+      "claim": "The penalty selected by validation reduces test error relative to the same method at the weakest penalty in the grid in the high-dimensional setting.",
+      "statistic": "paired replication-level selected-penalty MSE minus weakest-penalty MSE for ridge, lasso, and elastic net",
+      "support_rule": "A central 95 percent Monte Carlo percentile interval lies entirely below zero."
+    }
+  ],
+  "data": {
+    "type": "synthetic_only",
+  "replications_per_condition": 60,
+    "dimensions": [
+      {"p": 20, "n_train": 100, "n_validation": 60, "n_test": 300},
+      {"p": 60, "n_train": 45, "n_validation": 40, "n_test": 300}
+    ],
+    "noise_standard_deviations": [0.5, 1.2],
+    "design": "Predictors in groups of five share a Gaussian common factor: x_j=0.8*f_group+0.6*e_j. Four group-leading coefficients are nonzero; remaining coefficients are zero.",
+    "response": "y=x beta+epsilon with independent Gaussian observation noise."
+  },
+  "protocol": {
+    "seed": 500050,
+    "penalty_grid": [0.005, 0.02, 0.08, 0.32],
+    "methods": ["minimum-norm OLS", "ridge", "lasso", "elastic net alpha=0.5"],
+    "selection": "Choose each penalized method's lambda by validation MSE; no test outcomes enter fitting or selection.",
+    "primary_outcome": "Test mean squared prediction error.",
+    "summary": "Per-condition means and central 95 percent Monte Carlo percentile intervals; paired differences across the same simulated replication.",
+    "exclusions": "No replication exclusions; solver failures and non-finite results are recorded."
+  },
+  "limitations": [
+    "Synthetic Gaussian grouped design; no market series, temporal dependence, transaction costs, or investable-return claim.",
+    "Linear data-generating process with a fixed sparse coefficient vector; results do not establish universal model rankings.",
+    "Validation sample is finite and penalty selection can itself be noisy."
+  ],
+  "execution_note": "The pure-Python pilot execution was interrupted before producing results because the initial coordinate-descent configuration exceeded the available runtime. No output was analyzed. A smaller design with a new seed is registered as C50-SHRINK-02.",
+  "artifacts": ["run_shrinkage_experiment.py", "results.json"]
+}

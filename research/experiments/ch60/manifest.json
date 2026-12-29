@@ -1,0 +1,32 @@
+{
+  "experiment_id": "C60-DRL-01",
+  "status": "executed",
+  "registered_on": "2026-12-11",
+  "executed_on": "2026-12-11",
+  "protocol_revision": "1.1, amended before any held-out stream was generated because the initial trajectory budget was too slow for a reproducible local run; no evaluation outcomes were observed before revision.",
+  "question": "Can a small neural stochastic policy-gradient allocation agent learn a useful portfolio policy in a known two-asset synthetic regime process, and how does it compare with cost-aware and static baselines on held-out paths?",
+  "hypotheses": [
+    "The neural policy may improve on static equal-weight and inverse-volatility rules because the synthetic generator provides a noisy point-in-time regime signal.",
+    "A model-predictive allocation rule using the same signal and cost assumptions may match or outperform the learned agent.",
+    "Lower-persistence test regimes will reduce signal-conditioned policy performance and increase seed dispersion."
+  ],
+  "design": {
+    "replications": 12,
+    "train_episodes": 40,
+    "steps_per_episode": 96,
+    "test_steps": 500,
+    "actions": [[0.0, 0.0], [1.0, 0.0], [0.0, 1.0], [0.5, 0.5]],
+    "state": ["noisy regime signal in {-1,+1}", "previous asset-A weight", "previous asset-B weight", "constant intercept"],
+    "data_generating_process": "Latent regime in {-1,+1}; flips with probability 0.04 per step in train and standard test, 0.15 in prespecified persistence-shift stress. Signal reports the regime correctly with probability 0.80. Asset A conditional mean is +0.0007 times regime; asset B conditional mean is -0.0007 times regime. Return noise is Gaussian with standard deviations 0.008 and 0.012, independent conditional on regime.",
+    "cost": "0.0005 times L1 turnover in target risky weights, charged on pre-trade NAV; cash weight is residual to one.",
+    "agent": "One-hidden-layer tanh categorical policy with 8 units and 4 actions; REINFORCE; scalar moving return-to-go baseline; entropy coefficient 0.005; learning rate 0.0005; gradient norm cap 1; evaluation uses greedy action.",
+    "baselines": ["equal-weight risky allocation", "inverse-volatility allocation estimated from training data", "training-window mean-variance choice from the four-action menu with risk aversion 2 and zero-mean shrinkage", "one-step model-predictive choice from the four-action menu using training-estimated signal-conditioned means, covariance, turnover cost, and risk aversion 2"],
+    "seeds": "Training replication i uses 60000+i; standard test uses 70000+i; stress test uses 80000+i.",
+    "primary_metric": "Paired replication-level test mean net return difference, neural policy minus MPC, on standard persistence test.",
+    "secondary_metrics": ["Mean net return for each method", "Turnover per step", "Maximum drawdown", "Mean risky exposure", "Neural policy minus MPC on persistence-shift stress"],
+    "uncertainty": "Paired 95% t intervals over 12 independent replications (11 degrees of freedom); stepwise returns are not treated as independent observations. This pilot has low precision and is intended as a method demonstration.",
+    "selection_controls": "All agent and baseline parameters are fixed before test generation; test seeds do not select hyperparameters or action transformations.",
+    "limitations": ["Synthetic returns only", "Two risky assets and four target allocations", "No point-in-time market data or real fill model", "The MPC baseline knows the generating model family", "No taxes, financing, borrow, impact, or cross-asset market feedback"]
+  },
+  "artifacts": ["run.py", "results.json"]
+}

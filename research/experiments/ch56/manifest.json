@@ -1,0 +1,23 @@
+{
+  "experiment_id": "C56-TEMP-01",
+  "status": "preregistered",
+  "registered_on": "2026-12-11",
+  "question": "On a known synthetic temporally dependent process, does a compact sequence-to-one tanh RNN improve chronological one-step forecast MSE over a zero forecast, univariate AR(5), ridge ARX, and histogram boosting when the evaluation dates and sequence lookback are fixed?",
+  "hypotheses": [
+    "The RNN may exploit persistent latent-state information that is represented noisily in observed feature sequences; no superiority over boosting or ridge ARX is assumed.",
+    "All comparisons will be paired by independent synthetic replication and use an untouched chronological test interval."
+  ],
+  "design": "30 independent replications, each with 600 sequential observations. A persistent latent state follows z[t]=0.94*z[t-1]+eta[t] with stationary unit variance; observations include returns, a noisy state measurement, absolute return, and an independent activity proxy. Return is generated as 0.15*r[t-1]+0.10*r[t-2]+0.38*z[t-1]+epsilon[t]. Forecast next observation using lookback 12. Split forecast origins t=11..359 for training, 360..479 for validation, and 480..598 for test; corresponding target times are 12..360, 361..480, and 481..599. Feature and target scalers fit on training observations only. Sequence context is causal; validation and test windows may use only earlier/current observed inputs.",
+  "models": [
+    "Zero forecast naive baseline",
+    "ARIMA(5,0,0), estimated by OLS on five return lags, validation has no tuning",
+    "Ridge ARX on flattened 12-step, four-feature windows; penalty selected from [0.01,0.1,1,10] by validation MSE",
+    "One-layer 12-unit tanh sequence-to-one RNN trained by truncated BPTT over 12 observations, Adam 0.001, weight penalty 1e-4, max 80 epochs, early-stopping patience 8",
+    "Chapter 51 histogram gradient boosting on the same flattened windows, depth 2, 80 trees, learning rate 0.05, tree count selected from [20,40,80] by validation MSE"
+  ],
+  "primary_metric": "Paired test MSE difference RNN minus ARIMA(5,0,0); lower is better.",
+  "secondary_metrics": ["RNN minus ridge ARX paired test MSE", "RNN minus boosting paired test MSE", "all model test MSE", "test correlation as descriptive only"],
+  "uncertainty": "Paired t intervals over 30 independent replication-level differences, t critical 2.04523 for 29 degrees of freedom.",
+  "selection_controls": "No test observations used for scaling, tuning, epoch selection, or tree count. Validation is chronological. All model windows predict identical target indices.",
+  "limitations": "Synthetic univariate sequential process with a persistent latent component; no actual OHLCV, market microstructure, revisions, transaction costs, or evidence of live investment performance. Results are conditional on this designed process and finite method budget."
+}

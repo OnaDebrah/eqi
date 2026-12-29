@@ -1,0 +1,41 @@
+{
+  "run_utc": "2026-12-29T09:05:44.846401+00:00",
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch36/run.py",
+  "inputs": {
+    "research/experiments/ch36/protocol.md": "d84a53b6e76474a0300e3edc75fe5aa08452577cc9516a30ab2e0d60e719d59d",
+    "research/experiments/ch36/run.py": "821f6a1bb337b92ddb7998c7be156044efbde4e0a1ae5f3928c8211dd0d33412",
+    "evoquant/python/evoquant/portfolio/multiperiod.py": "843dc93735b54992c70e318bd07741083839a20972a1300226fd7d1dae6c869b"
+  },
+  "outputs": {
+    "research/experiments/ch36/paired_table.tex": "125bf72bf0ac8a3c7d69e4eb0025036fd103d4284e8fd9ed3b0314116ed0e8f1",
+    "research/experiments/ch36/metrics.json": "c28917ae02b285ae56b290af84149bf8ac3a6f5e6c6ab368b50d7f37205a83a3",
+    "research/experiments/ch36/results_table.tex": "ba2a79833ad8827d8b7696efca8d48ee2a747f0c8c1f2f0b5857722c7135c253",
+    "research/experiments/ch36/summary.csv": "d1ccf530f993d3bd8993da98be8d8f720f3004695c4b33de966535c984df7622",
+    "research/experiments/ch36/illustrative_path.csv": "1fcc0ad177d6a11315db129804820b02a1e68686fa93652dab8fa66416a28145",
+    "research/experiments/ch36/paired.csv": "60661064f72617eff18bf7e6501efd107d8595d9e0acef04d052167d35848303",
+    "research/experiments/ch36/wealth.pdf": "a4c5737eaf179887f5e844e0231bda66fc7b4324a829bf7db5a6da15742389b8",
+    "research/experiments/ch36/trials.csv": "1f920666319110cdebfa065b50f58992b1829b34434326f8fa50cd195c9e037b",
+    "research/experiments/ch36/market_mpc_summary.tex": "63aea56686bd21bf1617ee0882c61bb6077e486936ddf9407b0ae675980f6e79",
+    "research/experiments/ch36/market_mpc_wealth.pdf": "729f0b686927857f95b62483ab0f8960cf611a0d0bf07f5a38d43b3cbb7fbacd",
+    "research/experiments/ch36/horizon.pdf": "6259d7c93c00dc3d16dc19c68fb64e2eb308f21265c97294ada5266d58cbc467",
+    "research/experiments/ch36/pareto_paths.csv": "ecc24d3ddcb7f9ae01f84260fb3012be9d946c15cd187afc441c119ba943c993",
+    "research/experiments/ch36/claims.csv": "8edef6eb778318605ba9e35ade264795720ee99c40990c543841c47a2c452ad1",
+    "research/experiments/ch36/cpp_parity.csv": "97aa0b949636021f3e26b4940a4345abad2d10acf99838c9c20080a709ea8e2c",
+    "research/experiments/ch36/tree.csv": "5c80ad57b2edd82045e55119f983dda11c3ea2aa6c68b12127eafbb0b3d65e2b",
+    "research/experiments/ch36/source_checks.csv": "1027ecf73f0da547b7a7fd6635b4285afc4be8c3143c5a5ba605d985ac8283b5",
+    "research/experiments/ch36/terminal.csv": "b59ac7b6ae659bc9f673f134055c46c8c54c4454f4fc913a3d5d882751542b5f",
+    "research/experiments/ch36/validation.json": "df11989bae6a361fee6e0f49aaff3f89a4461ef32e7f94eaf7d4a072b2374623",
+    "research/experiments/ch36/terminal_table.tex": "1623c15e49c3186da283ebefe82ae05544db2a90b0cce83b3d1a5a32fefa8ead",
+    "research/experiments/ch36/pareto.pdf": "e35885811667a65e5a8f3268500fbaf3a9f6b60bf7187a1ab6e5f6c505d6513c",
+    "research/experiments/ch36/delivery_checks.json": "ece25dd17630afdca3e1b5411430ae3cdfc1a9419e66eb045e4e7915700a2008",
+    "research/experiments/ch36/market_mpc_manifest.json": "1bafdb9d87d7bf5501611364c782ece74698754de84b233be9a093f93274db50",
+    "research/experiments/ch36/weighted_paths.csv": "5f99d00abdfc3c0e3a886e1ce9196ebfc747fb1b10c1f8c9710c6fc5e137ab57",
+    "research/experiments/ch36/cost_table.tex": "56312f04f3f6f6944262521301b8e87cb33e5cb9e94dc010d1d5647ecfef2b26"
+  }
+}

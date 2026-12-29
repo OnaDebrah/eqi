@@ -1,0 +1,122 @@
+{
+  "snapshot": "datasets/raw/chapter41-sip-trades-20261211",
+  "quote_snapshot": "datasets/raw/chapter40-sip-quotes-20261211",
+  "session_date": "2026-12-11",
+  "summaries": {
+    "SPY": {
+      "trade_events": 18744,
+      "total_shares": 2128493,
+      "median_trade_size_shares": 20.0,
+      "median_interarrival_ms": 0.6976519999999999,
+      "p90_interarrival_ms": 52.48853919999999,
+      "quote_match_coverage_pct": 100.0,
+      "signed_trade_share_pct": 87.98015364916773,
+      "signed_volume_imbalance": -0.2424002948750576,
+      "buy_volume_shares": 763573,
+      "sell_volume_shares": 1252196,
+      "thirty_second_trade_count": [
+        6451,
+        1455,
+        1557,
+        1138,
+        1211,
+        1006,
+        1705,
+        1233,
+        1919,
+        1069
+      ],
+      "thirty_second_volume_shares": [
+        480578,
+        103884,
+        148848,
+        808721,
+        69402,
+        69151,
+        151846,
+        92552,
+        149276,
+        54235
+      ]
+    },
+    "EFA": {
+      "trade_events": 1481,
+      "total_shares": 496996,
+      "median_trade_size_shares": 100.0,
+      "median_interarrival_ms": 0.799958,
+      "p90_interarrival_ms": 702.3240489000005,
+      "quote_match_coverage_pct": 99.86495611073599,
+      "signed_trade_share_pct": 85.75286968264686,
+      "signed_volume_imbalance": 0.09533431963338505,
+      "buy_volume_shares": 242840,
+      "sell_volume_shares": 200568,
+      "thirty_second_trade_count": [
+        438,
+        158,
+        154,
+        160,
+        134,
+        81,
+        146,
+        74,
+        58,
+        78
+      ],
+      "thirty_second_volume_shares": [
+        215550,
+        51493,
+        49373,
+        41327,
+        31887,
+        26044,
+        29526,
+        16186,
+        13225,
+        22385
+      ]
+    },
+    "DBC": {
+      "trade_events": 129,
+      "total_shares": 48623,
+      "median_trade_size_shares": 100.0,
+      "median_interarrival_ms": 1.703333,
+      "p90_interarrival_ms": 6182.115490999994,
+      "quote_match_coverage_pct": 94.57364341085271,
+      "signed_trade_share_pct": 82.94573643410853,
+      "signed_volume_imbalance": -0.8823757096163771,
+      "buy_volume_shares": 2735,
+      "sell_volume_shares": 43769,
+      "thirty_second_trade_count": [
+        34,
+        3,
+        7,
+        10,
+        0,
+        15,
+        3,
+        47,
+        5,
+        5
+      ],
+      "thirty_second_volume_shares": [
+        34678,
+        144,
+        591,
+        1129,
+        0,
+        2343,
+        300,
+        7675,
+        363,
+        1400
+      ]
+    }
+  },
+  "method": "Count/sum consolidated SIP prints in 30-second bins over 09:30-09:35 New York time. For a side proxy, match each print to the strictly preceding valid SIP quote (maximum age one second); classify above-mid as buy-initiated and below-mid as sell-initiated. Exact-midpoint and unmatched prints remain unclassified.",
+  "limitations": [
+    "The five-minute single-date sample is descriptive, not a stable market model.",
+    "The quote-midpoint side rule is a proxy, not exchange-reported aggressor side; midpoint and unmatched prints remain unknown.",
+    "Single-session signed flow does not validate Hawkes parameters or trading value.",
+    "No strategy orders, executions, fees, queue rank, or P&L are observed."
+  ]
+}

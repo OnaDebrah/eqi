@@ -1,0 +1,94 @@
+{
+  "snapshot": "datasets/raw/chapter39-intraday-20261212",
+  "symbols": {
+    "SPY": {
+      "complete_sessions": 495,
+      "training_sessions": 330,
+      "holdout_sessions": 165,
+      "median_daily_volume_shares": 54694384.0,
+      "p10_daily_volume_shares": 31160093.6,
+      "p90_daily_volume_shares": 84853290.2,
+      "train_profile": {
+        "09:30": 0.24090943468630738,
+        "10:30": 0.13737572577673327,
+        "11:30": 0.10773543673876687,
+        "12:30": 0.09714813451546878,
+        "13:30": 0.10524288304489346,
+        "14:30": 0.12906493077872988,
+        "15:30": 0.1825234544591002
+      },
+      "holdout_profile": {
+        "09:30": 0.23137864139379807,
+        "10:30": 0.1359733202531453,
+        "11:30": 0.10390348708736515,
+        "12:30": 0.09402688832492716,
+        "13:30": 0.09691105029920657,
+        "14:30": 0.12815213665168934,
+        "15:30": 0.20965447598986853
+      },
+      "profile_total_variation": 0.027131021530768185
+    },
+    "EFA": {
+      "complete_sessions": 495,
+      "training_sessions": 330,
+      "holdout_sessions": 165,
+      "median_daily_volume_shares": 12642592.0,
+      "p10_daily_volume_shares": 7971219.600000001,
+      "p90_daily_volume_shares": 22115619.200000003,
+      "train_profile": {
+        "09:30": 0.20006426340823064,
+        "10:30": 0.16866842488235204,
+        "11:30": 0.1429358249637191,
+        "12:30": 0.0979043714705826,
+        "13:30": 0.09052234973954697,
+        "14:30": 0.10687116574383436,
+        "15:30": 0.1930335997917342
+      },
+      "holdout_profile": {
+        "09:30": 0.18046009790255654,
+        "10:30": 0.14921465038127682,
+        "11:30": 0.1451253577089151,
+        "12:30": 0.10344611374139653,
+        "13:30": 0.09241329957936724,
+        "14:30": 0.1075597001954329,
+        "15:30": 0.22178078049105485
+      },
+      "profile_total_variation": 0.03905794000674935
+    },
+    "DBC": {
+      "complete_sessions": 495,
+      "training_sessions": 330,
+      "holdout_sessions": 165,
+      "median_daily_volume_shares": 726270.0,
+      "p10_daily_volume_shares": 287415.60000000003,
+      "p90_daily_volume_shares": 1681565.8000000005,
+      "train_profile": {
+        "09:30": 0.20702506498803608,
+        "10:30": 0.16649873066821724,
+        "11:30": 0.12550001767737554,
+        "12:30": 0.10852031173338378,
+        "13:30": 0.1163804171463766,
+        "14:30": 0.12393928790427401,
+        "15:30": 0.1521361698823367
+      },
+      "holdout_profile": {
+        "09:30": 0.23995321591040913,
+        "10:30": 0.13058426635142292,
+        "11:30": 0.11103798690351133,
+        "12:30": 0.09447680319222437,
+        "13:30": 0.097219067819637,
+        "14:30": 0.10400495296334937,
+        "15:30": 0.22272370685944579
+      },
+      "profile_total_variation": 0.10351568789948216
+    }
+  },
+  "method": "Within each complete seven-bar regular session, divide each bar volume by that day's total; use the first two-thirds of sessions to estimate median local-time weights, renormalize, and compare with the final one-third holdout.",
+  "schedule_interpretation": "The profile is a historical descriptive VWAP weight template, not a forecast guarantee or execution-cost observation.",
+  "limitations": [
+    "Hourly bars conceal within-hour sequencing and bid-ask spread.",
+    "No parent-order records, fills, order-book depth, trade direction or implementation shortfall are observed.",
+    "Only complete seven-bar sessions are retained; early closes are excluded.",
+    "ETF history and changing market structure limit inference to these proxies and sample."
+  ]
+}

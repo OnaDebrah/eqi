@@ -1,0 +1,35 @@
+{
+  "run_utc": "2026-12-10T19:43:04.443851+00:00",
+  "git_head": "8202598585f05a68d83fcbed4761b8cfd583c120",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch30/run.py",
+  "inputs": {
+    "research/experiments/ch30/run.py": "33f5441658e6860b249ad304c659a5f65ccb715d7e9369845f9144a27af420e9",
+    "research/experiments/ch30/protocol.md": "bda12b1de98eb109bc44d6159364903d5797934b9c72001a27b299bf815dbef0",
+    "evoquant/python/evoquant/strategies/carry_event.py": "9969377f80858b6b3d778a693b50347b84d4cb7938acaa401c4dab459502fb94"
+  },
+  "outputs": {
+    "research/experiments/ch30/metrics.json": "d6466cfa1e68d27c8574a7059b621d5a25a457744413026a426c6993d5a426af",
+    "research/experiments/ch30/calendar_selected.csv": "1af8af59cadf8b967596033e296669ea26d7c53283ee58b8174036df6cc6e31b",
+    "research/experiments/ch30/illustrative_path.csv": "9830cd25753a3f06e73d04684508d38ca7c640545d83bb555a50911ecff70af1",
+    "research/experiments/ch30/event_trials.csv": "6b945c395d998807aacd97b29a4a16f9fec3889244f9421f99d0db8ba67791f9",
+    "research/experiments/ch30/integration_summary.csv": "2f8a91f89097bbaa1f7f009ea1b2518f6a4e56edc5d943e2490cb1bb2066767d",
+    "research/experiments/ch30/selection.pdf": "48e7416c3ca69463fd74b61f2b221288c87385cafb2a1ae9d00d2ea86e90ec72",
+    "research/experiments/ch30/calendar_candidates.csv": "bb9d45ca601e1f2c3214c6ec43832228f382be59309d94fcc3619a9031b88143",
+    "research/experiments/ch30/event_summary.csv": "323461a9b3c61235e13d84606652d8d93b9d0e3fd398cb3e1252a3866fda62f8",
+    "research/experiments/ch30/costs.pdf": "5529ee17b9c6445fa0b80befbe443b9c6ee8ae078b6b4a55fc95881fdf433227",
+    "research/experiments/ch30/event_table.tex": "f16a994f64deb38921aab3beb8ab93b0044a4ae9ce68358f1119ed21179f3237",
+    "research/experiments/ch30/uncertainty_table.tex": "6627ec819fd91d2cab5268c3ccb5a9ff6eb5794548cf9ac1a314eaf4b14ae763",
+    "research/experiments/ch30/calendar_table.tex": "767ea3c3e8e5ff7ec73f444e5709cec9f130cb38485e963132feb186c1d6053c",
+    "research/experiments/ch30/calendar_summary.csv": "0c571f0c38e85c38b58b71859f043cceaabef1c1a111bd26de0b448c51debe16",
+    "research/experiments/ch30/identities.csv": "2ba4e4e24fbc46c31fc5dce5da2d17e746027cc2410bcf61d7930974888ae840",
+    "research/experiments/ch30/integration_table.tex": "6a5578ad5f750e25be17edf37cd565fda89da0f51821a53e851cd514e61d0aad",
+    "research/experiments/ch30/integration.pdf": "c7f7152b55c8a66ceeafa55f39636e53039424f437c2d910e7aab4a1bdba6fab",
+    "research/experiments/ch30/integration_trials.csv": "147c3eee9e19a229890963f12ebf4cf231a9f116c5ac813b9b90936759089a6c",
+    "research/experiments/ch30/fx_table.tex": "1785204349b4b00e7b360bd82271f39f86026d463ff0046a23271442409daab1"
+  }
+}

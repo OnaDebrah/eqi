@@ -1,0 +1,12 @@
+{
+  "experiment_id": "C41-MKT-FLOW-01",
+  "snapshot": "datasets/raw/chapter41-sip-trades-20261211",
+  "trade_manifest_sha256": "0b9ae69ac2d5fe21d858fce5e8eade7d2d10705dae52d326dcddf56b436164c1",
+  "quote_manifest_sha256": "7dd8b1dd8ce2e654566b717b9b7d41c777c3c36db490c66b0c2f8aec5676244f",
+  "script_sha256": "4bace48783527f0af4a61e8ebb68d33ee748c9cab7870e03716a4ebd6ac67324",
+  "outputs": {
+    "market_sip_flow.pdf": "ede850d042bdc0e2bf240c92568eb1ed60981388358a9cedb0f05563e6cedd01",
+    "market_sip_flow.json": "95502c3114d5fa50cb8171c0a9ea364b91d5f32f9f1485dd917bffc5f1172dbb",
+    "market_sip_orderflow.tex": "c985ef0aaa890f98a6ffdd4e2c5d4ecb7a2e952625a7bf7bf79b0180f8c27dee"
+  }
+}

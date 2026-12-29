@@ -1,0 +1,42 @@
+{
+  "first_monthly_level": "2002-07-31",
+  "last_completed_month": "2026-11-30",
+  "first_oos_month": "2012-08-31",
+  "last_oos_month": "2026-11-30",
+  "oos_months": 172,
+  "refit_months": 12,
+  "training_months": 120,
+  "high_vol_proxy_cutoff_12m_spy_vol_pct": 4.573222670157649,
+  "mean_filtered_stress_probability_in_top_quartile_vol_months": 0.598144910036856,
+  "mean_filtered_stress_probability_other_months": 0.25011770380239,
+  "portfolios": {
+    "Static 60/40": {
+      "cagr_pct": 8.606908392712388,
+      "vol_pct": 10.272887468601134,
+      "sharpe_zero_rate": 0.8575868244806722,
+      "max_drawdown_pct": -26.211950647806315,
+      "mean_monthly_turnover": 0.005813953488372093
+    },
+    "Static 20/80": {
+      "cagr_pct": 2.634418929485949,
+      "vol_pct": 11.015415232761907,
+      "sharpe_zero_rate": 0.29100475671790804,
+      "max_drawdown_pct": -36.19635877612263,
+      "mean_monthly_turnover": 0.005813953488372093
+    },
+    "Filtered regime": {
+      "cagr_pct": 5.576964852040844,
+      "vol_pct": 10.006599177887642,
+      "sharpe_zero_rate": 0.5934465873413172,
+      "max_drawdown_pct": -34.58056514769865,
+      "mean_monthly_turnover": 0.11820379322762119
+    }
+  },
+  "limitations": [
+    "two ETFs, two Gaussian states and short monthly sample",
+    "states are statistical volatility clusters, not dated business-cycle labels",
+    "weights (60/40 calm, 20/80 stress) are illustrative policy choices",
+    "Yahoo histories are retrospectively adjusted; no point-in-time prices",
+    "10 bp turnover cost is illustrative; no taxes or market impact"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "experiment_id": "C46-METRIC-01",
+  "chapter": 46,
+  "protocol_recorded": "2026-12-11",
+  "status": "executed_synthetic_only",
+  "question": "How do dependence, sample length, and benchmark choice affect common performance summaries under controlled synthetic return processes?",
+  "hypotheses": {
+    "H1": "Square-root annualization differs more from truncated-autocovariance aggregation for AR(1) returns with positive dependence than for iid returns.",
+    "H2": "Across independent seeds, the dispersion of estimated annualized Sharpe is lower for longer windows under each stationary process.",
+    "H3": "Benchmark choice changes active return and information ratio without changing the portfolio return path."
+  },
+  "data": {
+    "type": "synthetic_only",
+    "market_data": false,
+    "seeds": 200,
+    "seed_schedule": "0 through 199",
+    "periods_per_year": 252,
+    "years": 20,
+    "processes": ["iid", "stationary AR(1)"],
+    "ar1_phi": 0.35,
+    "mean_per_period": 0.0002,
+    "stationary_sd_per_period": 0.01
+  },
+  "estimators": {
+    "windows_years": [1, 5, 20],
+    "naive_annualized_sharpe": "sqrt(252) times sample periodic Sharpe",
+    "covariance_annual_aggregation": "252-period mean divided by square root of variance-sum using sample autocovariances through lag 12; higher lags ignored",
+    "uncertainty_summary": "5th, median, 95th percentiles and standard deviation across 200 independent seeds",
+    "drawdown": "maximum fractional peak-to-trough drawdown on compounded wealth path"
+  },
+  "benchmark_comparison": {
+    "portfolio_path": "AR(1), seed 0",
+    "benchmarks": ["zero-return synthetic cash", "synthetic correlated market series"],
+    "market_rng_seed": 9001,
+    "market_formula": "0.00015 + 0.5*(portfolio_return - 0.0002) + independent Gaussian noise with scale 0.01*sqrt(0.75)"
+  },
+  "stopping_rule": "All 200 seeds and three windows are fixed; no parameter tuning or outcome-dependent stopping.",
+  "interpretation_limit": "Synthetic estimator demonstration only. It does not estimate investable performance, realistic dependence, or a suitable real-world benchmark.",
+  "artifacts": ["run_experiment.py", "results.json"],
+  "environment": {"python": "3.15.2", "dependencies": "Python standard library only"}
+}

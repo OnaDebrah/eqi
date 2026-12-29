@@ -1,0 +1,23 @@
+{
+  "experiment_id": "C65-AGENT-MKT-01",
+  "inputs": {
+    "research/experiments/ch64/event_illustration/event_metrics.json": "b5bf6f813b30843ab95a052d57157022ab0dd94c97054a67308ef538937bbbc9",
+    "research/experiments/ch64/event_illustration/event_paths.csv": "3e227117bbcc415c5ede7e63cedd19f8d6f6bfc15c2ad90aee293a5b3d3f24d6",
+    "research/experiments/ch65/run_market_agent.py": "ce4c0c29d68f12b22db95ff86fab04ff4c3c7677ebdb975d8ea678461a3ea15d"
+  },
+  "output_sha256": "593862de3638ab437f1e0ba95d5a40d58b6f7c609035cecfde60a8a5906ac45f",
+  "tool_budget": 3,
+  "actual_tool_calls": 3,
+  "successful_tool_calls": 3,
+  "api_rounds": 2,
+  "model": "deepseek-flash",
+  "token_usage": {
+    "prompt_tokens": 2431,
+    "completion_tokens": 1203,
+    "total_tokens": 3634
+  },
+  "status": "completed",
+  "posthoc_audit_file": "research/experiments/ch65/agent_market/response_audit.json",
+  "posthoc_audit_sha256": "f92715df36dbbb6ce8124b74eea48cc43dd38d399c604b480bd09a3aec45e914",
+  "audit_script_sha256": "84a621c2ceffeb11df21c734da7aa5e55c502426dc1dc27178a1b10b76670d43"
+}

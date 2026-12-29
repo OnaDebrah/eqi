@@ -1,0 +1,273 @@
+{
+  "experiment_id": "C63-SEARCH-01",
+  "seed": 630063,
+  "replications_per_environment": 200,
+  "panel_size": 600,
+  "candidate_grammar_size": 32,
+  "proposal_budget_per_method_per_panel": 24,
+  "train_indices_inclusive": [
+    40,
+    339
+  ],
+  "holdout_indices_inclusive": [
+    380,
+    579
+  ],
+  "feature_ar1_phi": 0.3,
+  "innovation_sd": 0.02,
+  "planted_beta": 0.004,
+  "summary": {
+    "all_null": {
+      "manual": {
+        "train_t": {
+          "mean": 1.7891971002416702,
+          "sample_sd": 0.5082085448019867,
+          "ci95": [
+            1.7183317601675858,
+            1.8600624403157546
+          ]
+        },
+        "holdout_t": {
+          "mean": -0.03468818193574544,
+          "sample_sd": 1.0461291586656414,
+          "ci95": [
+            -0.1805619562917855,
+            0.11118559242029463
+          ]
+        },
+        "holdout_abs_t_gt_1_96_rate": 0.06,
+        "holdout_abs_t_gt_1_96_wilson95": [
+          0.0346518499012715,
+          0.10193263530685089
+        ],
+        "holdout_positive_rate": 0.49,
+        "unique_proposals_mean": 24.0,
+        "exact_signal_recovery_rate": 0.035,
+        "exact_signal_recovery_wilson95": [
+          0.017055324637357105,
+          0.07047146086668134
+        ],
+        "true_candidate_inclusion_rate": 1.0,
+        "proposal_count_mean": 24.0
+      },
+      "random": {
+        "train_t": {
+          "mean": 1.8124086132282047,
+          "sample_sd": 0.5151272177764157,
+          "ci95": [
+            1.7405785233123299,
+            1.8842387031440795
+          ]
+        },
+        "holdout_t": {
+          "mean": 0.02030325790088523,
+          "sample_sd": 1.0249000263783494,
+          "ci95": [
+            -0.12261029531286209,
+            0.16321681111463254
+          ]
+        },
+        "holdout_abs_t_gt_1_96_rate": 0.05,
+        "holdout_abs_t_gt_1_96_wilson95": [
+          0.027382349028644986,
+          0.08957905629784384
+        ],
+        "holdout_positive_rate": 0.48,
+        "unique_proposals_mean": 24.0,
+        "exact_signal_recovery_rate": 0.02,
+        "exact_signal_recovery_wilson95": [
+          0.007804300176394188,
+          0.050287865505193874
+        ],
+        "true_candidate_inclusion_rate": 0.745,
+        "proposal_count_mean": 24.0
+      },
+      "genetic": {
+        "train_t": {
+          "mean": 1.6897821580531511,
+          "sample_sd": 0.5162007119694128,
+          "ci95": [
+            1.6178023785426554,
+            1.7617619375636469
+          ]
+        },
+        "holdout_t": {
+          "mean": -0.0010472529367733774,
+          "sample_sd": 1.048079581102628,
+          "ci95": [
+            -0.14719299703967995,
+            0.1450984911661332
+          ]
+        },
+        "holdout_abs_t_gt_1_96_rate": 0.075,
+        "holdout_abs_t_gt_1_96_wilson95": [
+          0.045974507057252416,
+          0.12004459797332034
+        ],
+        "holdout_positive_rate": 0.51,
+        "unique_proposals_mean": 16.47,
+        "exact_signal_recovery_rate": 0.02,
+        "exact_signal_recovery_wilson95": [
+          0.007804300176394188,
+          0.050287865505193874
+        ],
+        "true_candidate_inclusion_rate": 0.5,
+        "proposal_count_mean": 24.0
+      }
+    },
+    "planted_signal": {
+      "manual": {
+        "train_t": {
+          "mean": 3.618210343932521,
+          "sample_sd": 1.029228731568864,
+          "ci95": [
+            3.474693189759003,
+            3.761727498106039
+          ]
+        },
+        "holdout_t": {
+          "mean": 2.4935806522322217,
+          "sample_sd": 1.2829120981571263,
+          "ci95": [
+            2.3146895197415533,
+            2.67247178472289
+          ]
+        },
+        "holdout_abs_t_gt_1_96_rate": 0.65,
+        "holdout_abs_t_gt_1_96_wilson95": [
+          0.5816333576186576,
+          0.712712840605846
+        ],
+        "holdout_positive_rate": 0.975,
+        "unique_proposals_mean": 24.0,
+        "exact_signal_recovery_rate": 0.73,
+        "exact_signal_recovery_wilson95": [
+          0.664564384587978,
+          0.7867664526895944
+        ],
+        "true_candidate_inclusion_rate": 1.0,
+        "proposal_count_mean": 24.0
+      },
+      "random": {
+        "train_t": {
+          "mean": 3.4232087617352533,
+          "sample_sd": 1.094850426760489,
+          "ci95": [
+            3.2705412227570005,
+            3.575876300713506
+          ]
+        },
+        "holdout_t": {
+          "mean": 2.266996634056621,
+          "sample_sd": 1.4562443314351101,
+          "ci95": [
+            2.063935802369276,
+            2.4700574657439662
+          ]
+        },
+        "holdout_abs_t_gt_1_96_rate": 0.57,
+        "holdout_abs_t_gt_1_96_wilson95": [
+          0.500703604055383,
+          0.636657955116052
+        ],
+        "holdout_positive_rate": 0.94,
+        "unique_proposals_mean": 24.0,
+        "exact_signal_recovery_rate": 0.56,
+        "exact_signal_recovery_wilson95": [
+          0.4907154834956251,
+          0.6270229957941764
+        ],
+        "true_candidate_inclusion_rate": 0.735,
+        "proposal_count_mean": 24.0
+      },
+      "genetic": {
+        "train_t": {
+          "mean": 2.988960289562411,
+          "sample_sd": 1.198790300490747,
+          "ci95": [
+            2.8217992231248314,
+            3.1561213559999906
+          ]
+        },
+        "holdout_t": {
+          "mean": 1.7883112617721153,
+          "sample_sd": 1.6472311598583302,
+          "ci95": [
+            1.5586189484138833,
+            2.0180035751303476
+          ]
+        },
+        "holdout_abs_t_gt_1_96_rate": 0.48,
+        "holdout_abs_t_gt_1_96_wilson95": [
+          0.4117904407948983,
+          0.5489633994418346
+        ],
+        "holdout_positive_rate": 0.855,
+        "unique_proposals_mean": 16.535,
+        "exact_signal_recovery_rate": 0.45,
+        "exact_signal_recovery_wilson95": [
+          0.38263948633754313,
+          0.519245114254289
+        ],
+        "true_candidate_inclusion_rate": 0.56,
+        "proposal_count_mean": 24.0
+      }
+    }
+  },
+  "paired_holdout_abs_minus_development_abs": {
+    "all_null": {
+      "manual": {
+        "mean": -0.9601823857020854,
+        "sample_sd": 0.7795489526535759,
+        "ci95": [
+          -1.0688838276578012,
+          -0.8514809437463695
+        ]
+      },
+      "random": {
+        "mean": -1.0020813132835682,
+        "sample_sd": 0.7927360333995407,
+        "ci95": [
+          -1.1126215809953746,
+          -0.8915410455717617
+        ]
+      },
+      "genetic": {
+        "mean": -0.85445681336173,
+        "sample_sd": 0.821547221994846,
+        "ci95": [
+          -0.96901455519637,
+          -0.7398990715270899
+        ]
+      }
+    },
+    "planted_signal": {
+      "manual": {
+        "mean": -1.0891309128326359,
+        "sample_sd": 1.4671639443175581,
+        "ci95": [
+          -1.2937143912529152,
+          -0.8845474344123565
+        ]
+      },
+      "random": {
+        "mean": -1.071285495324078,
+        "sample_sd": 1.4847375817783928,
+        "ci95": [
+          -1.2783194673610792,
+          -0.8642515232870769
+        ]
+      },
+      "genetic": {
+        "mean": -0.9838534236593813,
+        "sample_sd": 1.4381692639243557,
+        "ci95": [
+          -1.184393841593135,
+          -0.7833130057256278
+        ]
+      }
+    }
+  },
+  "runner_elapsed_seconds": 88.57085035499767,
+  "scope": "E3 synthetic method illustration only; no market data, actual LLM, or investable-return claim."
+}

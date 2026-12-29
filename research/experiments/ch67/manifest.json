@@ -1,0 +1,29 @@
+{
+  "experiment_id": "C67-PLAT-01",
+  "title": "Synthetic ledger throughput and checkpoint-recovery benchmark",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-11",
+  "execution_date": "2026-12-11",
+  "purpose": "Demonstrate accounting equivalence, event-log overhead, and checkpoint replay work for a deterministic platform workload. Not a production-capacity or trading-performance claim.",
+  "data": {
+    "source": "Generated deterministic transfer events; no market, personal, proprietary, or client data",
+    "events_per_replication": 200000,
+    "accounts": 1000,
+    "amount_minor_units": "Uniform integer from 1 through 10000",
+    "seed": 67011,
+    "replications": 5
+  },
+  "methods": {
+    "direct_loop": "Apply pre-generated transfers to integer account balances in memory; no event serialization.",
+    "event_log": "Serialize each event to JSON Lines, append to a local temporary file, apply it, flush and fsync after all events; create in-memory balance snapshots every 25000 events.",
+    "recovery": "Choose fixed crash position 173000; restore latest checkpoint (150000), replay logged events to crash position, then verify exact equality against a clean direct replay through the same position."
+  },
+  "outcomes": ["events per second for direct and event-log paths", "recovery events replayed", "exact balance reconciliation"],
+  "hypotheses": [
+    {"id":"H1","claim":"The event-log path has lower throughput than the direct in-memory loop due to serialization and append work.","analysis":"report per-replication throughput ratios and median; no inferential generalization beyond this host/workload"},
+    {"id":"H2","claim":"Checkpoint recovery replays fewer events than a full replay and reconstructs the exact ledger state.","analysis":"deterministic count and integer equality check across all replications"}
+  ],
+  "analysis": "No tuning or stopping based on outcomes. Report all five runs, median and range, hardware/runtime context where available, and exact scope. The benchmark is local and synthetic; it does not measure network, database, broker, exchange, cloud, or live trading performance.",
+  "limits": ["Local process and temporary filesystem only.", "The workload has simple integer transfers and no market data, order book, concurrency, or external services.", "Timing is host- and storage-dependent and should not be extrapolated to production capacity.", "The benchmark validates deterministic replay/accounting logic only; no regulatory or disaster-recovery certification is implied."]
+}

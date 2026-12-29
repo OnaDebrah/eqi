@@ -1,0 +1,160 @@
+{
+  "experiment_id": "C58-MKT-GRAPH-01",
+  "status": "exploratory_chronological_market_data_graph_feature_ablation",
+  "source": "Cached Yahoo Finance daily adjusted-close bars sampled monthly",
+  "snapshot_id": "market-pilot-20261212T162009Z",
+  "assets": [
+    "GOOG",
+    "GOOGL",
+    "XOM",
+    "CVX",
+    "WMT",
+    "TGT",
+    "JPM",
+    "BAC"
+  ],
+  "market_context": "SPY",
+  "graph_edges": {
+    "structural_pairs": [
+      [
+        "GOOG",
+        "GOOGL"
+      ],
+      [
+        "XOM",
+        "CVX"
+      ],
+      [
+        "WMT",
+        "TGT"
+      ],
+      [
+        "JPM",
+        "BAC"
+      ]
+    ],
+    "rewired_degree_preserving_pairs": [
+      [
+        "GOOG",
+        "XOM"
+      ],
+      [
+        "GOOGL",
+        "CVX"
+      ],
+      [
+        "WMT",
+        "JPM"
+      ],
+      [
+        "TGT",
+        "BAC"
+      ]
+    ]
+  },
+  "graph_definition": "Undirected degree-one graph; each node receives the contemporaneous feature vector of its paired neighbor.",
+  "universe_rule": "Eight current surviving US equities; graph edges are predeclared issuer/sector relationships, not point-in-time relation histories.",
+  "daily_common_start": "2004-08-19",
+  "daily_common_end": "2026-12-11",
+  "target": "next-month adjusted-close log return",
+  "own_features": [
+    "own_mom1",
+    "own_mom3",
+    "own_mom6",
+    "own_mom12",
+    "own_vol3",
+    "market_mom3",
+    "market_vol3"
+  ],
+  "graph_features": [
+    "graph_mom1",
+    "graph_mom3",
+    "graph_mom6",
+    "graph_mom12",
+    "graph_vol3"
+  ],
+  "splits": {
+    "train_origin_end": "2013-12-31",
+    "validation_start": "2014-01-31",
+    "validation_end": "2017-12-31",
+    "holdout_start": "2018-01-31",
+    "holdout_end": "2026-11-30",
+    "train_rows": 808,
+    "validation_rows": 384,
+    "holdout_rows": 856
+  },
+  "model_protocol": {
+    "models": [
+      "Training-mean baseline",
+      "Pooled own-feature ridge",
+      "Structural-graph ridge",
+      "Rewired-graph ridge"
+    ],
+    "model": "pooled ridge; penalty selected separately per feature set on validation",
+    "penalty_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "selected": {
+      "Pooled own-feature ridge": {
+        "penalty": 100.0,
+        "validation_mse_standardized": 0.4026700227921675
+      },
+      "Structural-graph ridge": {
+        "penalty": 100.0,
+        "validation_mse_standardized": 0.4026822971147593
+      },
+      "Rewired-graph ridge": {
+        "penalty": 100.0,
+        "validation_mse_standardized": 0.4026646316148077
+      }
+    },
+    "normalization": "features and target standardized from train only; final refit on train+validation",
+    "portfolio": "none; forecast diagnostics only"
+  },
+  "validation_mse_standardized": {
+    "Training-mean baseline": 0.4026479671447072,
+    "Pooled own-feature ridge": 0.4026700227921675,
+    "Structural-graph ridge": 0.4026822971147593,
+    "Rewired-graph ridge": 0.4026646316148077
+  },
+  "holdout": {
+    "Training-mean baseline": {
+      "mse_standardized": 1.0030215189443141,
+      "mse_ratio_to_mean": 1.0,
+      "r2": -0.0011505962805742342
+    },
+    "Pooled own-feature ridge": {
+      "mse_standardized": 1.0031298089801652,
+      "mse_ratio_to_mean": 1.0001079638211203,
+      "r2": -0.00125868432446552
+    },
+    "Structural-graph ridge": {
+      "mse_standardized": 1.0031465495042222,
+      "mse_ratio_to_mean": 1.0001246539157402,
+      "r2": -0.0012753936226461704
+    },
+    "Rewired-graph ridge": {
+      "mse_standardized": 1.0031288805672094,
+      "mse_ratio_to_mean": 1.0001070382049313,
+      "r2": -0.0012577576432659665
+    }
+  },
+  "holdout_mean_monthly_rank_ic": {
+    "Pooled own-feature ridge": -0.002892745883400076,
+    "Structural-graph ridge": 0.030485091232754783,
+    "Rewired-graph ridge": -0.01891410769915443
+  },
+  "limitations": [
+    "Eight current survivors, no delisted securities or point-in-time universe.",
+    "The pair graph is a fixed hypothesis graph; relation validity, publication dates, and economic strengths are not reconstructed over time.",
+    "The graph model is a transparent one-hop feature augmentation, not a learned GCN, GraphSAGE, or GAT.",
+    "A single historical path with common monthly shocks; no naive row-wise confidence intervals.",
+    "No transaction costs, portfolio construction, turnover, taxes, financing, borrow, capacity, or market impact.",
+    "The graph model has five additional predictors; the rewired degree-preserving graph is a control for generic feature expansion, but does not remove all model-selection uncertainty."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "run_utc": "2026-12-29T00:23:38.443541+00:00",
+  "chapter": 34,
+  "experiments": [
+    "C34-CALIB-01",
+    "C34-TESTS-01",
+    "C34-EVT-01",
+    "C34-STRESS-01",
+    "C34-COMP-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch34/run.py",
+  "inputs": {
+    "research/experiments/ch34/run.py": "a9efa4c48e5b3ab178525689f69b0d5dfbcf0e99e55541e66ba982656ccd5ce4",
+    "research/experiments/ch34/protocol.md": "a377169c54b8a10fe5c06af12698bb1d549a1cf55ec8387e5cf40b60b2ac7bb2",
+    "evoquant/python/evoquant/risk/tail.py": "f0bd231bb6eb052900d45968f916079a164d6d1b4f0bb7b2908c72df144d92b6"
+  },
+  "outputs": {
+    "calib.tex": "24eb7dcac073e9c35dc58e9496cc48bc33786b5c247731cd59940cc81079c830",
+    "component.tex": "24fd455cf5a735cbe03b4109ad0ce3b50bc210b7094800f720b08ee03c19b094",
+    "evt.tex": "c85dd3a2d5d030353937a22842ec67e8cc77e2671f897921453f799669798a5d",
+    "hits.pdf": "cf32968edd33be90aea85cb40388e303fc8c4ad23dc57553fdb1ff7c875077d2",
+    "losses.pdf": "ef7b833dc028d0959a125a0493b9d967c19f6bf6e062d015c51bfc71add9e6e8",
+    "market_summary.tex": "f6f3c6adb6ef5bc2870770b5b75c4cd9732366a4b8fc005bd1990477e19f8c9b",
+    "market_var.pdf": "1e71206106c7ab2632a8ecf595fb07fbd3ecdd01522fc09301a2bb8f646e94d0",
+    "qq.pdf": "bcc9531c1284c3a2af6144e1a1f52527c53f92120d0160abcea846ef60ba1e7a",
+    "stress.tex": "7bad87ad7e8f75ac27bf771362794e69f5c6f3cfe042a161cd71027787cf3da0",
+    "tests.tex": "5603c6443f98003a5a924f956aa9c99629ced02c633b57d464db7304f6f49a61"
+  }
+}

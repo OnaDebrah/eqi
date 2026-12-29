@@ -1,0 +1,146 @@
+experiment_id,chapter,benchmark_id,manifest_path,status
+C65-AGENT-01,65,D19,research/experiments/ch65/manifest.json,preregistered and executed; 300 synthetic replications; equal 24-call budgets; no market data or LLM
+C64-SCM-01,64,D19,research/experiments/ch64/manifest.json,preregistered and executed; 500 synthetic replications; no market data
+C47-SELECT-01,47,B10,research/experiments/ch47/manifest.json,executed; 10000 null candidates; synthetic only
+C48-WF-01,48,B11,research/experiments/ch48/manifest.json,executed; 500 synthetic replications; no market data
+C49-FEATURE-01,49,B12,research/experiments/ch49/manifest.json,exploratory pilot; 300 synthetic replications; no directional hypotheses registered
+C49-FEATURE-02,49,B12,research/experiments/ch49/confirmatory_manifest.json,executed; preregistered hypotheses; 300 synthetic replications; no market data
+C46-METRIC-01,46,B10,research/experiments/ch46/manifest.json,executed; controlled synthetic metric study; no market data
+C45-ENGINE-01,45,B10,research/experiments/ch45/manifest.json,preregistered synthetic design; fixture and cross-language execution pending
+C23-CURVE-01,23,B07,research/experiments/ch23/manifest.json,executed; synthetic only
+C23-CAL-01,23,B07,research/experiments/ch23/manifest.json,executed; synthetic only
+C23-HEDGE-01,23,B07,research/experiments/ch23/manifest.json,executed; synthetic only
+C23-CREDIT-01,23,B07,research/experiments/ch23/manifest.json,executed; synthetic only
+C24-STRUCT-01,24,B07,research/experiments/ch24/manifest.json,executed; synthetic only
+C24-SURF-01,24,B07,research/experiments/ch24/manifest.json,executed; synthetic only
+C24-HEDGE-01,24,B07,research/experiments/ch24/manifest.json,executed; synthetic only
+C24-VRP-01,24,B07,research/experiments/ch24/manifest.json,executed; synthetic only
+C24-DISP-01,24,B07,research/experiments/ch24/manifest.json,executed; synthetic only
+C25-SIGNAL-01,25,B03,research/experiments/ch25/manifest.json,executed; synthetic only
+C25-PERF-01,25,B03,research/experiments/ch25/manifest.json,executed; synthetic only
+C25-PERF-02,25,B03,research/experiments/ch25/manifest.json,executed; synthetic only
+C25-VOL-01,25,B03,research/experiments/ch25/manifest.json,executed; synthetic only
+C25-COST-01,25,B03,research/experiments/ch25/manifest.json,executed; synthetic only
+C25-CRISIS-01,25,B03,research/experiments/ch25/manifest.json,executed; synthetic only
+C26-CS-01,26,B03,research/experiments/ch26/manifest.json,executed; synthetic only
+C26-TS-01,26,B03,research/experiments/ch26/manifest.json,executed; synthetic only
+C26-TURN-01,26,B03,research/experiments/ch26/manifest.json,executed; synthetic only
+C26-CRASH-01,26,B03,research/experiments/ch26/manifest.json,executed; synthetic only
+C26-RESID-01,26,B03,research/experiments/ch26/manifest.json,executed; synthetic only
+C26-LEG-01,26,B03,research/experiments/ch26/manifest.json,executed; synthetic only
+C26-HOLD-01,26,B03,research/experiments/ch26/manifest.json,executed; synthetic only
+C27-OU-01,27,B04,research/experiments/ch27/manifest.json,executed; synthetic only
+C27-Z-01,27,B04,research/experiments/ch27/manifest.json,executed; synthetic only
+C27-BREAK-01,27,B04,research/experiments/ch27/manifest.json,executed; synthetic only
+C27-XS-01,27,B04,research/experiments/ch27/manifest.json,executed; synthetic only
+C27-EXIT-01,27,B04,research/experiments/ch27/manifest.json,executed; synthetic only
+C29-SINGLE-01,29,B05,research/experiments/ch29/manifest.json,executed; synthetic only
+C29-COMPOSITE-01,29,B05,research/experiments/ch29/manifest.json,executed; synthetic only
+C29-SECTOR-01,29,B05,research/experiments/ch29/manifest.json,executed; synthetic only
+C29-TURN-01,29,B05,research/experiments/ch29/manifest.json,executed; synthetic only
+C29-REGIME-01,29,B05,research/experiments/ch29/manifest.json,executed; synthetic only
+C30-CARRY-01,30,,research/experiments/ch30/manifest.json,executed; synthetic only; no external benchmark replication
+C30-SEASON-01,30,,research/experiments/ch30/manifest.json,executed; synthetic only; no external benchmark replication
+C30-EVENT-01,30,,research/experiments/ch30/manifest.json,executed; synthetic only; no external benchmark replication
+C30-INTEGRATE-01,30,,research/experiments/ch30/manifest.json,executed; synthetic only; no external benchmark replication
+C31-DECOMP-01,31,B05,research/experiments/ch31/manifest.json,executed; synthetic only
+C31-WEIGHTS-01,31,B05,research/experiments/ch31/manifest.json,executed; synthetic only
+C31-BUDGET-01,31,B05,research/experiments/ch31/manifest.json,executed; synthetic only
+C31-LEVER-01,31,B05,research/experiments/ch31/manifest.json,executed; synthetic only
+C31-DYN-01,31,B05,research/experiments/ch31/manifest.json,executed; synthetic only
+C32-WALK-01,32,B05,research/experiments/ch32/manifest.json,executed; synthetic only
+C32-INJECT-01,32,B05,research/experiments/ch32/manifest.json,executed; synthetic only
+C32-PRICE-01,32,B05,research/experiments/ch32/manifest.json,executed; synthetic only
+C32-WASS-01,32,B05,research/experiments/ch32/manifest.json,executed; synthetic only
+C32-WEIGHTS-01,32,B05,research/experiments/ch32/manifest.json,executed; synthetic only
+C32-RADIUS-01,32,B05,research/experiments/ch32/manifest.json,executed; synthetic only
+C32-AVERSION-01,32,B05,research/experiments/ch32/manifest.json,executed; synthetic only
+C33-CLUSTER-01,33,B05,research/experiments/ch33/manifest.json,executed; synthetic only
+C33-HRP-01,33,B05,research/experiments/ch33/manifest.json,executed; synthetic only
+C33-LINK-01,33,B05,research/experiments/ch33/manifest.json,executed; synthetic only
+C33-STAB-01,33,B05,research/experiments/ch33/manifest.json,executed; synthetic only
+C33-DENDRO-01,33,B05,research/experiments/ch33/manifest.json,executed; synthetic only
+C34-CALIB-01,34,B05,research/experiments/ch34/manifest.json,executed; synthetic only
+C34-TESTS-01,34,B05,research/experiments/ch34/manifest.json,executed; synthetic only
+C34-EVT-01,34,B05,research/experiments/ch34/manifest.json,executed; synthetic only
+C34-STRESS-01,34,B05,research/experiments/ch34/manifest.json,executed; synthetic only
+C34-COMP-01,34,B05,research/experiments/ch34/manifest.json,executed; synthetic only
+C36-IDENTITY-01,36,,research/experiments/ch36/manifest.json,executed; synthetic only; see manifest and review
+C36-MPC-01,36,,research/experiments/ch36/manifest.json,executed; synthetic only; see manifest and review
+C36-PARETO-01,36,,research/experiments/ch36/manifest.json,executed; synthetic only; see manifest and review
+C36-TERMINAL-01,36,,research/experiments/ch36/manifest.json,executed; synthetic only; see manifest and review
+C35-EST-01,35,B05,research/experiments/ch35/manifest.json,executed; synthetic only
+C35-DELAY-01,35,B05,research/experiments/ch35/manifest.json,executed; synthetic only
+C35-ALLOC-01,35,B05,research/experiments/ch35/manifest.json,executed; synthetic only
+C35-CP-01,35,B05,research/experiments/ch35/manifest.json,executed; synthetic only
+C35-UNC-01,35,B05,research/experiments/ch35/manifest.json,executed; synthetic only
+C37-BOOK-01,37,B09,research/experiments/ch37/manifest.json,executed; synthetic only
+C37-IMB-01,37,B09,research/experiments/ch37/manifest.json,executed; synthetic only
+C37-SPREAD-01,37,B09,research/experiments/ch37/manifest.json,executed; synthetic only
+C37-QUEUE-01,37,B09,research/experiments/ch37/manifest.json,executed; synthetic only
+C37-FRAG-01,37,B09,research/experiments/ch37/manifest.json,executed; synthetic only
+C38-IS-01,38,B09,research/experiments/ch38/manifest.json,executed; synthetic only
+C38-IMPACT-01,38,B09,research/experiments/ch38/manifest.json,executed; synthetic only
+C38-CAPACITY-01,38,B09,research/experiments/ch38/manifest.json,executed; synthetic only
+C38-SLIP-01,38,B09,research/experiments/ch38/manifest.json,executed; synthetic only
+C39-FRONTIER-01,39,B09,research/experiments/ch39/manifest.json,executed; synthetic only
+C39-SENS-01,39,B09,research/experiments/ch39/manifest.json,executed; synthetic only
+C39-URGENCY-01,39,B09,research/experiments/ch39/manifest.json,executed; synthetic only
+C39-VOLUME-01,39,B09,research/experiments/ch39/manifest.json,executed; synthetic only
+C39-ADAPT-01,39,B09,research/experiments/ch39/manifest.json,executed; synthetic only
+C41-FEAS-01,41,B09,research/experiments/ch41/manifest.json,executed; synthetic only; oracle Hawkes parameters; queue priority not simulated
+C43-DATA-01,43,B11,research/experiments/ch43/manifest.json,executed; deterministic synthetic data only; mechanical failure-mode demonstration
+C44-SEARCH-01,44,B11,research/experiments/ch44/manifest.json,executed; synthetic objective only; equal 24-trial budgets; no financial data
+C42-LADDER-01,42,B10,research/experiments/ch42/manifest.json,executed; synthetic only
+C42-SCALING-01,42,B10,research/experiments/ch42/manifest.json,executed; synthetic only
+C42-THREADS-01,42,B10,research/experiments/ch42/manifest.json,executed; synthetic only
+C42-OPENMP-01,42,B10,research/experiments/ch42/manifest.json,executed; synthetic only
+C42-PRECISION-01,42,B10,research/experiments/ch42/manifest.json,executed; synthetic only
+C42-MC-01,42,B10,research/experiments/ch42/manifest.json,executed; synthetic only
+C50-SHRINK-01,50,B12,research/experiments/ch50/manifest.json,aborted before results; no analysis
+C50-SHRINK-02,50,B12,research/experiments/ch50/confirmatory_manifest.json,executed; 30 synthetic replications per condition; no market data
+C52-KERNEL-01,52,B12,research/experiments/ch52/manifest.json,aborted before results; simplified SMO iteration cap; no analysis
+C52-KERNEL-02,52,B12,research/experiments/ch52/confirmatory_manifest.json,aborted before results; exact-kernel dual runtime exceeded budget; no analysis
+C52-KERNEL-03,52,B12,research/experiments/ch52/rff_manifest.json,aborted before results; mini-batch execution overhead; no analysis
+C52-KERNEL-04,52,B12,research/experiments/ch52/fullbatch_manifest.json,executed exploratory; regime comparison lacked common random draws
+C52-KERNEL-05,52,B12,research/experiments/ch52/paired_manifest.json,executed; 5 paired synthetic replications per design; results and figures archived; no market data
+C51-TREE-01,51,B11,research/experiments/ch51/manifest.json,executed; synthetic only
+C51-FOREST-01,51,B11,research/experiments/ch51/manifest.json,executed; synthetic only
+C51-BOOST-01,51,B11,research/experiments/ch51/manifest.json,executed; synthetic only
+C51-IMPORT-01,51,B11,research/experiments/ch51/manifest.json,executed; synthetic only
+C51-PD-01,51,B11,research/experiments/ch51/manifest.json,executed; synthetic only
+C51-FAIL-01,51,B11,research/experiments/ch51/manifest.json,executed; synthetic only
+C51-MODELS-01,51,B11,research/experiments/ch51/manifest.json,executed; synthetic only
+C53-REGIME-01,53,B13,research/experiments/ch53/exploratory_results_C53-REGIME-01.json,exploratory; preceded saved protocol; not pooled
+C53-REGIME-02,53,B13,research/experiments/ch53/manifest.json,executed; preregistered synthetic Gaussian regime recovery only
+C54-ENSEMBLE-01,54,B14,research/experiments/ch54/manifest.json,executed; preregistered synthetic signal comparison only; no market data
+C55-ANN-01,55,B13,research/experiments/ch55/manifest.json,executed; preregistered synthetic nonlinear forecast comparison; no market data
+C56-TEMP-01,56,B13,research/experiments/ch56/manifest.json,executed; preregistered synthetic temporal forecast comparison; no market data
+C57-ATTN-01,57,B13,research/experiments/ch57/manifest.json,executed; preregistered synthetic attention-pooling comparison; no market data
+C57-BASE-02,57,B13,research/experiments/ch57/manifest_base.json,executed; matched-budget LSTM and TCN on the C57-ATTN-01 process; gradients checked against finite differences; no market data
+C57-CONTEXT-03,57,B13,research/experiments/ch57/manifest_context.json,executed; context-length ablation L in 4,8,16,32; twelve replications; no market data
+C58-GRAPH-01,58,,research/experiments/ch58/manifest.json,executed; amended small synthetic graph feature-aggregation ablation; no market data
+C59-RL-01,59,,research/experiments/ch59/manifest.json,executed; tabular Q versus fixed signal and flat baselines; synthetic only
+C60-DRL-01,60,,research/experiments/ch60/manifest.json,executed; neural policy gradient versus allocation baselines on preregistered synthetic regimes; no market data
+C61-TEXT-01,61,,research/experiments/ch61/manifest.json,executed; price-only versus available synthetic text and event-date leakage diagnostic; no market data
+C62-RAG-01,62,,research/experiments/ch62/manifest.json,executed; deterministic synthetic as-of retrieval and stale-prior comparison; no actual LLM or market data
+C63-SEARCH-01,63,,research/experiments/ch63/manifest.json,executed; preregistered equal-budget manual/random/toy-genetic search; synthetic null and planted-signal panels; no market data or LLM
+C66-FED-01,66,D19,research/experiments/ch66/manifest.json,preregistered and executed; 300 synthetic replications; pooled versus federated versus local OLS; no market data or privacy guarantee
+C67-PLAT-01,67,D19,research/experiments/ch67/manifest.json,preregistered and executed; 5 synthetic 200000-event runs; local throughput and checkpoint replay; no market or client data
+C68-SEARCH-01,68,D19,research/experiments/ch68/manifest.json,preregistered and executed; 200 synthetic replications; equal 25-evaluation budgets; no market data
+C69-ALLOC-01,69,D20,research/experiments/ch69/manifest.json,executed exploratory synthetic allocation comparison; 12 replications x 120 months; alpha decay and rotating correlation regimes; no market data; wide uncertainty
+C70-FAULT-01,70,B15,research/experiments/ch70/manifest.json,executed; fault injection on a synthetic day; no live or paper trading data
+C70-PRETRADE-01,70,B15,research/experiments/ch70/manifest.json,executed; simulated order tickets
+C70-RECON-01,70,B15,research/experiments/ch70/manifest.json,executed; simulated fill loss
+C70-MONITOR-01,70,B15,research/experiments/ch70/manifest.json,executed; Poisson arrivals
+C70-LATENCY-01,70,B15,research/experiments/ch70/manifest.json,executed; synthetic random-walk paths
+C71-GOV-01,71,"D19,D20",research/experiments/ch71/manifest.json,executed preregistered synthetic drift-monitor comparison and model-version gate; 300 residual paths; no market or personal data
+C72-AUTONOMY-01,72,"D19,D20",research/experiments/ch72/manifest.json,"executed preregistered synthetic comparison of static, constrained optimized, adaptive and bounded-autonomous allocation; 100 panels; no market data"
+C26-MKT-01,26,B03,research/experiments/vol1_market/results.json,"preregistered and executed; historical research portfolios; positive, inconclusive"
+C25-MKT-01,25,B03,research/experiments/vol1_market/results.json,"preregistered and executed; historical research portfolios; positive, inconclusive"
+C27-MKT-01,27,B04,research/experiments/vol1_market/results.json,preregistered and executed; historical research portfolios; not supported
+C29-MKT-01,29,B05,research/experiments/vol1_market/results.json,"preregistered and executed; historical research portfolios; positive, inconclusive"
+C29-MKT-02,29,B05,research/experiments/vol1_market/results.json,"preregistered and executed; historical research portfolios; positive, inconclusive"
+C29-MKT-03,29,B05,research/experiments/vol1_market/results.json,preregistered and executed; historical research portfolios; not supported
+C29-MKT-04,29,B05,research/experiments/vol1_market/results.json,preregistered and executed; historical research portfolios; not supported
+C29-MKT-05,29,B05,research/experiments/vol1_market/results.json,"preregistered and executed; historical research portfolios; positive, inconclusive"

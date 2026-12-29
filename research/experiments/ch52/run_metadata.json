@@ -1,0 +1,19 @@
+{
+  "experiment_id": "C52-KERNEL-05",
+  "run_utc": "2026-12-11T13:27:57.430819+00:00",
+  "git_head": "5074e405702dbcdea877a9e88b824ac49a9a33ad",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "MPLCONFIGDIR=/tmp/qie-mpl OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python research/experiments/ch52/run.py",
+  "synthetic_data_only": true,
+  "input_output_sha256": {
+    "research/experiments/ch52/paired_manifest.json": "b50eb95019e74b8e8160206e6981f6739ccb44b61b596cd3c80b16f20f4d9637",
+    "research/experiments/ch52/run.py": "71d1bc9f7ce1b5103066c36df89c5268b4902655108b2ca07546cde323b39391",
+    "research/experiments/ch52/results.json": "3180c97d6b0bd29fda5441678c6fe081fd4e64c659a3eabe7350e64266217851",
+    "research/experiments/ch52/results_table.tex": "cd2fe77ac90dec64c87d079c78e4bb897df8dc9039f380352f93ed4ac674ed45",
+    "research/experiments/ch52/kernel_comparison.pdf": "4eeaf00efa71567a66315f6c64e0c3b9946167978a75bf9ca443c0410b8f1cfb",
+    "research/experiments/ch52/kernel_geometry.pdf": "d9fbdacce87d85397178357bc28ba1ee35ea33e9dd53d38fc3e88e4136fdc7d9"
+  }
+}

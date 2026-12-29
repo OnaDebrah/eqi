@@ -1,0 +1,45 @@
+{
+  "data_source": "Yahoo Finance adjusted-close total-return histories, locally retained CSVs",
+  "symbols": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "first_common_level_date": "2006-02-06",
+  "last_common_level_date": "2026-12-11",
+  "first_evaluation_date": "2007-02-06",
+  "last_evaluation_date": "2026-12-11",
+  "window_sessions": 250,
+  "portfolio": "equal initial dollars, fixed quantities thereafter",
+  "methods": "250-session rolling historical and normal VaR/ES; next session evaluated",
+  "results": {
+    "Historical": {
+      "hit_rate_95_pct": 5.7057057057057055,
+      "hit_rate_99_pct": 1.6216216216216217,
+      "kupiec_99_p": 5.1002201549933485e-05,
+      "independence_99_p": 0.002145552316927342,
+      "realized_tail_mean_to_mean_forecast_es": 1.1096725767376008
+    },
+    "Normal": {
+      "hit_rate_95_pct": 5.205205205205205,
+      "hit_rate_99_pct": 2.0820820820820822,
+      "kupiec_99_p": 1.936861578072239e-11,
+      "independence_99_p": 0.0003251382863356205,
+      "realized_tail_mean_to_mean_forecast_es": 1.2670104176410872
+    }
+  },
+  "limitations": [
+    "exploratory ETF sample, not a point-in-time security universe",
+    "retrospectively adjusted total-return prices",
+    "no transaction costs, financing, taxes, or liquidity adjustment",
+    "overlapping rolling estimates and one selected basket limit inference"
+  ]
+}

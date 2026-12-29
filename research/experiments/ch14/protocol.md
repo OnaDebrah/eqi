@@ -1,0 +1,3 @@
+# C14 — twelve-round allocation experiment
+
+Before running, fix the eighteen designs in run.py. True and forecast probabilities can differ. The net win is b times the stake, a loss consumes the stake, cash earns zero, and the maximum allocation is 95%. Compare forecast Kelly, half of capped forecast Kelly, a fixed 10% allocation, and a 10% one-period forecast volatility target. Enumerate every ordered path. Measure log growth, mean terminal wealth, loss probability and probability of reaching 25% peak drawdown. Expect oracle Kelly to maximize growth and persistent optimistic errors to hurt it. Synthetic data only. No fitted inputs or parameter search. Run python3 research/experiments/ch14/run.py from the root to regenerate cases.tex.

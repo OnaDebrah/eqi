@@ -1,0 +1,21 @@
+{
+  "snapshot": "datasets/raw/chapter43-alfred-gdp-20261212",
+  "series_id": "A191RL1Q225SBEA",
+  "series_description": "Real Gross Domestic Product: Percent Change from Preceding Quarter, Seasonally Adjusted Annual Rate",
+  "common_observations": 46,
+  "first_observation": "2014Q3",
+  "last_observation": "2025Q4",
+  "mean_absolute_revision_percentage_points": 0.9369565217391304,
+  "median_absolute_revision_percentage_points": 0.5999999999999996,
+  "p90_absolute_revision_percentage_points": 1.9999999999999998,
+  "maximum_absolute_revision_percentage_points": 4.899999999999999,
+  "sign_changes_initial_to_latest": 2,
+  "largest_revision_period": "2020Q2",
+  "largest_revision_percentage_points": 4.899999999999999,
+  "limitations": [
+    "Initial-release and latest-vintage values are a revision comparison, not a fully reconstructed vendor information set.",
+    "The series is not joined to exact release timestamps or strategy decision timestamps.",
+    "Revision magnitudes do not establish trading impact or forecast performance.",
+    "FRED/ALFRED coverage and vintage semantics are source-specific."
+  ]
+}

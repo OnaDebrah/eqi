@@ -1,0 +1,16 @@
+{
+  "experiment_id": "C65-AGENT-MKT-01",
+  "trace_sha256": "593862de3638ab437f1e0ba95d5a40d58b6f7c609035cecfde60a8a5906ac45f",
+  "audit_type": "deterministic_posthoc_check_of_archived_tool_outputs_and_simple_claims",
+  "tool_budget": 3,
+  "executed_successfully": 3,
+  "rejected_after_budget": 2,
+  "spy_t_plus_1_negative_event_count_from_tool_rows": 8,
+  "model_spy_t_plus_1_negative_count_claims": [
+    7
+  ],
+  "count_claim_matches_rows": false,
+  "response_json_parse_error": null,
+  "model_requested_excess_calls": true,
+  "scope_limit": "This checks the archived numerical count and tool budget only; it is not a general factuality, causal-validity, or agent-capability evaluation."
+}

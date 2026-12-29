@@ -1,0 +1,57 @@
+{
+  "experiment_id": "C45-ENGINE-01",
+  "chapter": 45,
+  "status": "executed",
+  "registered_on": "2026-12-11",
+  "question": "Do independent Python vectorized and C++ event-ledger implementations reconcile under matched semantics, and how does same-close unlimited-capacity execution change a deterministic synthetic account path versus next-open participation-capped execution?",
+  "data": {
+    "type": "synthetic_only",
+    "instruments": 2,
+    "currency": "USD",
+    "sessions": [
+      "2025-01-06",
+      "2025-01-07",
+      "2025-01-08",
+      "2025-01-09",
+      "2025-01-10",
+      "2025-01-13"
+    ],
+    "fixture": "fixture.csv",
+    "market_data_or_licensed_data": false
+  },
+  "initial_cash_usd": 100000,
+  "baseline": {
+    "signal_decision": "after_close_t",
+    "eligible_execution": "next_session_open",
+    "participation_cap": 0.1,
+    "fee_usd_per_filled_order": 1.0,
+    "adverse_half_spread_usd_per_share": 0.02,
+    "leverage": false,
+    "residual_order": "cancel_at_session_end",
+    "valuation": "session_close"
+  },
+  "comparator": {
+    "execution": "same_close_as_signal",
+    "participation_cap": "unbounded",
+    "other_costs": "same_as_baseline"
+  },
+  "hypotheses": {
+    "H1": "Per-event Python and C++ ledger states reconcile within USD 0.000001 on the fixed fixture.",
+    "H2": "The same-close unlimited-capacity comparator differs from the baseline when the fixture includes a price gap or requested quantity above eligible capacity."
+  },
+  "primary_estimands": [
+    "maximum absolute per-event difference in cash, positions, and marked equity between implementations",
+    "difference in ending marked equity between comparator and baseline in USD and as a fraction of initial cash"
+  ],
+  "stopping_rule": "Fixed six-session fixture; no tuning or rerun with changed assumptions. Any changed protocol is a new exploratory run.",
+  "execution": {
+    "executed_on": "2026-12-28",
+    "protocol_details": "protocol.md",
+    "python_runner": "run.py, vectorized.py",
+    "cpp_source": "engine.cpp, account.hpp",
+    "results": "results.json",
+    "hashes_before_run": "freeze.json",
+    "independent_review": "not done"
+  },
+  "interpretation_limit": "A deterministic synthetic fixture demonstrates implementation conformance and mechanical sensitivity only; it does not estimate real-market fill quality, capacity, or profitability."
+}

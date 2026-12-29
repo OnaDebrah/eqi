@@ -1,0 +1,38 @@
+{
+  "run_utc": "2026-12-29T00:58:52.457191+00:00",
+  "chapter": 24,
+  "experiments": [
+    "C24-STRUCT-01",
+    "C24-SURF-01",
+    "C24-HEDGE-01",
+    "C24-VRP-01",
+    "C24-DISP-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch24/run.py",
+  "inputs": {
+    "research/experiments/ch24/run.py": "569a0fe2070dcc149d745a027d6bf14cfef6f06402a950cafc88336aa58d172e",
+    "research/experiments/ch24/protocol.md": "27a154fbd5833248a0310f89b3a6aa0a5e4f7883d8f2042e2378757384527804",
+    "evoquant/python/evoquant/pricing/strategies.py": "7555292f5159b81607f0347a28bd2be88dee54d1e171e86a4c4cbd8c49f1584a",
+    "evoquant/python/evoquant/pricing/black_scholes.py": "d174b17fb1842cdaeb26916ab59b9e5873cc6fefcd59df24ab6783e0988e3166"
+  },
+  "outputs": {
+    "dispersion.tex": "377cfef47139133e2e081849b8b4c78bb596f1bff04756513f16accda92f53a0",
+    "distributions.tex": "5eac42139eda99007fcea09363c83c232afcd21ee98cb2826a0924a9e616dc99",
+    "greeks.tex": "20090f06ded6df2b8dc49a632b4619c7b279998fccd331c84f337134868c5c47",
+    "hedge.pdf": "49c9d7c0d74056b459f323f5c03de04938e6ff5eb7813d668015ab3d1dd07914",
+    "hedge.tex": "5c578136c7094051b6ea484807688bac94e5e6be548cf5bf1268fe2839fbde03",
+    "implied_corr.tex": "c6f858cf9b4c587992107cd6042dd36db5482e3847fd0218641c0abce183bc1d",
+    "payoffs.pdf": "d4e55a17f400e383b6c7707fea290cc66a792f0a9a0a6c9266cd755ff3c898e8",
+    "structure.tex": "0f3170067f919ab143e2be1c4445ab00477b7c0f10b2f30ae5a21205922667b6",
+    "surface.pdf": "317fba79ceedcc029eb4575be28c5e01c047ef58f1cc6b1cd97e89f44b74b0a8",
+    "surface.tex": "2bde7120bb6ffd84d54affa26ac82dce16dcd527e0fa0a673a027517b4385156",
+    "tails.pdf": "dbecec84864dbd82c3f4a4e2368d5849d3cf169719b828a6855d316dbf9ca35e",
+    "vrp.tex": "41097d3ad64a8a17b8f0a6f0783a07faaabe74fe39301750f0c70c2c3a92d568"
+  }
+}

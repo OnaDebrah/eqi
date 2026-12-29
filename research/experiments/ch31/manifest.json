@@ -1,0 +1,40 @@
+{
+  "run_utc": "2026-12-29T09:03:11.422971+00:00",
+  "chapter": 31,
+  "experiments": [
+    "C31-DECOMP-01",
+    "C31-WEIGHTS-01",
+    "C31-BUDGET-01",
+    "C31-LEVER-01",
+    "C31-DYN-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch31/run.py",
+  "inputs": {
+    "research/experiments/ch31/run.py": "95cd26ca8d1c72b7c75eda73e37c2e3e9bfc2335bb276674a6ff1ea549d22cc7",
+    "research/experiments/ch31/protocol.md": "fc51d4704d20470099dbbc1c6588e68a1478c1f47d0ec597151bb71198755fef",
+    "evoquant/python/evoquant/strategies/risk_parity.py": "2f0ff9a18349ab64046b5c1e6261ca40daf4582a8e09d036bc5588b9cba14ed7"
+  },
+  "outputs": {
+    "budget.tex": "871332421e72b5650726407d45746b38eafbd2b216ebb113c9bdbb3554190826",
+    "decomp.pdf": "85c43fefe8651433c7a498331c7491b1513bc0b04993e8a1a495511df2145aa5",
+    "decomp.tex": "b6dfd26a7fe8a2bacc8c86d1654b98d4ec42bf8638ff1aac95dab586e8ce4871",
+    "dynamic.tex": "e546342a61365fbc1f3809385322908cdb9e40e586c21784251a79b08bf4287b",
+    "estimators.pdf": "56b95a4b58c33ef58c4809e87bbbb25b4c4e3ba0e254c5b7b549d1f4a1cf2855",
+    "estimators.tex": "5060dd5205885be623ec047c9eac7222157dcfa8358dc8e3244523a03959a227",
+    "factor.pdf": "6e5de29576cc9696755af940f906c4eb0eeda47828354f3be889e205a77902ef",
+    "factor.tex": "aa647239095ab02b8c695dab77ff89d784fbdbd587bbab6f9a29fb930136fd7b",
+    "leverage.tex": "7fda3768e6eed6cd4bacac0c635f09c2eb0e1ea8a4e3218f02ff91fdcda94f5c",
+    "market_risk_parity.pdf": "6b20cf18bf540ee6af7f2580b6aeea4caa7196241bef771bc038509d91e1cd6e",
+    "paths.pdf": "6257f182363061634dc28c697563ee6ffd286197871eb2c44d96dc96a5cb6051",
+    "utility.pdf": "03e11dc7d8e8da07a22cd8c902ae36329f650024f191f4c3f5d082ed8bb251f3",
+    "utility.tex": "2fc9b78ce96d082fc26e4c883cbdb4e7d32f2973ae99f4ae9309b1987929c7a6",
+    "weights.pdf": "91b988c49d2f1eab15e375420b53e6f84ce196c5b50be2de2bc733a697a8790b",
+    "weights.tex": "e15bd6e747c73dec0f6b578d671b9f5e69efeb761f0c8027ed5026c1a98d8c96"
+  }
+}

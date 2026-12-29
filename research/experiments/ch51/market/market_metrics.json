@@ -1,0 +1,111 @@
+{
+  "experiment_id": "C51-MKT-TREES-01",
+  "status": "exploratory_chronological_market_data_illustration",
+  "source": "Cached Yahoo Finance daily adjusted-close bars sampled monthly",
+  "snapshot_id": "market-pilot-20261212T162009Z",
+  "universe": [
+    "GOOG",
+    "GOOGL",
+    "XOM",
+    "CVX",
+    "WMT",
+    "TGT",
+    "JPM",
+    "BAC"
+  ],
+  "universe_rule": "Eight current surviving US equity share symbols selected as four within-sector or share-class pairs; not point-in-time or survivorship-free.",
+  "sample": {
+    "common_daily_start": "2004-08-19",
+    "common_daily_end": "2026-12-11",
+    "training_feature_end": "2014-12-31",
+    "validation_feature_start": "2015-01-31",
+    "validation_feature_end": "2018-12-31",
+    "holdout_feature_start": "2019-01-31",
+    "holdout_feature_end": "2026-10-31",
+    "train_rows": 904,
+    "validation_rows": 384,
+    "refit_rows": 1288,
+    "holdout_rows": 752
+  },
+  "features": [
+    "own_momentum_1m",
+    "own_momentum_3m",
+    "own_momentum_6m",
+    "own_momentum_12m",
+    "own_volatility_3m",
+    "market_momentum_3m",
+    "market_volatility_3m"
+  ],
+  "target": "next-month adjusted-close log return; month-end information predicts the following month",
+  "selection": {
+    "tree_depth_grid": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selected_tree_depth": 1,
+    "boosting_tree_grid": [
+      25,
+      50,
+      80,
+      120
+    ],
+    "selected_boosting_trees": 25,
+    "validation_mse": {
+      "Training-mean baseline": 0.0036166311262055377,
+      "OLS": 0.0038247793354809537,
+      "Tree depth 1": 0.0036057291247048647,
+      "Tree depth 2": 0.0036124570451624566,
+      "Tree depth 3": 0.003858879888552311,
+      "Tree depth 4": 0.003924949354934776,
+      "Tree depth 5": 0.003941211643994484,
+      "Random forest (80 trees)": 0.0036641078202368504,
+      "Boosting (25 trees)": 0.003704616993829237,
+      "Boosting (50 trees)": 0.0037723557736423683,
+      "Boosting (80 trees)": 0.003777956471170161,
+      "Boosting (120 trees)": 0.003817008615238338
+    },
+    "selection_rule": "minimum validation MSE; shallower tree or fewer boosting trees breaks ties"
+  },
+  "holdout": {
+    "Training-mean baseline": {
+      "mse": 0.0067653620793321914,
+      "mse_ratio_to_baseline": 1.0,
+      "r2": -0.006499541129832087,
+      "mean_monthly_cross_sectional_spearman_ic": 0.005825734549138808
+    },
+    "OLS": {
+      "mse": 0.006998658927386408,
+      "mse_ratio_to_baseline": 1.0344840150931354,
+      "r2": -0.04120768649738715,
+      "mean_monthly_cross_sectional_spearman_ic": -0.0559777102330294
+    },
+    "Tree depth 1": {
+      "mse": 0.006808841297396177,
+      "mse_ratio_to_baseline": 1.0064267392571362,
+      "r2": -0.012968051243100964,
+      "mean_monthly_cross_sectional_spearman_ic": 0.005825734549138808
+    },
+    "Random forest (80 trees)": {
+      "mse": 0.006789437901036699,
+      "mse_ratio_to_baseline": 1.0035586893091883,
+      "r2": -0.010081360286553931,
+      "mean_monthly_cross_sectional_spearman_ic": -0.04559270516717327
+    },
+    "Boosting (25 trees)": {
+      "mse": 0.006637484848345934,
+      "mse_ratio_to_baseline": 0.9810982428602136,
+      "r2": 0.012525068757910263,
+      "mean_monthly_cross_sectional_spearman_ic": 0.012158054711246197
+    }
+  },
+  "limitations": [
+    "Eight current symbols are a small selected universe, include paired share classes and omit delisted securities; results are not point-in-time or survivorship-free.",
+    "Adjusted closes are retrospective total-return proxies; vendor data can be corrected and historical adjusted values can change.",
+    "Asset-month rows share market dates and common shocks; no independent-row confidence interval is claimed.",
+    "One validation interval selects tree depth and boosting length; the holdout is descriptive and should not be repeatedly reused for redesign.",
+    "Forecast metrics only: no portfolio construction, transaction costs, financing, taxes, market impact, capacity or risk constraints."
+  ]
+}

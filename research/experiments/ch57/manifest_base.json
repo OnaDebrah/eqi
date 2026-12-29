@@ -1,0 +1,18 @@
+{
+  "experiment_id": "C57-BASE-02",
+  "status": "preregistered",
+  "registered_on": "2026-12-11",
+  "question": "On the identical windows, splits and early-stopping protocol as C57-ATTN-01, do a one-layer LSTM and a three-layer dilated causal convolution (TCN) beat the one-head attention-pooling encoder, AR(5), ridge ARX and histogram boosting on chronological next-step MSE?",
+  "motivation": "C57-ATTN-01 recorded an exception: it did not run the blueprint's matched-budget Transformer/LSTM/TCN comparison. This experiment closes it on the chapter's synthetic process.",
+  "design": "The 24 replications, data-generating process, split boundaries, scaling and target standardisation of C57-ATTN-01 are reused unchanged. AR(5), ridge ARX, boosting and the attention encoder are taken from the archived per-replication results of C57-ATTN-01 so that every comparison is paired on the same window; the LSTM and TCN are fitted here. Both new models read the same per-channel standardised (batch, 12, 4) tensor as the attention encoder.",
+  "models": [
+    "One-layer LSTM, hidden width 8, sigmoid/tanh gates, last hidden state read out linearly",
+    "TCN: three causal convolutions with kernel 2 and dilations 1, 2, 4 (receptive field 8 <= 12), ReLU, last-step linear readout",
+    "Adam at 0.001, L2 penalty 1e-3 on weights, maximum 60 epochs, patience 7, batch 32, validation-MSE checkpointing (identical to the attention protocol)"
+  ],
+  "primary_metric": "Paired test MSE difference against the attention encoder, negative favouring the baseline.",
+  "secondary_metrics": ["paired difference against AR(5)", "paired difference against ridge ARX", "paired difference against boosting", "all model MSE"],
+  "uncertainty": "Paired t intervals over 24 replication differences with t_23 = 2.06866.",
+  "gradient_check": "Analytic gradients are compared with central finite differences on a four-row batch before training; relative error must be below 1e-6.",
+  "limitations": "Synthetic process only. A matched *compute* budget is approximated by matching epochs, batch size and architecture width, not by an exhaustive tuning study. No market data."
+}

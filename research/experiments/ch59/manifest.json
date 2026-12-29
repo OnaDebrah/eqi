@@ -1,0 +1,18 @@
+{
+  "experiment_id": "C59-RL-01",
+  "status": "executed",
+  "registered_on": "2026-12-11",
+  "executed_on": "2026-12-11",
+  "question": "Does a tabular Q-learning policy improve held-out net reward versus a fixed signal-entry/exit rule when both face the same synthetic market path and turnover costs?",
+  "hypotheses": [
+    "The Q-learning policy may learn to trade less when signal reversals do not justify switching costs; no superiority is assumed.",
+    "A zero-position policy provides a no-trade reference, and all comparisons use identical held-out paths and per-unit turnover costs."
+  ],
+  "design": "24 independent replications. Each uses a persistent two-state latent market regime, noisy categorical directional signal, and Gaussian one-period returns. Train a tabular Q-learning agent on 100 episodes of 250 steps. State is (observed signal in {-1,0,+1}, current position in {-1,0,+1}); actions are target positions {-1,0,+1}. Use gamma=0.95, alpha=0.08, epsilon linearly decaying from 1.0 to 0.05 each episode, with seed-specific training paths. Evaluate greedy policy on an independent 500-step path. Fixed baseline targets the observed signal each step; zero baseline stays flat. All policies pay 5 bps times absolute position change and are flattened at the end with the same cost. Primary comparison uses paired per-step held-out net reward, Q-learning minus fixed signal rule. No market data are used.",
+  "primary_metric": "Paired replication-level held-out mean net reward per step, Q-learning minus fixed signal rule.",
+  "secondary_metrics": ["Net reward for zero, fixed, and Q policies", "Position turnover", "Trade count", "Paired cumulative net return difference"],
+  "uncertainty": "Paired t intervals over 24 independent synthetic replications using t critical value 2.06866 at 23 degrees of freedom.",
+  "selection_controls": "Training paths and test paths use separate seeds. The test stream is generated after the policy is frozen. No hyperparameters are selected on test paths.",
+  "scope_note": "This is a tabular Q-learning demonstration in a small partially observed synthetic market. It does not evaluate deep RL, historical-market generalization, a deployable strategy, or net returns in real markets.",
+  "limitations": "Stylized regime process, known simulator family, simplified market impact and costs, one asset, no financing/borrow constraints, and no market data. Findings are E3 synthetic evidence only."
+}

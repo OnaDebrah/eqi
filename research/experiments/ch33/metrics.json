@@ -1,0 +1,12 @@
+{
+  "adjacent_after": 0.5050244939102732,
+  "adjacent_before": 0.5275694517061331,
+  "ew_sharpe": 0.39,
+  "hrp_eff_n": 47.2,
+  "hrp_sharpe": 0.49,
+  "hrp_stability_l1": 0.308,
+  "link_single_sharpe": 0.51,
+  "mv_largest": 9.9,
+  "mv_stability_l1": 1.308,
+  "rand_average": 0.556
+}

@@ -1,0 +1,66 @@
+{
+  "experiment_id": "C68-SEARCH-01",
+  "title": "Equal-budget constrained synthetic strategy-parameter search",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-11",
+  "execution_date": "2026-12-11",
+  "purpose": "Compare grid, random, evolutionary, and Gaussian-process expected-improvement search on a known noisy objective, with a locked evaluation score after development-based selection. Not a financial strategy test.",
+  "data": {
+    "source": "Generated deterministic synthetic objective panels; no market, personal, or proprietary data",
+    "replications": 200,
+    "domain": "Two continuous parameters in [0,1]^2",
+    "feasibility": "x1 + x2 <= 1.5",
+    "development_noise_sd": 0.05,
+    "locked_score_noise_sd": 0.05,
+    "seed": 68011
+  },
+  "methods": {
+    "grid": "Fixed 5 by 5 grid over the domain; 25 evaluations.",
+    "random": "25 independent uniform feasible draws using rejection sampling.",
+    "evolutionary": "Five initial uniform candidates followed by four generations of five candidates; parent is the best feasible development-score candidate, Gaussian mutation standard deviation 0.12 with reflection at bounds; 25 evaluations total.",
+    "gp_ei": "Five initial uniform feasible draws followed by 20 sequential proposals maximizing Gaussian-process expected improvement over a fixed 21 by 21 feasible candidate pool; RBF kernel length scale 0.18, signal variance 1, known noise variance 0.0025, jitter 1e-8; 25 evaluations total."
+  },
+  "primary_outcome": "Independent noisy locked-evaluation score for the feasible candidate selected by development score, averaged over 200 synthetic objective replications.",
+  "secondary_outcomes": [
+    "latent noiseless utility of selected candidate",
+    "development-minus-latent selection optimism",
+    "feasibility rate",
+    "paired differences by replication"
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "At equal 25-evaluation budgets, adaptive GP-EI has higher mean latent selected utility than grid search.",
+      "analysis": "paired replication-level difference and percentile bootstrap 95% interval"
+    },
+    {
+      "id": "H2",
+      "claim": "Random search has higher mean latent selected utility than fixed grid search for the randomized peak locations.",
+      "analysis": "paired replication-level difference and percentile bootstrap 95% interval"
+    },
+    {
+      "id": "H3",
+      "claim": "Development-selected scores exceed selected latent utilities on average because of noisy selection.",
+      "analysis": "mean paired optimism over replications and bootstrap interval"
+    },
+    {
+      "id": "H4",
+      "claim": "All four methods respect the hard domain and feasibility constraints for every evaluated candidate.",
+      "analysis": "deterministic invariant checks across all proposals"
+    }
+  ],
+  "analysis": "The synthetic objective parameters are generated once per replication and shared across methods. Each method receives an equal budget. Candidate selection uses development scores only; the locked score is generated independently after all method proposals are complete. No tuning or stopping uses locked outcomes. Bootstrap resampling uses replication as the independent unit and 2000 draws with fixed seed.",
+  "limits": [
+    "The optimizer is a two-dimensional synthetic test and does not model strategy execution or financial returns.",
+    "The fixed GP kernel and candidate pool may favor or disadvantage GP-EI.",
+    "A synthetic known objective cannot establish out-of-sample market alpha.",
+    "The result compares selection procedures at one declared budget only."
+  ],
+  "results_artifacts": [
+    "replications.csv",
+    "results.json",
+    "results_table.tex",
+    "figure.tex"
+  ]
+}

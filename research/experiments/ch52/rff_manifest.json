@@ -1,0 +1,47 @@
+{
+  "experiment_id": "C52-KERNEL-03",
+  "protocol_version": "3.0",
+  "registered_utc": "2026-12-11T13:12:00Z",
+  "status": "aborted_no_results",
+  "execution_note": "The mini-batch Pegasos run was interrupted before emitting a result file because per-batch Python overhead exceeded the runtime budget. No metrics were inspected. A separate confirmatory protocol uses full-batch Pegasos updates.",
+  "question": "How do linear and randomized-Fourier-approximate RBF SVMs compare as predictor dimension rises and the label boundary shifts?",
+  "estimand": "Mean held-out balanced accuracy difference (RFF-RBF minus linear SVM) across independent synthetic replications, after validation-only hyperparameter selection.",
+  "data_source": "Synthetic only; no market dataset accessed.",
+  "generator": {
+    "replications": 5,
+    "seed": 520054,
+    "dimensions": [6, 32],
+    "regimes": ["stationary", "shifted"],
+    "n_train": 180,
+    "n_validation": 90,
+    "n_test": 120,
+    "signal": "label is sign(x1*x2 + 0.45*x3 + epsilon), where epsilon is N(0,0.25^2); x4...xp are noise predictors",
+    "label_flip_probability": 0.08,
+    "shift": "After training, negate the coefficient on x3 in validation and test; the interaction term remains unchanged."
+  },
+  "models": {
+    "linear_svm": {"C_grid": [0.1, 1.0, 10.0]},
+    "rbf_svm": {"approximation": "Random Fourier features for the RBF kernel", "feature_count": 128, "gamma_grid": "[1/p, 4/p]", "C_grid": [0.1, 1.0, 10.0]},
+    "optimizer": "Deterministic seeded mini-batch Pegasos primal hinge-loss optimizer; 35 epochs, batch size 32; lambda=1/(C*n).",
+    "selection": "highest validation balanced accuracy; ties choose smaller C, then smaller gamma"
+  },
+  "primary_metric": "test balanced accuracy",
+  "hypotheses": [
+    "H1: In the stationary regime with p=6, validation-selected RFF-RBF has higher mean test balanced accuracy than validation-selected linear SVM.",
+    "H2: The RFF-RBF advantage is smaller at p=32 than at p=6 because added irrelevant dimensions dilute pairwise distance information.",
+    "H3: Both models lose balanced accuracy under the post-training regime shift; the shift effect is estimated separately by dimension."
+  ],
+  "uncertainty": "Paired replication-level differences; report mean, standard deviation, and t-based 95% interval with 4 degrees of freedom. Small replication count makes intervals descriptive and imprecise.",
+  "constraints": [
+    "Generate all rows and labels before model fitting; split by ordered synthetic time blocks.",
+    "Fit scaling on training rows only and reuse it for validation and test.",
+    "Use the same seeded random feature map across C values within each RBF candidate; choose C and gamma on validation balanced accuracy only.",
+    "No claims about real-market prediction or investment returns.",
+    "Report optimizer epoch count and convergence as fixed-budget optimization; do not silently substitute another solver."
+  ],
+  "limitations_declared_in_advance": [
+    "Synthetic labels, Gaussian features, one controlled regime shift, and small replication count.",
+    "RBF is approximated by 128 random Fourier features; approximation error is not eliminated.",
+    "Balanced accuracy is a classification measure, not portfolio utility; costs and trading are outside scope."
+  ]
+}

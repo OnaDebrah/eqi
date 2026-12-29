@@ -1,0 +1,35 @@
+{
+  "experiment_id": "C66-FED-01",
+  "title": "Synthetic federated versus pooled and local linear prediction under client heterogeneity",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-11",
+  "execution_date": "2026-12-11",
+  "purpose": "Illustrate statistical utility and communication accounting for federated optimization on a controlled synthetic problem; not a market study.",
+  "data": {
+    "source": "Generated in memory by run_federated.py; no external, personal, proprietary, or market data",
+    "replications": 300,
+    "clients_per_replication": 12,
+    "observations_per_client": 100,
+    "train_fraction": 0.8,
+    "client_intercepts": "Normal(0, 0.5^2)",
+    "client_slopes": "Normal(1, 0.30^2)",
+    "features": "Standard normal",
+    "noise": "Normal(0, 0.5^2)",
+    "seed": 66011
+  },
+  "methods": {
+    "pooled_ols": "Exact pooled ordinary least squares; raw observations available centrally; communication cost reported as raw training rows transmitted.",
+    "fedavg": "Federated averaging on per-client linear least-squares objectives, 12 synchronous rounds, one local full-batch gradient step per round, learning rate 0.08; only two model parameters sent per client per round.",
+    "local_ols": "Separate ordinary least squares fit at each client, no parameter aggregation; predictions assessed on that client's held-out observations."
+  },
+  "primary_outcome": "Mean held-out squared prediction error, averaged over clients then replications.",
+  "secondary_outcomes": ["paired method differences by replication", "client-to-client dispersion", "communication payload count"],
+  "hypotheses": [
+    {"id":"H1","claim":"Pooled OLS and FedAvg have lower mean held-out MSE than local OLS under this generated common-mean linear model.","test":"paired replication-level differences; report 95% percentile bootstrap intervals"},
+    {"id":"H2","claim":"FedAvg has higher held-out MSE than exact pooled OLS due to finite optimization error.","test":"paired replication-level FedAvg minus pooled OLS; report 95% percentile bootstrap interval"},
+    {"id":"H3","claim":"FedAvg communicates fewer scalar values than transmitting all raw training rows and labels to a central learner.","test":"deterministic protocol payload count under declared accounting; excludes encryption, metadata, retries, and network headers"}
+  ],
+  "analysis": "No tuning or stopping based on generated outcomes. Replication is the independent unit. Bootstrap resamples 300 replications with 2000 draws and fixed seed. Use paired differences. Report synthetic-only interpretation and all declared budgets.",
+  "limits": ["The generator is known and stationary.", "Clients have one scalar feature and a shared parameterization.", "No real markets, model privacy attacks, secure aggregation, communication latency, foundation models, human subjects, or economic returns are tested.", "Scalar payload counts are not measured bytes or a privacy guarantee."]
+}

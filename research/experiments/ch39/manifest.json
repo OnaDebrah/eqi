@@ -1,0 +1,39 @@
+{
+  "run_utc": "2026-12-28T15:15:19.685104+00:00",
+  "chapter": 39,
+  "experiments": [
+    "C39-FRONTIER-01",
+    "C39-SENS-01",
+    "C39-URGENCY-01",
+    "C39-VOLUME-01",
+    "C39-ADAPT-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "seed": 390000,
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch39/run.py",
+  "inputs": {
+    "research/experiments/ch39/run.py": "5fbbbe2658561418c5a4964266f01fd1b0d9b5a835a431f6c958f22bf97ecddb",
+    "research/experiments/ch39/protocol.md": "cd6bd26e17ff297adae37691baff8ba195ba47a418465ce1a0b8cb57de986603",
+    "evoquant/python/evoquant/execution/schedule.py": "15ae21221ace742f4c2d9daf21e1b99de3a719fa2a9ce0b822bd4376e09600a6"
+  },
+  "outputs": {
+    "adapt.pdf": "0c1faf651e7abd47e134727670116963ddbdee75ac3322631dee7c178cffe9f2",
+    "adapt.tex": "da62c36f27e56e9ac137b2209217c425fe1364580b725d949b47371e43ad15ea",
+    "closedform.tex": "8519c1034a36da616ca0d717dfa507b6c93355a1c97c40213efbc93a3abaa27d",
+    "frontier.pdf": "aae02c45c5b7da2a9403f61eb89f597219b08e38cccd8c938d421a0031540eee",
+    "frontier.tex": "b925e014935243ee6d1003a34c82a43e29da488183ca6f9030621d3b9322a7cd",
+    "market_volume_profiles.pdf": "d9087812f9a17d8e5e0cb8e6828748363be6ffae2eafa94c6eeed3d09e61fa35",
+    "market_volume_profiles.tex": "0a91837d2f8096e03a23c4542e3a88547518d87d1dc7fc603f8a1587fbbe58bd",
+    "paths.pdf": "aafbbb4cdd491c0129e139c36b850e359313b98f2ffe7f52fd10badf5809f841",
+    "sensitivity.tex": "772a9dff1cf075abb89f0b1d7693b4059ef112092375b2b076d7c36d4a1d01b8",
+    "urgency.pdf": "cc89967a3f94cea92483ac8df3a4b3bd622d599006718dc151b9392a21dbc6fc",
+    "urgency.tex": "e90963e18f2b2090e866e9494ee1ddf230a0ccfc212cf8458e902c93f1866a1a",
+    "volume.pdf": "30db2d5a9a45c5c88f3090d1a6af7a42d332fd1da25aa7344a9884da381ed52a",
+    "volume.tex": "dcbcdfbce9719533797878a3e790800b0190309bdda602943bfded357eda8642"
+  }
+}

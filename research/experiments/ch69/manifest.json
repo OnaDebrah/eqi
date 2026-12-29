@@ -1,0 +1,75 @@
+{
+  "experiment_id": "C69-ALLOC-01",
+  "title": "Static and adaptive strategy allocation under alpha decay and correlation rotation",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-11",
+  "execution_date": "2026-12-11",
+  "purpose": "Compare simple static, risk-based, and adaptive multi-strategy allocations under a known synthetic process with strategy-specific alpha decay and a rotating shared-factor structure. This is a controlled simulation, not a financial-market test.",
+  "data": {
+    "source": "Generated synthetic monthly strategy-return panels; no market, personal, proprietary, or vendor data",
+    "replications": 12,
+    "periods_per_replication": 120,
+    "initial_training_periods": 60,
+    "strategies": 4,
+    "seed": 69031,
+    "units": "monthly decimal simple returns",
+    "training_periods": 60
+  },
+  "methods": {
+    "equal_weight": "Long-only equal allocation to four strategy sleeves; monthly rebalanced.",
+    "inverse_volatility": "Long-only inverse trailing 60-month strategy volatility weights; weights renormalized monthly.",
+    "risk_parity": "Long-only iterative equal-risk-contribution weights from trailing 60-month sample covariance, 20 iterations, monthly rebalance, maximum sleeve weight 0.60 enforced by proportional rescaling onto the capped simplex.",
+    "adaptive_ewma": "Long-only softmax weights on trailing 24-month exponentially weighted mean returns, temperature 0.02, maximum weight 0.60, using information through t-1; monthly rebalance."
+  },
+  "primary_outcome": "Mean net annualized certainty-equivalent return over months 60-119, with risk aversion 4, averaged across replications.",
+  "secondary_outcomes": [
+    "annualized net return",
+    "annualized volatility",
+    "Sharpe ratio",
+    "maximum drawdown",
+    "annualized turnover",
+    "terminal wealth"
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "In a scenario with alpha decay and correlation rotation, adaptive EWMA allocation has higher mean net certainty-equivalent return than equal weighting.",
+      "analysis": "paired replication-level difference and percentile bootstrap 95% interval"
+    },
+    {
+      "id": "H2",
+      "claim": "Equal-risk-contribution allocation has lower annualized realized volatility than equal weighting.",
+      "analysis": "paired replication-level difference and percentile bootstrap 95% interval"
+    },
+    {
+      "id": "H3",
+      "claim": "Adaptive allocation incurs higher turnover than equal weighting, and net performance depends materially on trading cost.",
+      "analysis": "paired turnover and net certainty-equivalent comparisons"
+    },
+    {
+      "id": "H4",
+      "claim": "All allocations remain long-only, sum to one, and obey the 0.60 concentration cap where applicable.",
+      "analysis": "deterministic invariant checks across all periods and replications"
+    }
+  ],
+  "analysis": "The synthetic return panel is shared by all allocation methods within each replication. Methods use only returns observed through t-1. Rebalancing costs are charged at 2 basis points per unit of one-way strategy-weight turnover. Certainty equivalent is mean monthly net return minus 0.5*4*monthly variance, annualized by multiplying by 12. Bootstrap resampling uses replication as the unit, 2000 draws and a fixed seed.",
+  "protocol_amendments": [
+    "Before the first completed run, the capped-simplex implementation for risk parity was specified as proportional rescaling with a 0.60 per-sleeve maximum; this makes the registered concentration rule operational without changing hypotheses or evaluation data.",
+    "Before any completed run or outcome review, replication count was reduced from 500 to 200 after execution profiling showed the registered rolling risk-budget calculation was too costly at 500. The methods, seeds, hypotheses, evaluation horizon, cost and bootstrap procedure were left unchanged; uncertainty intervals are correspondingly less precise.",
+    "Before a completed run or outcome review, replications were further reduced from 200 to 20 after the first fully specified implementation remained prohibitively slow. The random seed, return process, methods, hypotheses, evaluation horizon, cost and bootstrap procedure remain unchanged; the small replication count makes intervals imprecise and this result exploratory.",
+    "Before any completed run or outcome review, runtime profiling required a smaller exploratory execution: 12 replications and 120 months each, with the original 60-month training period. Return process, methods, hypotheses, cost, risk aversion and bootstrap procedure remain as specified; uncertainty is highly imprecise and results are illustrative only."
+  ],
+  "limits": [
+    "All results are generated from a known synthetic model and do not estimate market performance.",
+    "The declared alpha decay, correlation regimes, cost and allocation rules affect rankings.",
+    "The four strategy sleeves are abstract return streams and do not represent strategies in Chapters I or II.",
+    "The comparison tests fixed implementations and one primary scenario; it does not rank all portfolio methods."
+  ],
+  "outputs": [
+    "research/experiments/ch69/replications.csv",
+    "research/experiments/ch69/results.json",
+    "research/experiments/ch69/results_table.tex",
+    "research/experiments/ch69/figure.tex"
+  ]
+}

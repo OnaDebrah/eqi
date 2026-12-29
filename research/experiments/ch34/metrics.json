@@ -1,0 +1,12 @@
+{
+  "component_sum": 0.030985644055738247,
+  "component_total": 0.03098564405573826,
+  "es95_hist": 0.98,
+  "es99_hist": 0.91,
+  "hits_evt_99": 0.92,
+  "hits_hist_99": 1.06,
+  "hits_normal_99": 1.61,
+  "kupiec_hist_p": 0.746,
+  "stress_ratio_10": 3.91,
+  "xi_mean": -0.09072092197825127
+}

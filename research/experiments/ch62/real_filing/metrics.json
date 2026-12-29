@@ -1,0 +1,82 @@
+{
+  "experiment_id": "C62-REAL-SEC-01",
+  "status": "single_call_real_model_case_study",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+  "source_filing": "Apple FY2025 Form 10-K, filed 2025-10-31; accession 0000320193-25-000079",
+  "model": "deepseek-flash",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 1130,
+    "total_tokens": 1843,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 791
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 713
+  },
+  "elapsed_seconds": 3.879076647979673,
+  "question_count": 6,
+  "correct_or_correctly_abstained": 6,
+  "exact_quote_citations": 5,
+  "scored_answers": [
+    {
+      "id": "Q1",
+      "gold": 209586,
+      "answer": 209586,
+      "correct_or_correctly_abstained": true,
+      "citation_exactly_present": true,
+      "page": 22,
+      "calculation": null
+    },
+    {
+      "id": "Q2",
+      "gold": 96169,
+      "answer": 96169,
+      "correct_or_correctly_abstained": true,
+      "citation_exactly_present": true,
+      "page": 22,
+      "calculation": null
+    },
+    {
+      "id": "Q3",
+      "gold": 34550,
+      "answer": 34550,
+      "correct_or_correctly_abstained": true,
+      "citation_exactly_present": true,
+      "page": 24,
+      "calculation": null
+    },
+    {
+      "id": "Q4",
+      "gold": 13.5,
+      "answer": 13.5,
+      "correct_or_correctly_abstained": true,
+      "citation_exactly_present": true,
+      "page": 22,
+      "calculation": "((109158 - 96169) / 96169) * 100 = 13.5064%, rounded to one decimal place = 13.5%"
+    },
+    {
+      "id": "Q5",
+      "gold": 75.4,
+      "answer": 75.4,
+      "correct_or_correctly_abstained": true,
+      "citation_exactly_present": true,
+      "page": 23,
+      "calculation": null
+    },
+    {
+      "id": "Q6",
+      "gold": null,
+      "answer": null,
+      "correct_or_correctly_abstained": true,
+      "citation_exactly_present": false,
+      "page": null,
+      "calculation": null
+    }
+  ],
+  "interpretation": "Descriptive single-filing, single-response case study; not a benchmark, human-adjudicated grounding score, or point-in-time model evaluation."
+}

@@ -1,0 +1,27 @@
+{
+  "run_utc": "2026-12-11T08:56:06.779484+00:00",
+  "git_head": "b3e9961c316317fba2ffd1ab1fc37ac65d88d997",
+  "python": "3.15.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "cpp_compile": "c++ -std=c++20 -O2 -Wall -Wextra -pedantic -I evoquant/cpp/include evoquant/cpp/tests/simulate_order_flow.cpp -o /tmp/qie-ch41-simulator",
+  "cpp_run": "/tmp/qie-ch41-simulator research/experiments/ch41/simulation.csv",
+  "python_command": "PYTHONPATH=evoquant/python .venv/bin/python research/experiments/ch41/analyze.py",
+  "replications": 300,
+  "conditions": 9,
+  "familywise_error_rate": 0.05,
+  "student_t_critical_approximation": 2.7932031479687396,
+  "input_hashes": {
+    "research/experiments/ch41/protocol.md": "e02914f00cdfb16d92d1952c8270e8458c8f14db5049e53591a16c7ec05a13e2",
+    "research/experiments/ch41/analyze.py": "c7e8c5dc9c6a49fbed472b09a4a7d31e15a26f70003e40eb4e8e21f79dd5f889",
+    "evoquant/cpp/include/evoquant/order_flow/hawkes_simulator.hpp": "d5a2d64a9f26666691673213ab687bb3c6031f9665d16ece0f2b431905e57b4a",
+    "evoquant/cpp/tests/simulate_order_flow.cpp": "da8aba391f2c49dfa55c58f929e2399b68b060636d0c43fae1ad48bd087727a9",
+    "evoquant/python/evoquant/order_flow/hawkes.py": "c50c6584234906dcc79a439f303748501d499121d46011bdfe1fa517d11450f3"
+  },
+  "output_hashes": {
+    "research/experiments/ch41/simulation.csv": "baebe4683b40a77aca947982d11206e378c813b3f807fe27718fa3733483154a",
+    "research/experiments/ch41/summary.csv": "01725e4799b03b57fa497e7a0e2e729712f61b2bc06f8b63124809e5a137c236",
+    "research/experiments/ch41/summary_table.tex": "dd5d991ef294c4ceca610ea954583768f879c4b4ba2956cabe6dd28d4cc0ce49",
+    "research/experiments/ch41/latency_depth_results.tex": "f2ccc90e17e0c26cf178194b26c229e105332a4adbc82661e1da2f466288b7e6",
+    "research/experiments/ch41/forecast_error.tex": "ef8fdc42774f7cf13760979892a0dea122fa08b30929194bed59bdd9280831a6"
+  }
+}

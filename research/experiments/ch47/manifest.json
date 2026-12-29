@@ -1,0 +1,32 @@
+{
+  "experiment_id": "C47-SELECT-01",
+  "chapter": 47,
+  "protocol_recorded": "2026-12-11",
+  "status": "preregistered_design_pending_execution",
+  "question": "How does selecting the maximum Sharpe across a growing family of null strategies affect in-sample performance relative to independent evaluation?",
+  "data": {
+    "type": "synthetic_only",
+    "market_data": false,
+    "candidate_count": 10000,
+    "training_observations_per_candidate": 252,
+    "holdout_paths_for_selected_candidate": 100,
+    "true_daily_mean": 0.0,
+    "daily_standard_deviation": 0.01,
+    "training_seed": 472047,
+    "holdout_seed": 847201
+  },
+  "candidate_counts": [1, 10, 100, 1000, 10000],
+  "primary_estimands": [
+    "maximum annualized sample Sharpe across each nested candidate count",
+    "distribution of annualized sample Sharpe across 100 independent holdout paths for the selected 10000th-family winner"
+  ],
+  "hypotheses": {
+    "H1": "The maximum in-sample Sharpe increases as nested candidate count increases under a global null.",
+    "H2": "Independent holdout Sharpe for the selected strategy is centered near zero across generated holdout paths.",
+    "H3": "The gap between selected in-sample statistic and the center of the independent holdout distribution grows with search size."
+  },
+  "stopping_rule": "Run all 10000 candidates, all five nested candidate counts, and all 100 holdout paths once. No parameter tuning or outcome-dependent stopping.",
+  "interpretation_limit": "Controlled Gaussian null demonstration only; no real-market inference, no costs, no dependence across candidate returns, and no deployment claim.",
+  "artifacts": ["run_selection_experiment.py", "results.json"],
+  "environment": {"python": "3.15.2", "dependencies": "Python standard library only"}
+}

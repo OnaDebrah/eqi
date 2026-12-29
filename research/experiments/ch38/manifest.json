@@ -1,0 +1,40 @@
+{
+  "run_utc": "2026-12-29T01:37:22.673974+00:00",
+  "chapter": 38,
+  "experiments": [
+    "C38-IS-01",
+    "C38-IMPACT-01",
+    "C38-CAPACITY-01",
+    "C38-SLIP-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "seed": 380000,
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch38/run.py",
+  "inputs": {
+    "research/experiments/ch38/run.py": "f2cdddd056b4fdca1eeb6fbe9f116adf46f0a13ee65d887819fdc2552ecdb0d1",
+    "research/experiments/ch38/protocol.md": "c72f06a5c525982ffa6a0f02e292d61d03249919d8d7971d7597f8cabb3b022a",
+    "evoquant/python/evoquant/execution/costs.py": "8b65f48e8662448429215875d5bf6d8dc0b003616e52c0e45ede144c19513d55"
+  },
+  "outputs": {
+    "capacity.pdf": "41275d9b1a592ade24b495d6ef62e672afffaea39524026d4179ddf8d5e2f21f",
+    "capacity.tex": "163089ef8688aac6f14a56304fe43f5321f59741b82b6b753ff0b51a38eb9fc6",
+    "impact.pdf": "1d5e0190ef597266fe8f383c7fee1de25c71f5e3ffcf5011c0e437eb5001ba8e",
+    "impact.tex": "a0952b4f5a751e1e4343c413ee0b471632f4f2ef3f0a775982511766a22470d8",
+    "impactgrid.tex": "7fd128eaffad795619628bfadd74c49f8d3b4a2653dfd725c96b7460629e1958",
+    "is.tex": "9f15b8f4e07507ce3e8ec9bc1fc5b46a3fe8ee3cfa045f8f6bdf19cc497eb946",
+    "market_capacity.tex": "b8aab604f51b6cca9d6ea268d75ba36b5b1e29a70f8caa743767a0b9e7571d81",
+    "market_cost_curve.pdf": "838dc38db159c326fb98db8331ad260e8a401a75e020135bdbc22dc4746f9bb1",
+    "market_cost_scan.csv": "210e401f672920eb9627e9f984af92fcedacc9a301d63408dcbb4dd7e5bdc53b",
+    "market_cost_scan.tex": "4b7babe4528afa523266d9169b94f883c192c8340fbde50c102afe6da1843bae",
+    "selection.tex": "b0150e100d0375a4c35fed02c7d3ff47a6fbbf071cf30f4aba55ac1414a7325c",
+    "sharpe.tex": "80925803c78deaf4d2c976057568c5b0484a6d4b7068809773c7791592d58bc1",
+    "shortfall.pdf": "cc2a22cea1c117fe7a838a28db6534378eefcecd041f3d34c4b6a5ab1cb64bfc",
+    "slippage.pdf": "58e49fd2e14fc176518a8bedbf109a12ad661672166ee7cafade726c7b8a4eef",
+    "slippage.tex": "e44a145139596cb6127a4f08434c8ef9cc3518547250ce54f9c61daf1d07405f"
+  }
+}

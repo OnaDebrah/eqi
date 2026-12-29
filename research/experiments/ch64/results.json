@@ -1,0 +1,31 @@
+{
+  "experiment_id": "C64-SCM-01",
+  "evidence_grade": "E3 synthetic methods illustration; not market evidence",
+  "replications": 500,
+  "n_per_arm_per_replication": 1000,
+  "true_ate": 1.5,
+  "seed": 6401,
+  "estimators": {
+    "observational_unadjusted": {
+      "mean": 2.217424991642095,
+      "sd_across_replications": 0.08651382233279317,
+      "interval_2_5": 2.0545304068122485,
+      "interval_97_5": 2.3873093430327565,
+      "absolute_bias_from_ate": 0.717424991642095
+    },
+    "observational_adjusted_for_U": {
+      "mean": 1.5010114084019994,
+      "sd_across_replications": 0.06844572674762911,
+      "interval_2_5": 1.3665564785440882,
+      "interval_97_5": 1.6319250465245914,
+      "absolute_bias_from_ate": 0.0010114084019994252
+    },
+    "randomized_unadjusted": {
+      "mean": 1.5061789351330483,
+      "sd_across_replications": 0.0861757270225256,
+      "interval_2_5": 1.3252789358599566,
+      "interval_97_5": 1.6768784241110346,
+      "absolute_bias_from_ate": 0.006178935133048347
+    }
+  }
+}

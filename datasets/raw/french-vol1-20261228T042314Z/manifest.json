@@ -1,0 +1,15 @@
+{
+  "source": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/",
+  "retrieved_at_utc": "2026-12-28T04:23:18.955862+00:00",
+  "sha256": {
+    "49_Industry_Portfolios_CSV.zip": "13935b0f6e099f8c37561e111a9c4c4e8658b9be53e52db540f96ff3c8c1522e",
+    "F-F_Research_Data_5_Factors_2x3_CSV.zip": "d261c5ca313a95388bd06ccbd619ab2ea89e903460542ae7b3afe1ee8e4a9422",
+    "F-F_Momentum_Factor_CSV.zip": "ea83a1f0152077a624330ebe273e38b7e2c817c51950acf5365fd299b25ac60b",
+    "F-F_ST_Reversal_Factor_CSV.zip": "a9c6e5d04ecc54a4fe9d0a5809c7e05f660d3ae49160d8366a66556a1a084c47",
+    "Portfolios_Formed_on_BE-ME_CSV.zip": "c1c0a2ed9c8e95a3d2a3ec5462bbf142a231eb3f62084ad3df8b494477375809",
+    "Portfolios_Formed_on_OP_CSV.zip": "5fe6dc4e9d4d6b1bcc5e58843063daea70306bedda3c9ec73dc070dd777c3a72",
+    "Portfolios_Formed_on_VAR_CSV.zip": "01828f06a469b6bfc0c040c6673ddf2021130809c0415fca4d9e00462a967866",
+    "Developed_ex_US_5_Factors_CSV.zip": "aa9f4b1acdc486befb03c314d52942fd460cb1c18cc807f8142cac122c8e0a1b",
+    "Developed_ex_US_Mom_Factor_CSV.zip": "bc8480434d2fbcfe47c6d51eb87b5e733b96ad9f91d848a403ff49f54a32c30b"
+  }
+}

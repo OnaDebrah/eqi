@@ -1,0 +1,17 @@
+{
+  "frozen_at_utc": "2026-12-28T06:30:58.830733+00:00",
+  "sha256": {
+    "research/experiments/vol2_market/protocol.md": "b106e0b637e30ebb2fa0f78efb1fa19da3176c3ab567fa58e5d6f275f278a7fe",
+    "research/experiments/vol2_market/strategies.py": "7700e8d70b02f7e64f14764a8436c9657f0137d7fbdeb97f1ec14d68cd486b19",
+    "research/experiments/vol2_market/run.py": "9e3558786215c89052dbaf840c7e4fa98a5893249d9ed452f2ae9017907ff8d8",
+    "research/experiments/vol1_market/analysis.py": "10ce016b4b6ba11950d12f4a6a2875cbe6bbad54136f9d90c7fc4c073376127b",
+    "datasets/raw/french-vol1-20261228T042314Z/manifest.json": "f6416cdb6dd3491721a4d572e7749b3844924d52a9dbd63381e9b399a49f0506",
+    "evoquant/python/evoquant/ml/trees.py": "71896be8417584161ce1cdc1e5a79267cde7874c94bb97485455fdd63413df9d",
+    "evoquant/python/evoquant/portfolio/multiperiod.py": "843dc93735b54992c70e318bd07741083839a20972a1300226fd7d1dae6c869b",
+    "evoquant/python/evoquant/strategies/hrp.py": "a63b269ac7c9f334fc1e0639b4802dfd1effeeb913d2344df240a44069427bc5",
+    "evoquant/python/evoquant/strategies/momentum.py": "e8efbb975921a300c47095728d0c1ddd83bb7e7b06862f2c40ef7c76f74801ae",
+    "evoquant/python/evoquant/strategies/regimes.py": "c7a9ded4836896afd65a4a7cb8491dd46fe93e86f6eb111281bcf8ba1523c228",
+    "evoquant/python/evoquant/strategies/risk_parity.py": "2f0ff9a18349ab64046b5c1e6261ca40daf4582a8e09d036bc5588b9cba14ed7",
+    "evoquant/python/evoquant/strategies/robust.py": "a0bb8d97df087e99d20f556acb94a2d3193f67602f3b0d2f046405be0c449c6d"
+  }
+}

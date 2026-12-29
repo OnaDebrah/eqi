@@ -1,0 +1,82 @@
+{
+  "experiment_id": "C47-MKT-SELECT-01",
+  "status": "exploratory_chronological_selection_illustration",
+  "source": "Yahoo Finance daily adjusted-close bars, cached local snapshot",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "universe_rule": "11 ETFs selected before this calculation from the existing snapshot; current-symbol universe only, not point-in-time or survivorship-free.",
+  "sample": {
+    "common_start": "2006-02-06",
+    "common_end": "2026-12-11",
+    "train_end": "2016-12-30",
+    "holdout_start": "2017-01-03"
+  },
+  "candidate_design": {
+    "rule": "long one ETF when adjusted close is above its trailing simple moving average; otherwise zero exposure",
+    "lookback_sessions": [
+      20,
+      40,
+      60,
+      100,
+      150,
+      200,
+      250
+    ],
+    "candidate_count": 77,
+    "timing": "close-based signal shifted one session before applying daily return",
+    "selection": "maximum training-period Sharpe with zero-return reference; candidate frozen for holdout"
+  },
+  "selected_candidate": {
+    "symbol": "LQD",
+    "window_sessions": 100,
+    "training": {
+      "observations": 2495,
+      "cagr": 0.05343400687363298,
+      "annualized_volatility": 0.05302902321341731,
+      "sharpe_zero_reference_iid": 1.0082406645481037,
+      "max_drawdown": -0.09000548165334155
+    },
+    "holdout": {
+      "observations": 2500,
+      "cagr": 0.010805890060672008,
+      "annualized_volatility": 0.050899756532200066,
+      "sharpe_zero_reference_iid": 0.23665696015645676,
+      "max_drawdown": -0.1385927440990523
+    },
+    "holdout_sharpe_rank_among_same_candidates": 59,
+    "buy_and_hold_holdout_same_asset": {
+      "observations": 2500,
+      "cagr": 0.024035549868697492,
+      "annualized_volatility": 0.08715574258641462,
+      "sharpe_zero_reference_iid": 0.31601783817240153,
+      "max_drawdown": -0.24954886276551336
+    }
+  },
+  "candidate_summary": {
+    "training_sharpe_median": 0.3139735478711458,
+    "training_sharpe_max": 1.0082406645481037,
+    "holdout_sharpe_median": 0.4695086203443585,
+    "holdout_sharpe_max_descriptive_only": 1.0799758931711043,
+    "holdout_sharpe_winners_correlation": 0.12974831788953967
+  },
+  "limitations": [
+    "The fixed ETF universe contains only current symbols; histories do not correct survivorship or delisting bias.",
+    "Adjusted closes are retrospective total-return proxies and are not point-in-time execution prices.",
+    "Signals use daily close and next-session returns; fees, spreads, turnover costs, financing, taxes, and market impact are omitted.",
+    "Sharpe ratios use a zero-return reference and square-root-of-252 scaling; they are descriptive and do not account for serial dependence.",
+    "One chronological split and a deliberately small, hand-declared candidate family do not quantify researcher degrees of freedom or establish alpha.",
+    "The holdout period is used here as a one-time illustration and should not be reused to tune this candidate family."
+  ]
+}

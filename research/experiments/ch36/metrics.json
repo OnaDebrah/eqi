@@ -1,0 +1,10 @@
+{
+  "adapted_value": 0.009999999999999998,
+  "clairvoyant_value": 0.024999999999999998,
+  "perfect_information_gap": 0.015,
+  "feasible_paths": 721,
+  "efficient_paths": 34,
+  "max_feasibility_residual": 1.1102230246251565e-16,
+  "replications": 60,
+  "records": 720
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_hashes": "pass",
+  "unique_trial_records": 720,
+  "python_tests": 8,
+  "scalar_batch_first_action_max_difference": 0.0,
+  "cpp_fixture_max_difference": 0.0,
+  "replication_zero_accounting": "pass",
+  "independent_review": "pending"
+}

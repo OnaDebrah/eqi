@@ -1,0 +1,42 @@
+{
+  "experiment_id": "C48-WF-01",
+  "chapter": 48,
+  "title": "Window adaptation under a synthetic coefficient change",
+  "status": "preregistered",
+  "registered_before_execution": true,
+  "purpose": "Compare fixed, expanding, rolling, and nested rolling coefficient estimation under a controlled synthetic regime change.",
+  "data": {
+    "type": "synthetic_only",
+    "observations_per_replication": 1500,
+    "replications": 500,
+    "signal": "x_t iid standard normal",
+    "outcome": "y_t = beta_t * x_t + epsilon_t",
+    "noise": "epsilon_t iid normal with standard deviation 0.02, independent of x_t",
+    "coefficient": "0.004 before one change; -0.002 at and after change",
+    "change_point": "uniform integer in [600, 900]"
+  },
+  "protocol": {
+    "seed": 481047,
+    "estimation": "No-intercept OLS slope; only observations strictly before the prediction time are used.",
+    "evaluation_start": 500,
+    "fixed_window": 500,
+    "rolling_window": 252,
+    "nested_candidates": [126, 252, 504],
+    "nested_validation_length": 126,
+    "nested_selection": "Choose the candidate with minimum trailing one-step validation MSE, then estimate on that window; deterministic shorter-window tie break.",
+    "net_utility": "q_t*y_t - 0.0002*abs(q_t-q_(t-1)); q_t=beta_hat_t*x_t; position is formed using x_t and the beta estimate available before y_t.",
+    "primary_outcomes": ["post-change MSE", "post-change mean net utility", "full-evaluation MSE", "nested selected-window frequency"],
+    "uncertainty": "2.5th and 97.5th percentiles over independent replication-level outcomes; paired method differences where applicable",
+    "exclusions": "No exclusions after simulation begins; failed or non-finite replications are counted and reported."
+  },
+  "limitations": [
+    "Synthetic independent signal and noise; no market data or market calibration.",
+    "Single abrupt coefficient change; no repeated or gradual drift.",
+    "No portfolio constraints, nonlinear impact, universe changes, or estimation of costs.",
+    "Monte Carlo intervals describe this data-generating process, not real-market uncertainty."
+  ],
+  "artifacts": [
+    "run_walkforward_experiment.py",
+    "results.json"
+  ]
+}

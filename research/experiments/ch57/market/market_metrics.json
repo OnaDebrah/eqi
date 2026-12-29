@@ -1,0 +1,94 @@
+{
+  "experiment_id": "C57-MKT-ATTN-01",
+  "status": "exploratory_chronological_market_data_forecast_illustration",
+  "source": "Cached Yahoo Finance daily adjusted-close and volume bars",
+  "snapshot_id": "market-pilot-20261212T162009Z",
+  "symbols": [
+    "EWA",
+    "EWC",
+    "EEM",
+    "VWO"
+  ],
+  "market_context_symbol": "SPY",
+  "universe_rule": "Four current surviving, US-listed regional equity ETFs; SPY supplies a separate broad-market context; no point-in-time membership or delisted funds.",
+  "daily_common_start": "2005-03-10",
+  "daily_common_end": "2026-12-11",
+  "lookback_sessions": 20,
+  "target": "next-session adjusted-close log return",
+  "features": [
+    "asset log return",
+    "absolute asset log return",
+    "log volume / trailing 20-session median volume",
+    "SPY log return",
+    "absolute SPY log return"
+  ],
+  "splits": {
+    "training_origin_end": "2013-12-31",
+    "validation_start": "2014-01-01",
+    "validation_end": "2017-12-31",
+    "holdout_start": "2018-01-01",
+    "holdout_end": "2026-12-10",
+    "training_rows": 8724,
+    "validation_rows": 4028,
+    "holdout_rows": 8992
+  },
+  "protocol": {
+    "models": [
+      "Training-mean baseline",
+      "AR(5)",
+      "Ridge ARX",
+      "Attention pooling"
+    ],
+    "attention": "single query/key/value attention-pooling component; 5 input channels, sinusoidal positions, 8-dimensional embedding, linear output; Adam lr=0.001; batch=128; weight_decay=0.0001; global gradient norm cap=1.0; not a full stacked Transformer",
+    "max_epochs": 60,
+    "patience": 7,
+    "selected_attention_epochs": 4,
+    "ridge_penalty_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "selected_ridge_penalty": 100.0,
+    "scaling": "training-window only; final refit uses training plus validation",
+    "measure": "forecast diagnostics; no portfolio"
+  },
+  "validation": {
+    "mean_mse_standardized": 0.30650236611436577,
+    "ridge_mse_standardized": 0.3065939140361955,
+    "attention_mse_standardized": 0.3084315307064069,
+    "ridge_ratio_to_mean": 1.0002986858567857,
+    "attention_ratio_to_mean": 1.006294126262377
+  },
+  "holdout": {
+    "Training-mean baseline": {
+      "mse_standardized": 0.5665873966085659,
+      "mse_ratio_to_mean": 1.0,
+      "r2": -1.9713645778240974e-05
+    },
+    "AR(5)": {
+      "mse_standardized": 0.5632497259621069,
+      "mse_ratio_to_mean": 0.9941091689182685,
+      "r2": 0.00587123356571051
+    },
+    "Ridge ARX": {
+      "mse_standardized": 0.5664621870028542,
+      "mse_ratio_to_mean": 0.9997790109584838,
+      "r2": 0.00020127975223771521
+    },
+    "Attention pooling": {
+      "mse_standardized": 0.5559886704995887,
+      "mse_ratio_to_mean": 0.9812937489036673,
+      "r2": 0.018686906218962296
+    }
+  },
+  "limitations": [
+    "Current surviving ETF symbols only; no point-in-time universe or delisted funds.",
+    "A single realized price path with overlapping daily windows and common market shocks; no naive row-wise confidence intervals.",
+    "Adjusted prices are retrospective; exchange-specific holidays are represented through the common US-listed ETF calendar.",
+    "No portfolio construction, turnover, taxes, financing, borrow, impact, capacity, or utility evaluation.",
+    "Only one attention-pooling configuration, one feature recipe, and one validation/holdout partition are evaluated; not a full Transformer benchmark.",
+    "Results are descriptive and do not establish forecasting or investment advantage for attention models."
+  ]
+}

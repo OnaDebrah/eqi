@@ -1,0 +1,93 @@
+{
+  "experiment_id": "C55-MKT-MLP-01",
+  "status": "exploratory_chronological_market_data_forecast_illustration",
+  "source": "Cached Yahoo Finance daily adjusted-close bars sampled monthly",
+  "snapshot_id": "market-pilot-20261212T162009Z",
+  "universe": [
+    "GOOG",
+    "GOOGL",
+    "XOM",
+    "CVX",
+    "WMT",
+    "TGT",
+    "JPM",
+    "BAC"
+  ],
+  "universe_rule": "Eight current surviving US equity share symbols; includes a dual-class pair and sector-linked pairs; not point-in-time or survivorship-free.",
+  "target": "following-month adjusted-close simple return",
+  "features": [
+    "own_momentum_1m",
+    "own_momentum_3m",
+    "own_momentum_6m",
+    "own_momentum_12m",
+    "own_volatility_3m",
+    "market_momentum_3m",
+    "market_volatility_3m"
+  ],
+  "sample": {
+    "daily_start": "2004-08-19",
+    "daily_end": "2026-12-11",
+    "training_feature_end": "2013-12-31",
+    "validation_start": "2014-01-31",
+    "validation_end": "2017-12-31",
+    "holdout_feature_start": "2018-01-31",
+    "holdout_feature_end": "2026-10-31",
+    "training_rows": 808,
+    "validation_rows": 384,
+    "refit_rows": 1192,
+    "holdout_rows": 848
+  },
+  "protocol": {
+    "architecture": "7 inputs, one 16-unit ReLU hidden layer, linear output",
+    "dropout": 0.1,
+    "weight_decay": 0.0002,
+    "optimizer": "Adam, learning rate 0.001, batch 64, early stopping on validation MSE, patience 8, max 80 epochs",
+    "ridge_lambda_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "mlp_selected_epochs": 77,
+    "selected_ridge_lambda": 10.0,
+    "preprocessing": "feature and target means/scales fit within the relevant training window",
+    "final_refit": "refit on training+validation using validation-selected MLP epoch and ridge lambda",
+    "portfolio": "none; forecast diagnostics only"
+  },
+  "validation": {
+    "training_mean_mse": 0.003343290808921025,
+    "ridge_mse": 0.0033434178016129995,
+    "mlp_mse": 0.003744079725590242,
+    "ridge_mse_ratio_to_mean": 1.0000379843391534,
+    "mlp_mse_ratio_to_mean": 1.1198785686245951
+  },
+  "holdout": {
+    "Training-mean baseline": {
+      "mse": 0.006573856054750088,
+      "mse_ratio_to_baseline": 1.0,
+      "r2": -0.001910568013951952,
+      "mean_monthly_cross_sectional_rank_ic": null
+    },
+    "Ridge": {
+      "mse": 0.006576843012973461,
+      "mse_ratio_to_baseline": 1.0004543692771026,
+      "r2": -0.0023658053944617397,
+      "mean_monthly_cross_sectional_rank_ic": -0.011904761904761916
+    },
+    "One-hidden-layer MLP": {
+      "mse": 0.006926812420564583,
+      "mse_ratio_to_baseline": 1.0536909179140694,
+      "r2": -0.055704066078427816,
+      "mean_monthly_cross_sectional_rank_ic": -0.014600179694519322
+    }
+  },
+  "limitations": [
+    "Eight current symbols are selected survivors and include paired companies; no point-in-time or delisted universe.",
+    "Cross-sectional rows share market dates and shocks; no independent-row confidence interval is claimed.",
+    "MLP, ridge and training-mean are fit to one historical path; validation and holdout are single periods.",
+    "No portfolio construction, turnover, financing, borrow, taxes, impact, capacity or utility measure.",
+    "Adjusted prices are retrospective, and there is no point-in-time fundamental or macro panel.",
+    "This example is descriptive and does not establish a market forecasting advantage for neural networks."
+  ]
+}

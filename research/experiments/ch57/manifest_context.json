@@ -1,0 +1,11 @@
+{
+  "experiment_id": "C57-CONTEXT-03",
+  "status": "preregistered",
+  "registered_on": "2026-12-11",
+  "question": "How does the attention-pooling encoder's chronological test MSE and training time change with the context length L, relative to ridge ARX on the same flattened window?",
+  "design": "Twelve replications of the C57-ATTN-01 process, context lengths L in {4, 8, 16, 32}, identical split dates in calendar time (origins 279/359 boundaries in target time), identical training protocol. The ridge ARX baseline is refitted for each L on the same flattened windows.",
+  "primary_metric": "Mean test MSE by context length, with the paired attention-minus-ridge difference.",
+  "secondary_metrics": ["wall-clock training seconds per fit", "validation-selected epoch count"],
+  "uncertainty": "Paired t intervals over 12 replication differences with t_11 = 2.20099.",
+  "notes": "The quadratic score cost is a property of the implementation as well as the algorithm; the timing is reported to show the direction, not to benchmark hardware."
+}

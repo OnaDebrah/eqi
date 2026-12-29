@@ -1,0 +1,38 @@
+{
+  "experiment_id": "C66-FED-01",
+  "replications": 300,
+  "seed": 66011,
+  "mean_heldout_mse": {
+    "pooled_mse": 0.5588750573039282,
+    "fedavg_mse": 0.5751875925652841,
+    "local_mse": 0.2544494288116025
+  },
+  "paired_differences": {
+    "fedavg_minus_pooled": {
+      "mean": 0.016312535261355923,
+      "ci95": [
+        0.014589459200438734,
+        0.01804616703379905
+      ]
+    },
+    "fedavg_minus_local": {
+      "mean": 0.32073816375368164,
+      "ci95": [
+        0.3085383697508216,
+        0.3332817296210585
+      ]
+    },
+    "pooled_minus_local": {
+      "mean": 0.30442562849232574,
+      "ci95": [
+        0.29144490325650796,
+        0.3170161898070555
+      ]
+    }
+  },
+  "payload_scalars_per_replication": {
+    "fedavg_model_parameters_both_directions": 576,
+    "raw_training_rows_and_labels": 1920
+  },
+  "interpretation": "Synthetic method demonstration only; scalar payload accounting is not bytes, latency, or a privacy guarantee."
+}

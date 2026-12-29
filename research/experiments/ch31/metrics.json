@@ -1,0 +1,16 @@
+{
+  "budget_equity_realised": 55.6,
+  "ce_erc": 4.86,
+  "cond_sample": 89.5,
+  "decomp_bond_risk_share": 8.8,
+  "decomp_equity_risk_share": 91.2,
+  "dynamic_erc_sharpe": 0.46,
+  "dynamic_turnover": 0.014713976297358915,
+  "erc_eff_n": 5.346865425034314,
+  "erc_stress_sharpe": -0.1297450017922522,
+  "ew_stress_sharpe": -0.2018677149495276,
+  "idio_share": 0.0,
+  "leverage_10": 1.24,
+  "mv_eff_n": 2.324221086161448,
+  "static_erc_sharpe": 0.11
+}

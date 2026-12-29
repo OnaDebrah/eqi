@@ -1,0 +1,621 @@
+{
+  "prior_only": {
+    "coverage": {
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "exact_accuracy_answered_answerable": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "citation_support": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "abstention_precision_no_evidence": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "abstention_recall_no_evidence": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "end_to_end_resolution": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "token_proxy_mean": {
+      "mean": 42,
+      "ci95": [
+        42.0,
+        42.0
+      ]
+    }
+  },
+  "asof_grounded": {
+    "coverage": {
+      "mean": 0.64,
+      "ci95": [
+        0.6313996802362026,
+        0.6486003197637974
+      ]
+    },
+    "exact_accuracy_answered_answerable": {
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "citation_support": {
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "abstention_precision_no_evidence": {
+      "mean": 0.79437412670883,
+      "ci95": [
+        0.7796493670685505,
+        0.8090988863491095
+      ]
+    },
+    "abstention_recall_no_evidence": {
+      "mean": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "end_to_end_resolution": {
+      "mean": 0.9261,
+      "ci95": [
+        0.920870966146344,
+        0.9313290338536561
+      ]
+    },
+    "token_proxy_mean": {
+      "mean": 197.668,
+      "ci95": [
+        196.52340537412428,
+        198.81259462587573
+      ]
+    }
+  },
+  "paired_end_to_end_difference_grounded_minus_prior": {
+    "mean": 0.9261,
+    "ci95": [
+      0.920870966146344,
+      0.9313290338536561
+    ]
+  },
+  "local_wall_seconds_per_replication": {
+    "mean": 0.03347990214970196,
+    "ci95": [
+      0.021164349941190305,
+      0.04579545435821361
+    ]
+  },
+  "replications": [
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 424,
+        "eligible_queries": 351
+      },
+      "asof_grounded": {
+        "coverage": 0.622,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7883597883597884,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.92,
+        "token_proxy_mean": 196.24,
+        "answerable_queries": 424,
+        "eligible_queries": 351
+      },
+      "local_wall_seconds": 0.024462349989335053
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 419,
+        "eligible_queries": 361
+      },
+      "asof_grounded": {
+        "coverage": 0.646,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7853107344632768,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.924,
+        "token_proxy_mean": 198.64,
+        "answerable_queries": 419,
+        "eligible_queries": 361
+      },
+      "local_wall_seconds": 0.03090481599792838
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 402,
+        "eligible_queries": 341
+      },
+      "asof_grounded": {
+        "coverage": 0.63,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.8594594594594595,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.948,
+        "token_proxy_mean": 193.84,
+        "answerable_queries": 402,
+        "eligible_queries": 341
+      },
+      "local_wall_seconds": 0.024492505996022373
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 417,
+        "eligible_queries": 354
+      },
+      "asof_grounded": {
+        "coverage": 0.628,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7849462365591398,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.92,
+        "token_proxy_mean": 196.96,
+        "answerable_queries": 417,
+        "eligible_queries": 354
+      },
+      "local_wall_seconds": 0.08472656300000381
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 433,
+        "eligible_queries": 372
+      },
+      "asof_grounded": {
+        "coverage": 0.664,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7619047619047619,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.92,
+        "token_proxy_mean": 201.28,
+        "answerable_queries": 433,
+        "eligible_queries": 372
+      },
+      "local_wall_seconds": 0.03229056800773833
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 436,
+        "eligible_queries": 374
+      },
+      "asof_grounded": {
+        "coverage": 0.684,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7974683544303798,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.936,
+        "token_proxy_mean": 201.76,
+        "answerable_queries": 436,
+        "eligible_queries": 374
+      },
+      "local_wall_seconds": 0.05004204501165077
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 432,
+        "eligible_queries": 368
+      },
+      "asof_grounded": {
+        "coverage": 0.656,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7674418604651163,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.92,
+        "token_proxy_mean": 200.32,
+        "answerable_queries": 432,
+        "eligible_queries": 368
+      },
+      "local_wall_seconds": 0.03506068199931178
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 427,
+        "eligible_queries": 351
+      },
+      "asof_grounded": {
+        "coverage": 0.632,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.8097826086956522,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.93,
+        "token_proxy_mean": 196.24,
+        "answerable_queries": 427,
+        "eligible_queries": 351
+      },
+      "local_wall_seconds": 0.015224073998979293
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 417,
+        "eligible_queries": 364
+      },
+      "asof_grounded": {
+        "coverage": 0.65,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7771428571428571,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.922,
+        "token_proxy_mean": 199.36,
+        "answerable_queries": 417,
+        "eligible_queries": 364
+      },
+      "local_wall_seconds": 0.05582019599387422
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 436,
+        "eligible_queries": 363
+      },
+      "asof_grounded": {
+        "coverage": 0.638,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7569060773480663,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.912,
+        "token_proxy_mean": 199.12,
+        "answerable_queries": 436,
+        "eligible_queries": 363
+      },
+      "local_wall_seconds": 0.1124707699927967
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 425,
+        "eligible_queries": 356
+      },
+      "asof_grounded": {
+        "coverage": 0.65,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.8228571428571428,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.938,
+        "token_proxy_mean": 197.44,
+        "answerable_queries": 425,
+        "eligible_queries": 356
+      },
+      "local_wall_seconds": 0.03889460299978964
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 418,
+        "eligible_queries": 347
+      },
+      "asof_grounded": {
+        "coverage": 0.624,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.8138297872340425,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.93,
+        "token_proxy_mean": 195.28,
+        "answerable_queries": 418,
+        "eligible_queries": 347
+      },
+      "local_wall_seconds": 0.011400000003050081
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 423,
+        "eligible_queries": 356
+      },
+      "asof_grounded": {
+        "coverage": 0.636,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7912087912087912,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.924,
+        "token_proxy_mean": 197.44,
+        "answerable_queries": 423,
+        "eligible_queries": 356
+      },
+      "local_wall_seconds": 0.01772467499540653
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 437,
+        "eligible_queries": 363
+      },
+      "asof_grounded": {
+        "coverage": 0.652,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7873563218390804,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.926,
+        "token_proxy_mean": 199.12,
+        "answerable_queries": 437,
+        "eligible_queries": 363
+      },
+      "local_wall_seconds": 0.0415121700061718
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 418,
+        "eligible_queries": 355
+      },
+      "asof_grounded": {
+        "coverage": 0.63,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7837837837837838,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.92,
+        "token_proxy_mean": 197.2,
+        "answerable_queries": 418,
+        "eligible_queries": 355
+      },
+      "local_wall_seconds": 0.014961861990741454
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 419,
+        "eligible_queries": 343
+      },
+      "asof_grounded": {
+        "coverage": 0.6,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.785,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.914,
+        "token_proxy_mean": 194.32,
+        "answerable_queries": 419,
+        "eligible_queries": 343
+      },
+      "local_wall_seconds": 0.008889616001397371
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 427,
+        "eligible_queries": 355
+      },
+      "asof_grounded": {
+        "coverage": 0.626,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7754010695187166,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.916,
+        "token_proxy_mean": 197.2,
+        "answerable_queries": 427,
+        "eligible_queries": 355
+      },
+      "local_wall_seconds": 0.011905085993930697
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 422,
+        "eligible_queries": 354
+      },
+      "asof_grounded": {
+        "coverage": 0.648,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.8295454545454546,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.94,
+        "token_proxy_mean": 196.96,
+        "answerable_queries": 422,
+        "eligible_queries": 354
+      },
+      "local_wall_seconds": 0.02509726700372994
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 409,
+        "eligible_queries": 339
+      },
+      "asof_grounded": {
+        "coverage": 0.628,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.8655913978494624,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.95,
+        "token_proxy_mean": 193.36,
+        "answerable_queries": 409,
+        "eligible_queries": 339
+      },
+      "local_wall_seconds": 0.02540510801190976
+    },
+    {
+      "prior_only": {
+        "coverage": 1.0,
+        "exact_accuracy_answered_answerable": 0.0,
+        "citation_support": 0.0,
+        "abstention_precision_no_evidence": 0.0,
+        "abstention_recall_no_evidence": 0.0,
+        "end_to_end_resolution": 0.0,
+        "token_proxy_mean": 42,
+        "answerable_queries": 440,
+        "eligible_queries": 372
+      },
+      "asof_grounded": {
+        "coverage": 0.656,
+        "exact_accuracy_answered_answerable": 1.0,
+        "citation_support": 1.0,
+        "abstention_precision_no_evidence": 0.7441860465116279,
+        "abstention_recall_no_evidence": 1.0,
+        "end_to_end_resolution": 0.912,
+        "token_proxy_mean": 201.28,
+        "answerable_queries": 440,
+        "eligible_queries": 372
+      },
+      "local_wall_seconds": 0.008313086000271142
+    }
+  ],
+  "scope": "Synthetic deterministic retrieval architecture; not an LLM benchmark."
+}

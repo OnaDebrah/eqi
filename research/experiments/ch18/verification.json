@@ -1,0 +1,29 @@
+{
+  "chapter": 18,
+  "standalone_pages": 33,
+  "page_scope": "Includes exercises, worked solutions and references",
+  "python_tests": 131,
+  "cpp_tests": 20,
+  "repository_validation": "pass",
+  "exercises_and_research_problems": 20,
+  "independent_panels": 640,
+  "allocations": 3840,
+  "deterministic_ledger_rerun": "identical SHA-256 across two executions",
+  "allocation_checks": "simplex feasibility, nonnegative oracle regret, KKT gap below 1e-10",
+  "control_checks": "BL and DIAG identical in all diagonal-noise cells",
+  "numerical_examples": "analytic update fixtures and cost thresholds checked",
+  "artifact_hash_verification": "all manifest hashes match",
+  "tex_errors_undefined_references_overfull_boxes": 0,
+  "visually_inspected_pdf_pages": [
+    1,
+    8,
+    17,
+    25,
+    33
+  ],
+  "visual_scope": "Representative rendered pages inspected for layout and readability",
+  "pdf_sha256": "6bdc29fc357fa61c24cafe9f4a7dce013e993e2d388115d2e6dcfdf39a7aac77",
+  "independent_review": "pending",
+  "historical_replication": "not performed",
+  "cpp_scope": "single-view diagonal-prior posterior mean"
+}

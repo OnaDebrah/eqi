@@ -1,0 +1,59 @@
+{
+  "experiment_id": "C64-MKT-EVENT-01",
+  "status": "descriptive_market_event_time_illustration_not_causal_estimation",
+  "price_snapshot": "market-pilot-20261212T152702Z",
+  "price_provider": "Yahoo Finance adjusted daily close",
+  "assets": [
+    "SPY",
+    "TLT"
+  ],
+  "event_dates_file": "research/experiments/ch64/event_dates.csv",
+  "event_source": "https://www.federalreserve.gov/fomc/fundsrate.htm",
+  "number_of_events": 11,
+  "event_dates": [
+    "2022-03-16",
+    "2022-05-04",
+    "2022-06-15",
+    "2022-07-27",
+    "2022-09-21",
+    "2022-11-02",
+    "2022-12-14",
+    "2023-02-01",
+    "2023-03-22",
+    "2023-05-03",
+    "2023-07-26"
+  ],
+  "window_trading_sessions": [
+    -5,
+    5
+  ],
+  "reference_price": "Adjusted close on the session immediately before the rate-hike announcement date.",
+  "outcomes": "Cumulative close-to-close adjusted returns by trading-session offset; t=0 includes the entire announcement date.",
+  "results": {
+    "SPY": {
+      "n_events": 11,
+      "mean_cumret_t_plus_1": -0.004785646804790534,
+      "median_cumret_t_plus_1": -0.013898276261212872,
+      "mean_cumret_t_plus_5": -0.002160090069752475,
+      "median_cumret_t_plus_5": 0.0048922950309922,
+      "event_level_p10_t_plus_5": -0.03530410853347621,
+      "event_level_p90_t_plus_5": 0.04460339256261969
+    },
+    "TLT": {
+      "n_events": 11,
+      "mean_cumret_t_plus_1": 0.00021481897753918643,
+      "median_cumret_t_plus_1": 0.0022808672689846876,
+      "mean_cumret_t_plus_5": -0.007381398614860878,
+      "median_cumret_t_plus_5": -0.01248902407774255,
+      "event_level_p10_t_plus_5": -0.03481113438750727,
+      "event_level_p90_t_plus_5": 0.01776319913020674
+    }
+  },
+  "limitations": [
+    "Rate-hike announcements are endogenous responses to macroeconomic conditions and are not random treatments.",
+    "The change in the target rate is not the policy surprise; expectations and forward guidance are not measured.",
+    "Daily bars mix pre-announcement and post-announcement trading on t=0 and include other news.",
+    "Eleven events from one tightening cycle are dependent and do not support broad causal inference.",
+    "Adjusted closes are retrospective; the event-time plot is descriptive, not an abnormal-return causal estimate."
+  ]
+}

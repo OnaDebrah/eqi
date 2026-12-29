@@ -1,0 +1,17 @@
+{
+  "experiment_id": "C43-DATA-01",
+  "status": "executed; synthetic only",
+  "run_date": "2026-12-11",
+  "seed": 430043,
+  "python": "3.15.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "inputs": {
+    "protocol_sha256": "e4e2ffd0bc14880ef95c0d2e1951ef99b48901365dc1c80a3ec4e7836b58184f",
+    "script_sha256": "e523761ed3a375d40c12fb5b88d3804ac8449370a71c082aa5689c9f294683ee"
+  },
+  "output_sha256": {
+    "results.json": "3f848e944686259fb2bf2e9d2881b4869c92a5c79682b4178b88ea7505b174a0"
+  },
+  "external_data": false,
+  "claim_scope": "mechanical demonstration under stipulated generator only"
+}

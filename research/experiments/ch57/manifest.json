@@ -1,0 +1,24 @@
+{
+  "experiment_id": "C57-ATTN-01",
+  "status": "preregistered",
+  "registered_on": "2026-12-11",
+  "question": "In a known synthetic switching-lag process, does a compact one-head causal attention-pooling encoder improve chronological next-step MSE over zero, AR(5), ridge ARX and histogram boosting baselines on identical forecast dates?",
+  "hypotheses": [
+    "The attention encoder may adapt its weights to input-dependent lag cues; no superiority over boosting or statistical baselines is assumed.",
+    "Paired replication-level differences and intervals will be reported; the experiment is synthetic and is not a market performance test."
+  ],
+  "design": "24 independent replications, each with 480 sequential observations. A persistent latent process and an observed two-state lag selector generate a target with changing relevant lag. Four observed channels are return, noisy latent-state sensor, lag selector, and absolute return. Forecast next observation with a causal 12-step window. Forecast origins 11..279 train, 280..359 validation, 360..478 test (target times 12..279, 281..360, 361..479). Train-only scaling. All models forecast identical target times.",
+  "models": [
+    "Zero forecast naive baseline",
+    "ARIMA(5,0,0) form estimated by OLS using five return lags",
+    "Ridge ARX on flattened 12-step, four-feature windows; lambda in [0.1,1,10] chosen by validation MSE",
+    "Single-head causal attention-pooling encoder: 8-dimensional input embedding, sinusoidal position encoding, learned query/key/value projections, linear output head; Adam 0.001, weight penalty 1e-4, max 60 epochs and patience 7",
+    "Chapter 51 histogram gradient boosting on the same flattened windows; depth 2, 40 trees, learning rate 0.05, tree count selected from [10,20,40] on validation"
+  ],
+  "primary_metric": "Paired standardized test MSE difference for attention encoder minus AR(5), lower is better.",
+  "secondary_metrics": ["attention minus ridge ARX paired test MSE", "attention minus boosting paired test MSE", "all model MSE", "attention forecast correlation"],
+  "uncertainty": "Paired t intervals over 24 independent replication differences using t critical value 2.06866 at 23 degrees of freedom.",
+  "selection_controls": "Validation period used for ridge penalty, boosting tree count, and attention early stopping. Test data are untouched until final evaluation. All forecast targets and timestamps are common.",
+  "scope_note": "This NumPy first-principles study isolates input-dependent attention pooling. It is not a full multi-head Transformer with stacked residual feed-forward blocks, and it does not claim to satisfy the blueprint's broader matched-budget Transformer/LSTM/TCN benchmark. That wider comparison remains a proposed follow-up; this limitation will be stated in the chapter.",
+  "limitations": "Synthetic switching-lag process only; no licensed market data, OHLCV, transaction costs, portfolio constraints, execution, or live performance."
+}

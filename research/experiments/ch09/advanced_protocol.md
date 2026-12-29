@@ -1,0 +1,2 @@
+# E09-004 and E09-005
+Deterministic analytical benchmarks, no random data. E09-004: solve y'=y(1-y), y(0)=0.1, T=5, exact 1/(1+9 exp(-5)); compare adaptive RK4 tolerances 1e-4, 1e-6, 1e-8 (absolute and relative equal), report terminal error and accepted/rejected steps. E09-005: solve unit diffusion on [0,1], zero boundaries, initial sin(pi*x)+0.3 sin(3*pi*x), T=.1, n=10,20,40,80, steps=n*n, theta=0,.5,1. Report maximum absolute grid error against exact two-mode solution. Also verify manufactured affine solution with source and nonzero boundaries. No timing or market claims.

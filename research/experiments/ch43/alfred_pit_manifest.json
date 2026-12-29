@@ -1,0 +1,12 @@
+{
+  "experiment_id": "C43-ALFRED-PIT-01",
+  "snapshot": "datasets/raw/chapter43-alfred-gdp-20261212",
+  "source_manifest_sha256": "67d363d6922474e7db6518c45237a9917e159ba8f6e8e7e39167ce7433cfa61d",
+  "script_sha256": "a9f03acd1cfbe425d1325698c5904f03033e575f0871358e17b95465d4aa815a",
+  "outputs": {
+    "alfred_pit_metrics.json": "60254cd07d2c05d019cda9ffd5f3c10517e4a414e469c8c76967c43804a17027",
+    "alfred_pit_revisions.csv": "a68c8aefaedbea38069e243e8a2380fadc67c5037dca2c54a69d54ddd649b6f9",
+    "alfred_pit_revisions.pdf": "63aa17d6fb407b851e2ff280e14613cfdc450bef40d3c57e2fb674afb4019d8f",
+    "alfred_pit_selected.tex": "ae233af2935e226a9319589cc7abb3bffbbd59ba25120ac2f279ac9c9d7f078c"
+  }
+}

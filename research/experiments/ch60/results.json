@@ -1,0 +1,1044 @@
+{
+  "experiment_id": "C60-DRL-01",
+  "status": "executed",
+  "replications": 12,
+  "train_episodes": 40,
+  "steps_per_episode": 96,
+  "test_steps": 500,
+  "cost_per_dollar_turnover": 0.0005,
+  "metrics": {
+    "agent_mean_net_return": {
+      "mean": -3.9403714638185565e-05,
+      "ci95": [
+        -0.00035776884979506955,
+        0.0002789614205186984
+      ]
+    },
+    "agent_turnover": {
+      "mean": 0.2896666666666667,
+      "ci95": [
+        0.08976267914551547,
+        0.48957065418781787
+      ]
+    },
+    "agent_max_drawdown": {
+      "mean": 0.1709624420232659,
+      "ci95": [
+        0.09901268519797152,
+        0.2429121988485603
+      ]
+    },
+    "equal_mean_net_return": {
+      "mean": 2.141649412759407e-05,
+      "ci95": [
+        -0.0002630097034635964,
+        0.0003058426917187845
+      ]
+    },
+    "equal_turnover": {
+      "mean": 0.004,
+      "ci95": [
+        0.004,
+        0.004
+      ]
+    },
+    "equal_max_drawdown": {
+      "mean": 0.17901403799171697,
+      "ci95": [
+        0.12754622559106915,
+        0.2304818503923648
+      ]
+    },
+    "inverse_vol_mean_net_return": {
+      "mean": 4.227279808115416e-05,
+      "ci95": [
+        -0.0002315912381467669,
+        0.00031613683430907523
+      ]
+    },
+    "inverse_vol_turnover": {
+      "mean": 0.004,
+      "ci95": [
+        0.004,
+        0.004
+      ]
+    },
+    "inverse_vol_max_drawdown": {
+      "mean": 0.16533085356448332,
+      "ci95": [
+        0.11698230723512022,
+        0.21367939989384643
+      ]
+    },
+    "markowitz_mean_net_return": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "markowitz_turnover": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "markowitz_max_drawdown": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "mpc_mean_net_return": {
+      "mean": 9.683236717844132e-06,
+      "ci95": [
+        -0.00022372023447619378,
+        0.00024308670791188205
+      ]
+    },
+    "mpc_turnover": {
+      "mean": 0.16733333333333333,
+      "ci95": [
+        0.056410712098762625,
+        0.27825595456790403
+      ]
+    },
+    "mpc_max_drawdown": {
+      "mean": 0.12068409492254843,
+      "ci95": [
+        0.03280567650397995,
+        0.20856251334111692
+      ]
+    },
+    "agent_minus_mpc_standard": {
+      "mean": -4.90869513560297e-05,
+      "ci95": [
+        -0.00032343592623340796,
+        0.00022526202352134855
+      ]
+    },
+    "agent_minus_mpc_stress": {
+      "mean": -0.00021677000224567177,
+      "ci95": [
+        -0.0005891840012376731,
+        0.00015564399674632964
+      ]
+    }
+  },
+  "replication_metrics": [
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.0001594459921143734,
+          "equal": -3.055688656548817e-05,
+          "inverse_vol": 0.0002087173074658174,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": 0.0797229960571867,
+          "equal": -0.015278443282744084,
+          "inverse_vol": 0.1043586537329087,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.858,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 0.744,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.1288241031995141,
+          "equal": 0.20584580022145194,
+          "inverse_vol": 0.13069163105706316,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": -0.00020316662084214152,
+          "equal": -0.0002213284843265212,
+          "inverse_vol": -0.00019055844275352944,
+          "markowitz": 0.0,
+          "mpc": -0.0005556151782323663
+        },
+        "cumulative_net_return": {
+          "agent": -0.10158331042107076,
+          "equal": -0.11066424216326061,
+          "inverse_vol": -0.09527922137676471,
+          "markowitz": 0.0,
+          "mpc": -0.2778075891161832
+        },
+        "turnover_per_step": {
+          "agent": 0.816,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.38
+        },
+        "risky_exposure": {
+          "agent": 0.684,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.436
+        },
+        "max_drawdown": {
+          "agent": 0.17700870736762797,
+          "equal": 0.20121015507436812,
+          "inverse_vol": 0.1926543155931325,
+          "markowitz": 0.0,
+          "mpc": 0.27762919222233273
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.0,
+          "equal": 0.0001670047436502493,
+          "inverse_vol": -5.127571780092413e-06,
+          "markowitz": 0.0,
+          "mpc": 0.00033369745987977937
+        },
+        "cumulative_net_return": {
+          "agent": 0.0,
+          "equal": 0.08350237182512464,
+          "inverse_vol": -0.0025637858900462067,
+          "markowitz": 0.0,
+          "mpc": 0.1668487299398897
+        },
+        "turnover_per_step": {
+          "agent": 0.0,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.34
+        },
+        "risky_exposure": {
+          "agent": 0.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.694
+        },
+        "max_drawdown": {
+          "agent": 0.0,
+          "equal": 0.1606847688640748,
+          "inverse_vol": 0.16748193225175945,
+          "markowitz": 0.0,
+          "mpc": 0.1474326024053756
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": 0.0,
+          "equal": 0.0003699361454724356,
+          "inverse_vol": 0.00042408321964204675,
+          "markowitz": 0.0,
+          "mpc": 0.0001930716817756272
+        },
+        "cumulative_net_return": {
+          "agent": 0.0,
+          "equal": 0.1849680727362178,
+          "inverse_vol": 0.21204160982102338,
+          "markowitz": 0.0,
+          "mpc": 0.0965358408878136
+        },
+        "turnover_per_step": {
+          "agent": 0.0,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.416
+        },
+        "risky_exposure": {
+          "agent": 0.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.496
+        },
+        "max_drawdown": {
+          "agent": 0.0,
+          "equal": 0.09292490200734782,
+          "inverse_vol": 0.08172971660450812,
+          "markowitz": 0.0,
+          "mpc": 0.06447432521661689
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.00032828368341094195,
+          "equal": 0.0007980154856811302,
+          "inverse_vol": 0.0007259984725499646,
+          "markowitz": 0.0,
+          "mpc": 0.0006093503001964772
+        },
+        "cumulative_net_return": {
+          "agent": 0.16414184170547097,
+          "equal": 0.3990077428405651,
+          "inverse_vol": 0.3629992362749823,
+          "markowitz": 0.0,
+          "mpc": 0.3046751500982386
+        },
+        "turnover_per_step": {
+          "agent": 0.324,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.324
+        },
+        "risky_exposure": {
+          "agent": 0.51,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.51
+        },
+        "max_drawdown": {
+          "agent": 0.11361312234565146,
+          "equal": 0.12058063375135364,
+          "inverse_vol": 0.12044940530553339,
+          "markowitz": 0.0,
+          "mpc": 0.11389931331981096
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": 5.284382959513445e-05,
+          "equal": 4.604457468079141e-05,
+          "inverse_vol": -5.6179684941971866e-05,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": 0.026421914797567225,
+          "equal": 0.023022287340395704,
+          "inverse_vol": -0.028089842470985935,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.364,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 0.574,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.10807438180749063,
+          "equal": 0.1223681958392252,
+          "inverse_vol": 0.13721496231028085,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.0007676072759732111,
+          "equal": 0.0005550197964654199,
+          "inverse_vol": 0.0006012569516632627,
+          "markowitz": 0.0,
+          "mpc": 0.00042513570713508344
+        },
+        "cumulative_net_return": {
+          "agent": 0.38380363798660555,
+          "equal": 0.27750989823270994,
+          "inverse_vol": 0.3006284758316314,
+          "markowitz": 0.0,
+          "mpc": 0.2125678535675417
+        },
+        "turnover_per_step": {
+          "agent": 0.324,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.324
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.464
+        },
+        "max_drawdown": {
+          "agent": 0.11425437115122727,
+          "equal": 0.09348256857354975,
+          "inverse_vol": 0.1006728679913973,
+          "markowitz": 0.0,
+          "mpc": 0.09070945346188364
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": -0.00018310840164762967,
+          "equal": -0.00017306924224557314,
+          "inverse_vol": -0.00010251401392303681,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": -0.09155420082381484,
+          "equal": -0.08653462112278656,
+          "inverse_vol": -0.05125700696151841,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.388,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.25508338325638313,
+          "equal": 0.20144534714349405,
+          "inverse_vol": 0.18831777150352258,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.0001384822003507261,
+          "equal": -0.00041127336880955454,
+          "inverse_vol": -0.0002999831557268522,
+          "markowitz": 0.0,
+          "mpc": -0.0003506712160631466
+        },
+        "cumulative_net_return": {
+          "agent": 0.06924110017536306,
+          "equal": -0.20563668440477728,
+          "inverse_vol": -0.1499915778634261,
+          "markowitz": 0.0,
+          "mpc": -0.1753356080315733
+        },
+        "turnover_per_step": {
+          "agent": 0.004,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.308
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.406
+        },
+        "max_drawdown": {
+          "agent": 0.1728157255494256,
+          "equal": 0.25472547129811984,
+          "inverse_vol": 0.21127202630963937,
+          "markowitz": 0.0,
+          "mpc": 0.23120745371369755
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": -0.0006281460630143523,
+          "equal": -0.00018532382756184144,
+          "inverse_vol": -0.00028122570313555436,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": -0.31407303150717614,
+          "equal": -0.09266191378092072,
+          "inverse_vol": -0.14061285156777717,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.004,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.33369836035154843,
+          "equal": 0.27849742399016764,
+          "inverse_vol": 0.2774042226308854,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": -0.0005923315156351004,
+          "equal": -0.0005393932713835053,
+          "inverse_vol": -0.000509712757907713,
+          "markowitz": 0.0,
+          "mpc": -0.0004412596494155886
+        },
+        "cumulative_net_return": {
+          "agent": -0.29616575781755017,
+          "equal": -0.2696966356917526,
+          "inverse_vol": -0.2548563789538565,
+          "markowitz": 0.0,
+          "mpc": -0.2206298247077943
+        },
+        "turnover_per_step": {
+          "agent": 0.344,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.344
+        },
+        "risky_exposure": {
+          "agent": 0.526,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.474
+        },
+        "max_drawdown": {
+          "agent": 0.3028007997254927,
+          "equal": 0.2843714212319669,
+          "inverse_vol": 0.2720359654151109,
+          "markowitz": 0.0,
+          "mpc": 0.25252076142339164
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": -6.91817927433263e-05,
+          "equal": -0.00016323965047382327,
+          "inverse_vol": -0.000267032184870812,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": -0.034590896371663155,
+          "equal": -0.08161982523691164,
+          "inverse_vol": -0.13351609243540602,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.356,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 0.506,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.21807965813176244,
+          "equal": 0.1265823203883406,
+          "inverse_vol": 0.13922495195028095,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.0002987400426794311,
+          "equal": 0.0002957594754529424,
+          "inverse_vol": 0.00030906511813406034,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": 0.14937002133971555,
+          "equal": 0.1478797377264712,
+          "inverse_vol": 0.15453255906703017,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.006,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.09292446821658651,
+          "equal": 0.09292446821658651,
+          "inverse_vol": 0.10147775460965247,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": 0.00016126843076903354,
+          "equal": 0.00018538504731107738,
+          "inverse_vol": 0.00016120479336123003,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": 0.08063421538451677,
+          "equal": 0.09269252365553869,
+          "inverse_vol": 0.08060239668061502,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.006,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.12884755961156713,
+          "equal": 0.1288475596115669,
+          "inverse_vol": 0.10557996988898866,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.0002006181140228122,
+          "equal": -0.0001157936286725121,
+          "inverse_vol": -2.529007631777842e-05,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": 0.1003090570114061,
+          "equal": -0.05789681433625605,
+          "inverse_vol": -0.01264503815888921,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.368,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.08235032188487668,
+          "equal": 0.14900209582596158,
+          "inverse_vol": 0.1246731903129058,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": -0.0001820639572875206,
+          "equal": 8.161653161848855e-06,
+          "inverse_vol": 1.5605427883070257e-05,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": -0.0910319786437603,
+          "equal": 0.0040808265809244276,
+          "inverse_vol": 0.007802713941535128,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.424,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.22102695743464162,
+          "equal": 0.16980386633824995,
+          "inverse_vol": 0.15405657762019487,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": 0.00031466537645120874,
+          "equal": 0.00031466537645120874,
+          "inverse_vol": 0.00027541282912238137,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": 0.15733268822560437,
+          "equal": 0.15733268822560437,
+          "inverse_vol": 0.13770641456119068,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.004,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.09275142215210896,
+          "equal": 0.09275142215210896,
+          "inverse_vol": 0.08083074112233402,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": 4.295986277949479e-05,
+          "equal": 4.295986277949479e-05,
+          "inverse_vol": -2.0875811946668075e-05,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": 0.0214799313897474,
+          "equal": 0.0214799313897474,
+          "inverse_vol": -0.010437905973334037,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.004,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.11781274355909621,
+          "equal": 0.11781274355909621,
+          "inverse_vol": 0.10980795663391074,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": -0.0007260708806878517,
+          "equal": -0.0007260708806878517,
+          "inverse_vol": -0.0007354680107593397,
+          "markowitz": 0.0,
+          "mpc": -0.0006764737859416116
+        },
+        "cumulative_net_return": {
+          "agent": -0.3630354403439259,
+          "equal": -0.3630354403439259,
+          "inverse_vol": -0.3677340053796698,
+          "markowitz": 0.0,
+          "mpc": -0.33823689297080584
+        },
+        "turnover_per_step": {
+          "agent": 0.004,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.004
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 1.0
+        },
+        "max_drawdown": {
+          "agent": 0.3273996010341984,
+          "equal": 0.3273996010341984,
+          "inverse_vol": 0.32222442481380487,
+          "markowitz": 0.0,
+          "mpc": 0.443153690415408
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": 0.0003920659973565353,
+          "equal": 0.0003920659973565353,
+          "inverse_vol": 0.000324322507881246,
+          "markowitz": 0.0,
+          "mpc": -1.2727041904939926e-06
+        },
+        "cumulative_net_return": {
+          "agent": 0.19603299867826765,
+          "equal": 0.19603299867826765,
+          "inverse_vol": 0.162161253940623,
+          "markowitz": 0.0,
+          "mpc": -0.0006363520952469963
+        },
+        "turnover_per_step": {
+          "agent": 0.004,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.376
+        },
+        "risky_exposure": {
+          "agent": 1.0,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.472
+        },
+        "max_drawdown": {
+          "agent": 0.18567185297158983,
+          "equal": 0.18567185297158983,
+          "inverse_vol": 0.16696574164013334,
+          "markowitz": 0.0,
+          "mpc": 0.13781976653785244
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": -0.0006343556814695598,
+          "equal": -0.00017964162180223407,
+          "inverse_vol": -0.00020521976280553497,
+          "markowitz": 0.0,
+          "mpc": 0.00021642002482313635
+        },
+        "cumulative_net_return": {
+          "agent": -0.3171778407347799,
+          "equal": -0.08982081090111704,
+          "inverse_vol": -0.10260988140276749,
+          "markowitz": 0.0,
+          "mpc": 0.10821001241156818
+        },
+        "turnover_per_step": {
+          "agent": 0.368,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.364
+        },
+        "risky_exposure": {
+          "agent": 0.572,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.428
+        },
+        "max_drawdown": {
+          "agent": 0.28106784502962745,
+          "equal": 0.23683760167466217,
+          "inverse_vol": 0.22648794200252254,
+          "markowitz": 0.0,
+          "mpc": 0.1692858643310139
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": -0.0005528450714260752,
+          "equal": -0.0005944928679843209,
+          "inverse_vol": -0.0006402228811146242,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": -0.2764225357130376,
+          "equal": -0.29724643399216044,
+          "inverse_vol": -0.32011144055731205,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.36,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 0.554,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.28077979015732146,
+          "equal": 0.3157431384588144,
+          "inverse_vol": 0.323298849880568,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    },
+    {
+      "standard": {
+        "mean_net_return": {
+          "agent": -0.0007279291828684195,
+          "equal": 0.00012926270975132422,
+          "inverse_vol": 0.00016762423333567409,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": -0.3639645914342097,
+          "equal": 0.06463135487566211,
+          "inverse_vol": 0.08381211666783704,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.872,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 0.78,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.3427475239904815,
+          "equal": 0.12956260305656897,
+          "inverse_vol": 0.12567236158207684,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      },
+      "stress": {
+        "mean_net_return": {
+          "agent": -0.001795682441134447,
+          "equal": -0.0005147095229459933,
+          "inverse_vol": -0.00046604661335583006,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "cumulative_net_return": {
+          "agent": -0.8978412205672235,
+          "equal": -0.25735476147299663,
+          "inverse_vol": -0.23302330667791504,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "turnover_per_step": {
+          "agent": 0.768,
+          "equal": 0.004,
+          "inverse_vol": 0.004,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "risky_exposure": {
+          "agent": 0.874,
+          "equal": 1.0,
+          "inverse_vol": 1.0,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        },
+        "max_drawdown": {
+          "agent": 0.6164203349203354,
+          "equal": 0.2580817835456085,
+          "inverse_vol": 0.23652355297521188,
+          "markowitz": 0.0,
+          "mpc": 0.0
+        }
+      }
+    }
+  ]
+}

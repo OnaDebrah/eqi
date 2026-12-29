@@ -1,0 +1,124 @@
+{
+  "experiment_id": "C53-REGIME-01",
+  "status": "executed",
+  "seed": 530053,
+  "replications": 20,
+  "observations_per_replication": 500,
+  "data": "Synthetic Gaussian volatility/correlation proxy features with two known latent states; labels hidden during fitting.",
+  "models": [
+    "K-means (k=2, Euclidean)",
+    "Diagonal-covariance Gaussian mixture (EM, k=2)"
+  ],
+  "metric": "Adjusted Rand index (ARI); label-permutation invariant, 1 is exact recovery, 0 is chance-adjusted agreement.",
+  "results": {
+    "kmeans_mean_ari": 0.830615260013318,
+    "kmeans_sd_ari": 0.032856502511943574,
+    "gmm_diag_mean_ari": 0.8496477221672603,
+    "gmm_diag_sd_ari": 0.029111964270407794,
+    "paired_difference_gmm_minus_kmeans": 0.019032462153942407,
+    "paired_difference_sd": 0.03322362521276004
+  },
+  "replications_detail": [
+    {
+      "replication": 0,
+      "kmeans_ari": 0.7952540730704835,
+      "gmm_diagonal_ari": 0.8460918356204187
+    },
+    {
+      "replication": 1,
+      "kmeans_ari": 0.8096003091105247,
+      "gmm_diagonal_ari": 0.8909138390087796
+    },
+    {
+      "replication": 2,
+      "kmeans_ari": 0.8460923584258371,
+      "gmm_diagonal_ari": 0.8609054541125964
+    },
+    {
+      "replication": 3,
+      "kmeans_ari": 0.8314069033698797,
+      "gmm_diagonal_ari": 0.8460919213439779
+    },
+    {
+      "replication": 4,
+      "kmeans_ari": 0.8168503715743585,
+      "gmm_diagonal_ari": 0.8387332681400648
+    },
+    {
+      "replication": 5,
+      "kmeans_ari": 0.8534828184596764,
+      "gmm_diagonal_ari": 0.8909176827008731
+    },
+    {
+      "replication": 6,
+      "kmeans_ari": 0.7952553036545016,
+      "gmm_diagonal_ari": 0.802420865805381
+    },
+    {
+      "replication": 7,
+      "kmeans_ari": 0.8833502155790006,
+      "gmm_diagonal_ari": 0.8683392234584817
+    },
+    {
+      "replication": 8,
+      "kmeans_ari": 0.8909163013210941,
+      "gmm_diagonal_ari": 0.8985007735770438
+    },
+    {
+      "replication": 9,
+      "kmeans_ari": 0.8758476897745325,
+      "gmm_diagonal_ari": 0.8460924698221742
+    },
+    {
+      "replication": 10,
+      "kmeans_ari": 0.8460919685373871,
+      "gmm_diagonal_ari": 0.8534828648554528
+    },
+    {
+      "replication": 11,
+      "kmeans_ari": 0.7952551457801981,
+      "gmm_diagonal_ari": 0.875847274521713
+    },
+    {
+      "replication": 12,
+      "kmeans_ari": 0.8609054266199514,
+      "gmm_diagonal_ari": 0.8683607093976747
+    },
+    {
+      "replication": 13,
+      "kmeans_ari": 0.816831192320423,
+      "gmm_diagonal_ari": 0.838687097898706
+    },
+    {
+      "replication": 14,
+      "kmeans_ari": 0.8168486637520274,
+      "gmm_diagonal_ari": 0.8609050250973905
+    },
+    {
+      "replication": 15,
+      "kmeans_ari": 0.8241130325819876,
+      "gmm_diagonal_ari": 0.8387334488617241
+    },
+    {
+      "replication": 16,
+      "kmeans_ari": 0.846089328945372,
+      "gmm_diagonal_ari": 0.8314047756942846
+    },
+    {
+      "replication": 17,
+      "kmeans_ari": 0.824097624876015,
+      "gmm_diagonal_ari": 0.7810077803682046
+    },
+    {
+      "replication": 18,
+      "kmeans_ari": 0.7599048196750264,
+      "gmm_diagonal_ari": 0.824111822097477
+    },
+    {
+      "replication": 19,
+      "kmeans_ari": 0.8241116528380821,
+      "gmm_diagonal_ari": 0.8314063109627884
+    }
+  ],
+  "limitations": "A controlled synthetic illustration only. The DGP is Gaussian and stationary; no market data, temporal dependence, selection uncertainty, economic utility, or live performance is represented."
+}

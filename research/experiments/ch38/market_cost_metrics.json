@@ -1,0 +1,175 @@
+{
+  "experiment": "C38-MKT-COST-01",
+  "status": "exploratory_market_data_conditioned_scenario",
+  "snapshot": "market-pilot-20261212T152702Z",
+  "source": "Yahoo Finance split-adjusted daily OHLCV bars",
+  "common_start": "2006-02-06",
+  "common_end": "2026-12-11",
+  "rolling_adv_sessions": 60,
+  "rolling_volatility_sessions": 20,
+  "model_assumptions": {
+    "cost_floor_bp": 3.3,
+    "eta": 0.5,
+    "delta": 0.5,
+    "annual_gross_alpha_bp_scenario": 400.0,
+    "rebalances_per_year": 252,
+    "days_per_trade": 1.0,
+    "participation_cap": 0.1,
+    "turnover_scenarios": [
+      1.0,
+      3.0,
+      10.0
+    ],
+    "one_million_usd_order": 1000000.0
+  },
+  "asset_selection": {
+    "candidate_count": 11,
+    "rule": "highest, median-ranked, and lowest median 60-session ADV across the common 11-ETF sample",
+    "selected": [
+      "SPY",
+      "EFA",
+      "DBC"
+    ]
+  },
+  "candidate_scan": [
+    {
+      "symbol": "DBC",
+      "sessions": 5187,
+      "median_adv_usd_m": 29.026490130233764,
+      "median_daily_vol_bp": 103.69536268374499,
+      "one_million_usd_participation_pct": 3.4451288995441023,
+      "modeled_cost_1m_bp": 12.923478427243573,
+      "model_cost_at_1pct_bp": 8.484768134187249,
+      "model_cost_at_5pct_bp": 14.89349399561744,
+      "model_cost_at_10pct_bp": 19.69567644389323,
+      "historical_p95_cost_at_10pct_bp": 33.401415595866894
+    },
+    {
+      "symbol": "EEM",
+      "sessions": 5246,
+      "median_adv_usd_m": 2080.709333322716,
+      "median_daily_vol_bp": 121.49289046617672,
+      "one_million_usd_participation_pct": 0.048060533203024815,
+      "modeled_cost_1m_bp": 4.631726866257592,
+      "model_cost_at_1pct_bp": 9.374644523308836,
+      "model_cost_at_5pct_bp": 16.883318093265363,
+      "model_cost_at_10pct_bp": 22.509712669523726,
+      "historical_p95_cost_at_10pct_bp": 49.787574721853574
+    },
+    {
+      "symbol": "EFA",
+      "sessions": 5246,
+      "median_adv_usd_m": 1121.5888339744567,
+      "median_daily_vol_bp": 93.66620252413084,
+      "one_million_usd_participation_pct": 0.08915923284082677,
+      "modeled_cost_1m_bp": 4.6984150168302214,
+      "model_cost_at_1pct_bp": 7.983310126206542,
+      "model_cost_at_5pct_bp": 13.772199801910947,
+      "model_cost_at_10pct_bp": 18.1099269877433,
+      "historical_p95_cost_at_10pct_bp": 41.38064484561758
+    },
+    {
+      "symbol": "GLD",
+      "sessions": 5246,
+      "median_adv_usd_m": 1178.8967523960114,
+      "median_daily_vol_bp": 93.85626097920198,
+      "one_million_usd_participation_pct": 0.08482507038615397,
+      "modeled_cost_1m_bp": 4.666769779493114,
+      "model_cost_at_1pct_bp": 7.992813048960099,
+      "model_cost_at_5pct_bp": 13.79344898317283,
+      "model_cost_at_10pct_bp": 18.13997786807318,
+      "historical_p95_cost_at_10pct_bp": 34.99804479452025
+    },
+    {
+      "symbol": "IEF",
+      "sessions": 5246,
+      "median_adv_usd_m": 180.5452090057373,
+      "median_daily_vol_bp": 36.48658982986558,
+      "one_million_usd_participation_pct": 0.5538778932473486,
+      "modeled_cost_1m_bp": 4.657720247620087,
+      "model_cost_at_1pct_bp": 5.124329491493279,
+      "model_cost_at_5pct_bp": 7.379324756336596,
+      "model_cost_at_10pct_bp": 9.069036395735536,
+      "historical_p95_cost_at_10pct_bp": 14.624738911356644
+    },
+    {
+      "symbol": "IWM",
+      "sessions": 5246,
+      "median_adv_usd_m": 4084.5460960289,
+      "median_daily_vol_bp": 118.13180081877937,
+      "one_million_usd_participation_pct": 0.02448252453246214,
+      "modeled_cost_1m_bp": 4.224197794910509,
+      "model_cost_at_1pct_bp": 9.20659004093897,
+      "model_cost_at_5pct_bp": 16.5075368467628,
+      "model_cost_at_10pct_bp": 21.978277734234332,
+      "historical_p95_cost_at_10pct_bp": 46.25662350748668
+    },
+    {
+      "symbol": "LQD",
+      "sessions": 5246,
+      "median_adv_usd_m": 431.4851490512848,
+      "median_daily_vol_bp": 35.41153402614623,
+      "one_million_usd_participation_pct": 0.23175768672426397,
+      "modeled_cost_1m_bp": 4.152377189030227,
+      "model_cost_at_1pct_bp": 5.070576701307312,
+      "model_cost_at_5pct_bp": 7.259129863500489,
+      "model_cost_at_10pct_bp": 8.899055148158732,
+      "historical_p95_cost_at_10pct_bp": 15.927812201544064
+    },
+    {
+      "symbol": "QQQ",
+      "sessions": 5246,
+      "median_adv_usd_m": 4924.916619597911,
+      "median_daily_vol_bp": 105.47598523049803,
+      "one_million_usd_participation_pct": 0.020304912290710894,
+      "modeled_cost_1m_bp": 4.051491640639397,
+      "model_cost_at_1pct_bp": 8.5737992615249,
+      "model_cost_at_5pct_bp": 15.092573648457869,
+      "model_cost_at_10pct_bp": 19.977217588932692,
+      "historical_p95_cost_at_10pct_bp": 40.35142990606124
+    },
+    {
+      "symbol": "SPY",
+      "sessions": 5246,
+      "median_adv_usd_m": 23331.088363319395,
+      "median_daily_vol_bp": 83.32600915451482,
+      "one_million_usd_participation_pct": 0.00428612666682184,
+      "modeled_cost_1m_bp": 3.5727615107095767,
+      "model_cost_at_1pct_bp": 7.466300457725741,
+      "model_cost_at_5pct_bp": 12.616131038163246,
+      "model_cost_at_10pct_bp": 16.474998863015404,
+      "historical_p95_cost_at_10pct_bp": 35.067206269784805
+    },
+    {
+      "symbol": "TLT",
+      "sessions": 5246,
+      "median_adv_usd_m": 978.1695185119629,
+      "median_daily_vol_bp": 78.59523712174905,
+      "one_million_usd_participation_pct": 0.10223176873485555,
+      "modeled_cost_1m_bp": 4.55649038681795,
+      "model_cost_at_1pct_bp": 7.229761856087452,
+      "model_cost_at_5pct_bp": 12.087214645597289,
+      "model_cost_at_10pct_bp": 15.726998127287178,
+      "historical_p95_cost_at_10pct_bp": 26.11118619482521
+    },
+    {
+      "symbol": "VNQ",
+      "sessions": 5246,
+      "median_adv_usd_m": 286.2388830276489,
+      "median_daily_vol_bp": 101.3619570134208,
+      "one_million_usd_participation_pct": 0.34935854605868,
+      "modeled_cost_1m_bp": 6.295578307920897,
+      "model_cost_at_1pct_bp": 8.368097850671042,
+      "model_cost_at_5pct_bp": 14.632611310721025,
+      "model_cost_at_10pct_bp": 19.32673261272441,
+      "historical_p95_cost_at_10pct_bp": 53.042211432809935
+    }
+  ],
+  "limitations": [
+    "No quotes, trades, order-book depth, actual fills, decision timestamps, or broker execution records are available in these daily bars.",
+    "Cost floor and impact coefficient are assumptions, not estimated or calibrated from these ETFs.",
+    "The 400 bp annual alpha and turnover inputs are scenarios, not observed strategy returns.",
+    "Capacity is conditional on a one-day execution horizon and 10% ADV cap; it is not a fund AUM recommendation or market-impact forecast.",
+    "Retrospective split-adjusted daily bars are descriptive inputs, not point-in-time execution prices."
+  ]
+}

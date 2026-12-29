@@ -1,0 +1,66 @@
+{
+  "experiment_id": "C63-SEARCH-01",
+  "chapter": 63,
+  "title": "Equal-budget candidate search under synthetic null and planted-signal environments",
+  "status": "executed",
+  "registered_before_execution": true,
+  "protocol_version": "1.0",
+  "registered_on": "2026-12-11",
+  "purpose": "Illustrate search-induced selection when several expression candidates are scored and evaluate whether simple bounded search policies recover one planted signal under a controlled synthetic generator.",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "Each method's best development t-like statistic will be positive on average in the all-null environment because it selects the best of multiple noisy candidates.",
+      "primary_statistic": "Mean maximum development t-like statistic across independent synthetic panels, by search method.",
+      "support_rule": "The two-sided 95% replication-level interval for the mean lies above zero."
+    },
+    {
+      "id": "H2",
+      "claim": "The mean absolute selected-candidate holdout t-like statistic will be smaller than the development maximum under the all-null environment.",
+      "primary_statistic": "Paired replication-level absolute holdout t-like statistic minus absolute development maximum.",
+      "support_rule": "The two-sided 95% replication-level interval for the paired mean lies below zero."
+    },
+    {
+      "id": "H3",
+      "claim": "The fixed shortlist and genetic search will recover the exact planted candidate more often than uniform random search, under the specified planted generator.",
+      "primary_statistic": "Fraction of panels in which the winning candidate equals feature 0, lookback 1, positive direction.",
+      "support_rule": "Report the replication-level proportion and 95% Wilson interval; do not generalize outside this grammar and generator."
+    }
+  ],
+  "design": {
+    "replications_per_environment": 200,
+    "environments": ["all_null", "planted_signal"],
+    "observations_per_panel": 600,
+    "features_per_panel": 4,
+    "feature_process": "Four independent stationary AR(1) feature processes with phi=0.30 and unit unconditional variance.",
+    "target_process": "All-null: y[t]=epsilon[t], epsilon iid Normal(0,0.02^2). Planted: y[t]=0.004*x0[t-1]+epsilon[t] with the same innovations.",
+    "candidate_grammar": "32 candidates: signed rolling means over feature indices 0..3, windows 1,2,4,8; mean at t uses x[t-window:t] and therefore excludes x[t] and all future observations.",
+    "search_methods": {
+      "manual": "A fixed 24-candidate shortlist declared in run_search.py before execution; all 24 are scored and the maximum training statistic wins.",
+      "random": "Uniform sample of 24 distinct candidates without replacement from the 32-candidate grammar.",
+      "genetic": "Eight random initial candidates followed by 16 tournament-selected single-gene mutations. Every proposal, including duplicate candidates, consumes one evaluation from the same 24-proposal budget."
+    },
+    "train_indices": "target indices 40 through 339 inclusive",
+    "holdout_indices": "target indices 380 through 579 inclusive; inspected once after candidate selection",
+    "primary_outcomes": [
+      "Maximum training correlation t-like statistic by method and environment",
+      "Selected candidate holdout correlation t-like statistic by method and environment",
+      "Absolute holdout statistic greater than 1.96 rate under the all-null generator",
+      "Exact planted-candidate recovery rate in the signal generator"
+    ],
+    "uncertainty": "Replication-level means with 95% t intervals using independent panels as the sampling units; proportions with 95% Wilson intervals. Time observations are not treated as independent experimental replications.",
+    "seed": 630063,
+    "analysis": "Methods, candidate universe, budget, split, and outcome metrics are fixed before execution; no parameter selection uses holdout outcomes."
+  },
+  "scope_note": "E3 synthetic software-method illustration only. No market data, actual LLM/API, portfolio simulation, transaction cost, investment decision, or live/backtest return claim is included. This experiment does not compare the effectiveness of contemporary generative models.",
+  "limitations": [
+    "The feature and return processes are stylized and much simpler than financial markets.",
+    "The manual shortlist encodes a prior; its authoring effort is not represented by runtime or proposal count.",
+    "The genetic proposer uses a toy discrete mutation and should not be read as a general GP benchmark.",
+    "The all-null generator cannot represent changing premia, cross-sectional dependence, market impact, or capacity.",
+    "The planted signal is deliberately present in the candidate grammar and is not a realistic discovery power study.",
+    "No LLM system is called; an LLM arm requires a separately preregistered model, prompt, version, and cost protocol."
+  ],
+  "executed_on": "2026-12-11",
+  "artifacts": ["run_search.py", "results.json", "replications.csv", "table.tex", "figure.tex"]
+}

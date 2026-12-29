@@ -1,0 +1,374 @@
+{
+  "ode": [
+    [
+      10,
+      0.019201001071442347,
+      0.0006615436621095205,
+      3.3324105608301124e-07
+    ],
+    [
+      20,
+      0.009393518762900122,
+      0.00015918050041463516,
+      1.9976097331841913e-08
+    ],
+    [
+      40,
+      0.004647001283561714,
+      3.9048545417974534e-05,
+      1.2227420187471694e-09
+    ],
+    [
+      80,
+      0.0023112971243251512,
+      9.670584248278047e-06,
+      7.562883652667551e-11
+    ]
+  ],
+  "heat": [
+    [
+      10,
+      0.0012201290638503837,
+      0.003024786861100137,
+      0.004820447715888687
+    ],
+    [
+      20,
+      0.0003031637020624034,
+      0.000756315971201571,
+      0.0012089022816103023
+    ],
+    [
+      40,
+      7.5674477290677e-05,
+      0.00018908665521494283,
+      0.00030246340382300563
+    ]
+  ],
+  "calibration": [
+    {
+      "k": 80,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "bisect",
+      "success": true,
+      "iterations": 31,
+      "error": 2.1932647364941715e-10
+    },
+    {
+      "k": 80,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "newton",
+      "success": true,
+      "iterations": 9,
+      "error": 2.9957425429216755e-12
+    },
+    {
+      "k": 80,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "safe",
+      "success": true,
+      "iterations": 9,
+      "error": 2.9957425429216755e-12
+    },
+    {
+      "k": 80,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "bisect",
+      "success": true,
+      "iterations": 36,
+      "error": 9.444334203578819e-12
+    },
+    {
+      "k": 80,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "newton",
+      "success": true,
+      "iterations": 6,
+      "error": 7.771561172376096e-16
+    },
+    {
+      "k": 80,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "safe",
+      "success": true,
+      "iterations": 6,
+      "error": 7.771561172376096e-16
+    },
+    {
+      "k": 80,
+      "t": 1,
+      "true": 0.15,
+      "method": "bisect",
+      "success": true,
+      "iterations": 36,
+      "error": 1.1205203431785549e-12
+    },
+    {
+      "k": 80,
+      "t": 1,
+      "true": 0.15,
+      "method": "newton",
+      "success": true,
+      "iterations": 7,
+      "error": 6.938893903907228e-16
+    },
+    {
+      "k": 80,
+      "t": 1,
+      "true": 0.15,
+      "method": "safe",
+      "success": true,
+      "iterations": 7,
+      "error": 6.938893903907228e-16
+    },
+    {
+      "k": 80,
+      "t": 1,
+      "true": 0.4,
+      "method": "bisect",
+      "success": true,
+      "iterations": 38,
+      "error": 1.4659384817150567e-12
+    },
+    {
+      "k": 80,
+      "t": 1,
+      "true": 0.4,
+      "method": "newton",
+      "success": true,
+      "iterations": 5,
+      "error": 4.440892098500626e-16
+    },
+    {
+      "k": 80,
+      "t": 1,
+      "true": 0.4,
+      "method": "safe",
+      "success": true,
+      "iterations": 5,
+      "error": 4.440892098500626e-16
+    },
+    {
+      "k": 100,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "bisect",
+      "success": true,
+      "iterations": 36,
+      "error": 1.1205203431785549e-12
+    },
+    {
+      "k": 100,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "newton",
+      "success": true,
+      "iterations": 4,
+      "error": 5.828670879282072e-16
+    },
+    {
+      "k": 100,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "safe",
+      "success": true,
+      "iterations": 4,
+      "error": 5.828670879282072e-16
+    },
+    {
+      "k": 100,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "bisect",
+      "success": true,
+      "iterations": 38,
+      "error": 1.4659384817150567e-12
+    },
+    {
+      "k": 100,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "newton",
+      "success": true,
+      "iterations": 4,
+      "error": 5.551115123125783e-17
+    },
+    {
+      "k": 100,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "safe",
+      "success": true,
+      "iterations": 4,
+      "error": 5.551115123125783e-17
+    },
+    {
+      "k": 100,
+      "t": 1,
+      "true": 0.15,
+      "method": "bisect",
+      "success": true,
+      "iterations": 36,
+      "error": 1.1205203431785549e-12
+    },
+    {
+      "k": 100,
+      "t": 1,
+      "true": 0.15,
+      "method": "newton",
+      "success": true,
+      "iterations": 4,
+      "error": 3.885780586188048e-16
+    },
+    {
+      "k": 100,
+      "t": 1,
+      "true": 0.15,
+      "method": "safe",
+      "success": true,
+      "iterations": 4,
+      "error": 3.885780586188048e-16
+    },
+    {
+      "k": 100,
+      "t": 1,
+      "true": 0.4,
+      "method": "bisect",
+      "success": true,
+      "iterations": 38,
+      "error": 1.4659384817150567e-12
+    },
+    {
+      "k": 100,
+      "t": 1,
+      "true": 0.4,
+      "method": "newton",
+      "success": true,
+      "iterations": 4,
+      "error": 1.1102230246251565e-16
+    },
+    {
+      "k": 100,
+      "t": 1,
+      "true": 0.4,
+      "method": "safe",
+      "success": true,
+      "iterations": 4,
+      "error": 1.1102230246251565e-16
+    },
+    {
+      "k": 120,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "bisect",
+      "success": true,
+      "iterations": 34,
+      "error": 4.4761694351080905e-11
+    },
+    {
+      "k": 120,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "newton",
+      "success": true,
+      "iterations": 8,
+      "error": 5.828670879282072e-16
+    },
+    {
+      "k": 120,
+      "t": 0.25,
+      "true": 0.15,
+      "method": "safe",
+      "success": true,
+      "iterations": 8,
+      "error": 5.828670879282072e-16
+    },
+    {
+      "k": 120,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "bisect",
+      "success": true,
+      "iterations": 38,
+      "error": 1.4659384817150567e-12
+    },
+    {
+      "k": 120,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "newton",
+      "success": true,
+      "iterations": 5,
+      "error": 9.825473767932635e-15
+    },
+    {
+      "k": 120,
+      "t": 0.25,
+      "true": 0.4,
+      "method": "safe",
+      "success": true,
+      "iterations": 5,
+      "error": 9.825473767932635e-15
+    },
+    {
+      "k": 120,
+      "t": 1,
+      "true": 0.15,
+      "method": "bisect",
+      "success": true,
+      "iterations": 36,
+      "error": 1.1205203431785549e-12
+    },
+    {
+      "k": 120,
+      "t": 1,
+      "true": 0.15,
+      "method": "newton",
+      "success": true,
+      "iterations": 6,
+      "error": 2.7755575615628914e-17
+    },
+    {
+      "k": 120,
+      "t": 1,
+      "true": 0.15,
+      "method": "safe",
+      "success": true,
+      "iterations": 6,
+      "error": 2.7755575615628914e-17
+    },
+    {
+      "k": 120,
+      "t": 1,
+      "true": 0.4,
+      "method": "bisect",
+      "success": true,
+      "iterations": 38,
+      "error": 1.4659384817150567e-12
+    },
+    {
+      "k": 120,
+      "t": 1,
+      "true": 0.4,
+      "method": "newton",
+      "success": true,
+      "iterations": 4,
+      "error": 4.3259840154519225e-13
+    },
+    {
+      "k": 120,
+      "t": 1,
+      "true": 0.4,
+      "method": "safe",
+      "success": true,
+      "iterations": 4,
+      "error": 4.3259840154519225e-13
+    }
+  ]
+}

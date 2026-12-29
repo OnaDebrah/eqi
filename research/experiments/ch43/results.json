@@ -1,0 +1,19 @@
+{
+  "experiment": "C43-DATA-01",
+  "seed": 430043,
+  "entities": 1000,
+  "decision_dates": 20,
+  "naive_fact_observations": 16000,
+  "naive_unavailable_observations": 701,
+  "naive_unavailable_share": 0.0438125,
+  "valid_asof_fact_observations": 15832,
+  "valid_asof_unavailable_observations": 0,
+  "visible_revisions": 3149,
+  "visible_revisions_with_changed_values": 3149,
+  "initial_cohort_mean_cumulative_return": 0.08294727267661395,
+  "survivor_count": 693,
+  "delisted_count": 307,
+  "survivor_only_mean_cumulative_return": 0.3170543801527664,
+  "terminal_delisting_return": -0.5,
+  "limitations": "stylized synthetic fixture; no real-market inference"
+}

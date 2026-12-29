@@ -1,0 +1,100 @@
+{
+  "experiment_id": "C48-MKT-WF-01",
+  "status": "exploratory_sequential_walk_forward_illustration",
+  "source": "Yahoo Finance daily adjusted-close bars, cached local snapshot; converted to month-end prices",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "universe_rule": "11 current ETF symbols available in the cached panel; not a point-in-time or survivorship-free universe.",
+  "sample": {
+    "common_price_start": "2006-02-28",
+    "common_price_end": "2026-11-30",
+    "outer_return_start": "2014-02-28",
+    "outer_return_end": "2026-11-30"
+  },
+  "strategy": "At each month-end rank ETFs by trailing total return, hold equal weights in the top three through the next month; otherwise cash.",
+  "protocol": {
+    "outer_update": "monthly; prior outer-period outcomes enter selection only after their month-end is observed",
+    "candidate_lookback_months": [
+      3,
+      6,
+      9,
+      12
+    ],
+    "rolling_validation_months": 36,
+    "fixed_baseline": "12-month momentum",
+    "rolling_selector": "choose lookback with highest zero-reference Sharpe over the trailing 36 completed candidate strategy returns",
+    "expanding_selector": "choose lookback with highest zero-reference Sharpe over all completed candidate strategy returns available to date",
+    "execution_timing": "signals formed at month-end t are applied to returns in month t+1",
+    "tie_break": "shorter lookback",
+    "costs": "gross returns; no transaction costs deducted"
+  },
+  "results": {
+    "Fixed 12-month momentum": {
+      "months": 154,
+      "start": "2014-02-28",
+      "end": "2026-11-30",
+      "cumulative_return": 1.5439497312415953,
+      "cagr": 0.07546942193642425,
+      "annualized_volatility": 0.1210970307163221,
+      "sharpe_zero_reference_iid": 0.6629296035810345,
+      "max_drawdown": -0.19906594907711306,
+      "mean_monthly_gross_turnover": 0.46969696969696967
+    },
+    "Rolling 36-month selector": {
+      "months": 154,
+      "start": "2014-02-28",
+      "end": "2026-11-30",
+      "cumulative_return": 1.8785819039056055,
+      "cagr": 0.08587578864712797,
+      "annualized_volatility": 0.11758663446652635,
+      "sharpe_zero_reference_iid": 0.7615054091540182,
+      "max_drawdown": -0.16917120727586266,
+      "mean_monthly_gross_turnover": 0.564935064935065
+    },
+    "Expanding selector": {
+      "months": 154,
+      "start": "2014-02-28",
+      "end": "2026-11-30",
+      "cumulative_return": 1.727684883571428,
+      "cagr": 0.08132934595185226,
+      "annualized_volatility": 0.12419554755267843,
+      "sharpe_zero_reference_iid": 0.6932303783700156,
+      "max_drawdown": -0.19782675354447565,
+      "mean_monthly_gross_turnover": 0.8030303030303031
+    }
+  },
+  "selected_lookback_months": {
+    "rolling_selector_frequency": {
+      "3": 40,
+      "6": 33,
+      "9": 47,
+      "12": 34
+    },
+    "expanding_selector_frequency": {
+      "3": 154,
+      "6": 0,
+      "9": 0,
+      "12": 0
+    }
+  },
+  "limitations": [
+    "The universe contains only today's selected ETF symbols and does not correct survivorship, delisting, or point-in-time constituent bias.",
+    "Adjusted closes are retrospective total-return proxies; the strategy is not an executable account or transaction-cost study.",
+    "Gross returns omit spreads, commissions, market impact, financing, borrow, and taxes; turnover is the total absolute change in target weights (buys plus sells).",
+    "Sharpe ratios use a zero-return reference and square-root-of-12 scaling; serial dependence and monthly small-sample uncertainty are not modeled.",
+    "Adaptive selectors update sequentially during the outer period, as a deployed procedure would; this is not a single untouched final holdout after the first origin.",
+    "Correlated assets and candidate rules, changing regimes, and one historical realization prevent causal or general performance claims."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "experiment_id": "C68-MKT-SEARCH-01",
+  "status": "executed",
+  "registered_manifest_sha256": "1bf76daeb1a17804be8b15193d07f8762c154f8f347504df97ddca76af2bf824",
+  "source_file_sha256": {
+    "SPY": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "QQQ": "9d62bc30b454db14ca623476ba2cb8f7a763996b009282b576637b7e7d3b53c9",
+    "IWM": "52bd7b336ae3413e73a25a42d174bdffca5d85dda35f7ab37db6198d55c4185c",
+    "EFA": "53b42c24895b9e56b4480dc3e77bdae524c06ba1c73f2018d05638b9f29ca0ea",
+    "EEM": "65a36d0baa49df2daf0aa802a456546438d3ccf673703033904c5f909c5737f5",
+    "TLT": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "IEF": "c07c2e231658231c88b6f258e3135aabdc2f20eb227293722199e042f5bfbbf6",
+    "LQD": "ca35f9804ee6e0c5c42db4207f5c66c59caad7ab1cce4c2a5230ce44b44e005d",
+    "GLD": "2e080cf8966dd1b743b556f9ace2a5c1ba1c5b8cb5ff72862120735d678d6c26",
+    "VNQ": "3d551830f95849861add8fe224ea575afe4fc019390b67e70747682b081f7836",
+    "DBC": "a4d9a5f67179c93593b14d94eb215a8e334591aba98568f97c28155fdc042663"
+  },
+  "panel": {
+    "assets": [
+      "SPY",
+      "QQQ",
+      "IWM",
+      "EFA",
+      "EEM",
+      "TLT",
+      "IEF",
+      "LQD",
+      "GLD",
+      "VNQ",
+      "DBC"
+    ],
+    "inner_aligned_monthly_prices": 250,
+    "price_start": "2006-02",
+    "price_end_complete_month": "2026-11",
+    "development_decision_months": 83,
+    "validation_decision_months": 48,
+    "holdout_decision_months": 82
+  },
+  "candidate_count": 35,
+  "selected_by_validation": {
+    "lookback_months": 36,
+    "top_k": 1,
+    "validation": {
+      "months": 48,
+      "cumulative_net_return": 1.0678255356525024,
+      "annualized_geometric_return": 0.19916370018318386,
+      "annualized_volatility": 0.14000860339270205,
+      "sharpe_zero_rf": 1.3758891853030635,
+      "maximum_drawdown": 0.16967735213300295,
+      "annualized_one_way_turnover": 0.5,
+      "annualized_cost_drag": 0.0005
+    }
+  },
+  "selection": {
+    "objective": "Validation annualized Sharpe ratio, zero risk-free rate",
+    "cost_bps_per_unit_turnover": 10,
+    "candidate_search": "Exhaustive 35-candidate grid"
+  },
+  "locked_holdout_metrics": {
+    "Validation-selected momentum": {
+      "months": 82,
+      "cumulative_net_return": 0.5189200231376943,
+      "annualized_geometric_return": 0.06308033352116782,
+      "annualized_volatility": 0.19567493721719456,
+      "sharpe_zero_rf": 0.41005419100433127,
+      "maximum_drawdown": 0.3653859899093902,
+      "annualized_one_way_turnover": 1.9024390243902438,
+      "annualized_cost_drag": 0.0019024390243902439
+    },
+    "Equal-weight 11 ETFs": {
+      "months": 82,
+      "cumulative_net_return": 0.6955334543270764,
+      "annualized_geometric_return": 0.08033147375622463,
+      "annualized_volatility": 0.12074114236369776,
+      "sharpe_zero_rf": 0.7018483892080675,
+      "maximum_drawdown": 0.21067725889083877,
+      "annualized_one_way_turnover": 0.3025820290972117,
+      "annualized_cost_drag": 0.00030258202909721175
+    },
+    "SPY buy-and-hold": {
+      "months": 82,
+      "cumulative_net_return": 1.502673833201691,
+      "annualized_geometric_return": 0.14367614179270727,
+      "annualized_volatility": 0.1684583214874567,
+      "sharpe_zero_rf": 0.8845933255921672,
+      "maximum_drawdown": 0.2392718639677266,
+      "annualized_one_way_turnover": 0.14634146341463417,
+      "annualized_cost_drag": 0.00014634146341463417
+    }
+  },
+  "selected_strategy_monthly_rows": [],
+  "limitations": [
+    "Current ETF products form a retrospective universe; no point-in-time product universe or delisting history is used.",
+    "Adjusted monthly prices do not model execution, spreads, market impact, borrow, taxes, or capacity. The 10 bp turnover charge is a scenario only.",
+    "Monthly cross-sectional momentum is one deliberately small candidate family, not a general optimizer benchmark.",
+    "The holdout is one historical period and does not establish future returns or investable alpha.",
+    "December 2026 is incomplete at retrieval and excluded."
+  ],
+  "interpretation": "Exploratory historical search case; not a deployable strategy or evidence of future alpha."
+}

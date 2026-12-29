@@ -1,0 +1,38 @@
+{
+  "chapter": 20,
+  "standalone_pages": 30,
+  "page_scope": "Includes exercises, worked solutions and references",
+  "python_tests": 140,
+  "cpp_tests": 22,
+  "repository_validation": "pass",
+  "exercises_and_research_problems": 20,
+  "independent_hedge_batches": 480,
+  "paths_per_batch": 512,
+  "shared_fine_paths": 245760,
+  "batch_grid_rows": 1920,
+  "pde_grids": 4,
+  "iv_quotes": 45,
+  "iv_status_counts": {
+    "rounded_floor": 3,
+    "solved": 42
+  },
+  "deterministic_ledger_rerun": "All three CSV ledgers have identical SHA-256 across two completed executions",
+  "experiment_invariants": "Finite metrics, seed/grid coverage, financed cost identity, RMSE/SD identity, monotone observed PDE error, retained IV statuses",
+  "artifact_hash_verification": "All manifest hashes match",
+  "tex_errors_undefined_references_overfull_boxes": 0,
+  "visually_inspected_pdf_pages": [
+    1,
+    8,
+    10,
+    15,
+    22,
+    27,
+    30
+  ],
+  "visual_scope": "Representative rendered pages inspected for layout and readability",
+  "pdf_sha256": "268e2682122a38003cd5364cf272b3d8428669b1422a5b991a8efb90e7b815c8",
+  "independent_review": "pending",
+  "historical_validation": "not performed",
+  "cpp_scope": "Scalar European call/put pricing",
+  "execution_note": "Initial rerun interrupted by macOS Matplotlib font discovery; completed using documented MPLCONFIGDIR cache"
+}

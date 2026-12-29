@@ -1,0 +1,102 @@
+{
+  "experiment_id": "C65-AGENT-01",
+  "evidence_grade": "E3 synthetic methods illustration; not market evidence",
+  "replications": 300,
+  "budget_per_method": 24,
+  "utility_at_nominal_target": 0.96976,
+  "uniform_domain_mean_utility_analytic": 0.32938333333333336,
+  "methods": {
+    "random": {
+      "development_score": {
+        "mean": 0.8853875310704824,
+        "sd_across_replications": 0.06778680257992782,
+        "interval_2_5": 0.7343823086903778,
+        "interval_97_5": 0.9820577617028925
+      },
+      "holdout_utility": {
+        "mean": 0.867845157201514,
+        "sd_across_replications": 0.06132671642133544,
+        "interval_2_5": 0.7357075324077679,
+        "interval_97_5": 0.9544943222423937
+      },
+      "feasible_proposal_rate": {
+        "mean": 0.35930555555555554,
+        "sd_across_replications": 0.09432882648090382,
+        "interval_2_5": 0.20833333333333334,
+        "interval_97_5": 0.5416666666666666
+      },
+      "selected_feasible": {
+        "mean": 1.0,
+        "sd_across_replications": 0.0,
+        "interval_2_5": 1.0,
+        "interval_97_5": 1.0
+      }
+    },
+    "greedy_mutation": {
+      "development_score": {
+        "mean": 0.8788172569707974,
+        "sd_across_replications": 0.13887882089287668,
+        "interval_2_5": 0.5331941889393037,
+        "interval_97_5": 1.0255848928865192
+      },
+      "holdout_utility": {
+        "mean": 0.8234542268169942,
+        "sd_across_replications": 0.13102669341678916,
+        "interval_2_5": 0.47241083263554634,
+        "interval_97_5": 0.9574236003259429
+      },
+      "feasible_proposal_rate": {
+        "mean": 0.8106944444444445,
+        "sd_across_replications": 0.2014676482034701,
+        "interval_2_5": 0.0,
+        "interval_97_5": 0.9583333333333334
+      },
+      "selected_feasible": {
+        "mean": 0.9733333333333334,
+        "sd_across_replications": 0.16137646493112862,
+        "interval_2_5": 0.0,
+        "interval_97_5": 1.0
+      }
+    },
+    "tool_planner": {
+      "development_score": {
+        "mean": 0.9879496111744774,
+        "sd_across_replications": 0.03143180867026622,
+        "interval_2_5": 0.9175028037587935,
+        "interval_97_5": 1.043167019847674
+      },
+      "holdout_utility": {
+        "mean": 0.9181626720112152,
+        "sd_across_replications": 0.026556061315683957,
+        "interval_2_5": 0.85555,
+        "interval_97_5": 0.9589713258941488
+      },
+      "feasible_proposal_rate": {
+        "mean": 0.8776388888888889,
+        "sd_across_replications": 0.04570689631084536,
+        "interval_2_5": 0.7916666666666666,
+        "interval_97_5": 0.9583333333333334
+      },
+      "selected_feasible": {
+        "mean": 1.0,
+        "sd_across_replications": 0.0,
+        "interval_2_5": 1.0,
+        "interval_97_5": 1.0
+      }
+    }
+  },
+  "paired_differences": {
+    "tool_planner_minus_random_holdout_utility": {
+      "mean": 0.0503175148097011,
+      "sd_across_replications": 0.06653072041097023,
+      "interval_2_5": -0.04884326041460252,
+      "interval_97_5": 0.19928991590096823
+    },
+    "tool_planner_minus_greedy_mutation_holdout_utility": {
+      "mean": 0.0947084451942209,
+      "sd_across_replications": 0.13036926910115107,
+      "interval_2_5": -0.051036117185227825,
+      "interval_97_5": 0.40846711309375316
+    }
+  }
+}

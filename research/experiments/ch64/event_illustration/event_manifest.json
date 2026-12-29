@@ -1,0 +1,15 @@
+{
+  "experiment_id": "C64-MKT-EVENT-01",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T152702Z/01_yahoo_finance_yfinance_SPY.json": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "datasets/raw/market-pilot-20261212T152702Z/06_yahoo_finance_yfinance_TLT.json": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "research/experiments/ch64/event_dates.csv": "556c1110dc81789dfcafa60a558406f58b8c4c6ec83c19c6307f5356368803fd",
+    "research/experiments/ch64/run_event_illustration.py": "d332ff516090f6b1191a92cc670a8142837ffed476dc26184515df2ed0cf1b96"
+  },
+  "outputs": {
+    "event_paths.csv": "3e227117bbcc415c5ede7e63cedd19f8d6f6bfc15c2ad90aee293a5b3d3f24d6",
+    "event_summary_table.tex": "ed0f14d92232a2e7d6ae6a7b415ecf8332602e2ab8ec38ddb92c624658995fbe",
+    "event_metrics.json": "b5bf6f813b30843ab95a052d57157022ab0dd94c97054a67308ef538937bbbc9",
+    "fomc_event_paths.pdf": "04d0930cef44c8f07aecf0f22e7caa582f0c91da372c635cf55d2e7d2edcf3b0"
+  }
+}

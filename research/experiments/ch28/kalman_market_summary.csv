@@ -1,0 +1,2 @@
+pair,formation,evaluation,n,q,R,static_ols_innovation_rmse,kalman_preupdate_innovation_rmse,kalman_innovation_sd
+SPY-IVV,2011-01-03/2015-12-31,2016-01-04/2026-12-11,2752,1e-10,1.7268001652985774e-07,0.004859798563405922,0.00042766176549091065,0.9602026539602639

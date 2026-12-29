@@ -1,0 +1,47 @@
+[
+  {
+    "sensitivity": 0,
+    "specificity": 1,
+    "mean_return": 0.05893185373457679,
+    "difference": 0.0,
+    "se": 0.0,
+    "distress": 0.39039999999999997,
+    "selected": 20.0
+  },
+  {
+    "sensitivity": 0.5,
+    "specificity": 0.5,
+    "mean_return": 0.05407187023424806,
+    "difference": -0.004859983500328739,
+    "se": 0.0017469742926510174,
+    "distress": 0.31298771929824565,
+    "selected": 19.988
+  },
+  {
+    "sensitivity": 0.7,
+    "specificity": 0.8,
+    "mean_return": 0.07921914358714198,
+    "difference": 0.0202872898525652,
+    "se": 0.00152218030736262,
+    "distress": 0.1639,
+    "selected": 20.0
+  },
+  {
+    "sensitivity": 0.9,
+    "specificity": 0.9,
+    "mean_return": 0.0939612495669851,
+    "difference": 0.03502939583240831,
+    "se": 0.0015337490099786289,
+    "distress": 0.054799999999999995,
+    "selected": 20.0
+  },
+  {
+    "sensitivity": 1,
+    "specificity": 1,
+    "mean_return": 0.1027664259542345,
+    "difference": 0.043834572219657725,
+    "se": 0.001502154594843095,
+    "distress": 0.0,
+    "selected": 20.0
+  }
+]

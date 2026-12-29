@@ -1,0 +1,210 @@
+{
+  "adapt": {
+    "shock_day_1": {
+      "adapt_E_bp": 44.671,
+      "adapt_sd_bp": 176.612,
+      "gain_bp": 3.195,
+      "gain_pct": 6.676,
+      "remaining_pct": 52.81,
+      "static_E_bp": 47.866,
+      "static_sd_bp": 170.277
+    },
+    "shock_day_2.5": {
+      "adapt_E_bp": 39.841,
+      "adapt_sd_bp": 170.668,
+      "gain_bp": 0.197,
+      "gain_pct": 0.493,
+      "remaining_pct": 19.67,
+      "static_E_bp": 40.038,
+      "static_sd_bp": 170.277
+    }
+  },
+  "adapt_lambda": 1e-07,
+  "adapt_shock_factor": 2.0,
+  "adapt_twap_E_bp": 41.9,
+  "analytic_max_gap": 8.149072527885437e-10,
+  "base_E_bp": 105.252,
+  "base_sd_bp": 90.137,
+  "block_E_bp": 1001.0,
+  "closed_form": {
+    "lam_0.1": {
+      "E_closed_bp": 37.472,
+      "E_computed_bp": 38.348,
+      "sd_closed_bp": 171.848,
+      "sd_computed_bp": 170.277
+    },
+    "lam_1.0": {
+      "E_closed_bp": 105.252,
+      "E_computed_bp": 105.252,
+      "sd_closed_bp": 90.137,
+      "sd_computed_bp": 90.137
+    },
+    "lam_5.0": {
+      "E_closed_bp": 223.646,
+      "E_computed_bp": 223.646,
+      "sd_closed_bp": 52.824,
+      "sd_computed_bp": 52.824
+    }
+  },
+  "elasticity": {
+    "eta": 0.47858837828662104,
+    "lambda": 0.4668107022913095,
+    "sigma": 0.9336090490716628
+  },
+  "exact_mean_bp": 105.252,
+  "exact_sd_bp": 90.137,
+  "fixed_bp": 1.0,
+  "foc_residual": 1.248425849655388e-11,
+  "frontier": {
+    "lam_0.0": {
+      "E_bp": 25.9,
+      "first_pct": 2.0,
+      "kappa": 0.0,
+      "sd_bp": 254.323
+    },
+    "lam_0.1": {
+      "E_bp": 38.348,
+      "first_pct": 6.17,
+      "kappa": 0.6339,
+      "sd_bp": 170.277
+    },
+    "lam_0.5": {
+      "E_bp": 76.359,
+      "first_pct": 13.21,
+      "kappa": 1.4166,
+      "sd_bp": 110.511
+    },
+    "lam_1.0": {
+      "E_bp": 105.252,
+      "first_pct": 18.14,
+      "kappa": 2.0017,
+      "sd_bp": 90.137
+    },
+    "lam_5.0": {
+      "E_bp": 223.646,
+      "first_pct": 35.9,
+      "kappa": 4.4466,
+      "sd_bp": 52.824
+    }
+  },
+  "kappa_base": 2.00168,
+  "mc_mean_bp": 105.354,
+  "mc_mean_se_bp": 0.202,
+  "mc_sd_bp": 90.141,
+  "mc_sd_ratio": 1.00004,
+  "permanent_bp": 5.0,
+  "sensitivity": {
+    "s1_e0": {
+      "E_bp": 41.09,
+      "sd_bp": 55.176,
+      "vs_twap": 2.584
+    },
+    "s1_e1": {
+      "E_bp": 55.861,
+      "sd_bp": 67.099,
+      "vs_twap": 2.157
+    },
+    "s1_e2": {
+      "E_bp": 77.542,
+      "sd_bp": 80.641,
+      "vs_twap": 1.689
+    },
+    "s2_e0": {
+      "E_bp": 75.656,
+      "sd_bp": 72.437,
+      "vs_twap": 4.758
+    },
+    "s2_e1": {
+      "E_bp": 105.252,
+      "sd_bp": 90.137,
+      "vs_twap": 4.064
+    },
+    "s2_e2": {
+      "E_bp": 146.895,
+      "sd_bp": 110.59,
+      "vs_twap": 3.2
+    },
+    "s3_e0": {
+      "E_bp": 109.215,
+      "sd_bp": 82.218,
+      "vs_twap": 6.869
+    },
+    "s3_e1": {
+      "E_bp": 153.961,
+      "sd_bp": 104.715,
+      "vs_twap": 5.944
+    },
+    "s3_e2": {
+      "E_bp": 216.682,
+      "sd_bp": 130.55,
+      "vs_twap": 4.721
+    }
+  },
+  "twap_E_bp": 25.9,
+  "twap_sd_bp": 254.323,
+  "urgency": {
+    "T_0.25": {
+      "E_bp": 405.5,
+      "first_pct": 21.18,
+      "kappaT": 0.5,
+      "sd_bp": 47.94,
+      "twap_E_bp": 405.0
+    },
+    "T_0.5": {
+      "E_bp": 209.16,
+      "first_pct": 12.66,
+      "kappaT": 1.001,
+      "sd_bp": 70.23,
+      "twap_E_bp": 205.5
+    },
+    "T_1": {
+      "E_bp": 124.61,
+      "first_pct": 9.9,
+      "kappaT": 2.002,
+      "sd_bp": 88.78,
+      "twap_E_bp": 105.75
+    },
+    "T_10": {
+      "E_bp": 105.75,
+      "first_pct": 9.52,
+      "kappaT": 20.017,
+      "sd_bp": 95.0,
+      "twap_E_bp": 15.97
+    },
+    "T_2": {
+      "E_bp": 106.35,
+      "first_pct": 9.53,
+      "kappaT": 4.003,
+      "sd_bp": 94.75,
+      "twap_E_bp": 55.88
+    },
+    "T_5": {
+      "E_bp": 105.75,
+      "first_pct": 9.52,
+      "kappaT": 10.008,
+      "sd_bp": 95.0,
+      "twap_E_bp": 25.95
+    }
+  },
+  "volume": {
+    "Almgren--Chriss": {
+      "E_bp": "67.30",
+      "E_mis_bp": "67.30",
+      "penalty_pct": "+0.0",
+      "sd_bp": "90.14"
+    },
+    "TWAP": {
+      "E_bp": "29.13",
+      "E_mis_bp": "33.28",
+      "penalty_pct": "+14.3",
+      "sd_bp": "254.32"
+    },
+    "VWAP": {
+      "E_bp": "25.88",
+      "E_mis_bp": "32.74",
+      "penalty_pct": "+26.5",
+      "sd_bp": "243.90"
+    }
+  },
+  "volume_peak_ratio": 3.33
+}

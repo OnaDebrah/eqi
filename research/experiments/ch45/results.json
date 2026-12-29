@@ -1,0 +1,87 @@
+{
+ "experiment_id": "C45-ENGINE-01",
+ "cases": {
+  "baseline": {
+   "status": "registered",
+   "fills": 10,
+   "partial_fills": 5,
+   "cancelled_shares": 740,
+   "traded_shares": 2750,
+   "traded_value_usd": 172800.0,
+   "fees_usd": 10.0,
+   "half_spread_cost_usd": 55.0,
+   "ending_cash_usd": 65022.0,
+   "ending_equity_usd": 100284.5,
+   "max_python_cpp_difference_usd": 7.275957614183426e-12,
+   "max_printed_ledger_difference_usd": 0.0
+  },
+  "comparator": {
+   "status": "registered",
+   "fills": 7,
+   "partial_fills": 0,
+   "cancelled_shares": 0,
+   "traded_shares": 3250,
+   "traded_value_usd": 197965.0,
+   "fees_usd": 7.0,
+   "half_spread_cost_usd": 65.0,
+   "ending_cash_usd": 71708.0,
+   "ending_equity_usd": 101770.5,
+   "max_python_cpp_difference_usd": 0.0,
+   "max_printed_ledger_difference_usd": 0.0
+  },
+  "open_uncapped": {
+   "status": "exploratory",
+   "fills": 7,
+   "partial_fills": 0,
+   "cancelled_shares": 0,
+   "traded_shares": 3250,
+   "traded_value_usd": 198630.0,
+   "fees_usd": 7.0,
+   "half_spread_cost_usd": 65.0,
+   "ending_cash_usd": 70623.0,
+   "ending_equity_usd": 100685.5,
+   "max_python_cpp_difference_usd": 0.0,
+   "max_printed_ledger_difference_usd": 0.0
+  },
+  "close_capped": {
+   "status": "exploratory",
+   "fills": 9,
+   "partial_fills": 3,
+   "cancelled_shares": 750,
+   "traded_shares": 2750,
+   "traded_value_usd": 172055.0,
+   "fees_usd": 9.0,
+   "half_spread_cost_usd": 55.0,
+   "ending_cash_usd": 45336.0,
+   "ending_equity_usd": 101398.5,
+   "max_python_cpp_difference_usd": 0.0,
+   "max_printed_ledger_difference_usd": 0.0
+  }
+ },
+ "comparator_minus_baseline_usd": 1486.0,
+ "comparator_minus_baseline_fraction": 0.01486,
+ "H1_reconciled": true,
+ "H2_paths_differ": true,
+ "environment": {
+  "python": "3.15.2",
+  "machine": "x86_64",
+  "flags": [
+   "-std=c++20",
+   "-O2",
+   "-Wall",
+   "-Wextra",
+   "-Werror",
+   "-ffp-contract=off"
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+ },
+ "freeze": {
+  "protocol.md": "c3166e26f28ff24dd4ec6dc569c38db01b542ece703a5dea5554a4864291eb54",
+  "fixture.csv": "98be84216653165e5574594542ae36636e7e31c12b00d42e4c5dacd797685e49",
+  "vectorized.py": "39f137f7e4b402f5f187d537fdbae447ca1b7568d83a2d025869f66d6f0a6ee3",
+  "engine.cpp": "eed5718f4dad4d7ddee64087b890163be0413bc210435facac51752d92413c07",
+  "account.hpp": "798d43bb97489536c261fba78602044b4ba819e675443655f29854f85942b5b7",
+  "ledger.py": "b1472217375f3a1d225bcaa382b9fa9f222c59c4a97c96dd42394f0caa911b6c",
+  "run.py": "1dcc638248a50aefa3dc4b68228165c85aeeee9848496b8f1b630c2c34c872ae"
+ }
+}

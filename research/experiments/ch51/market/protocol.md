@@ -1,0 +1,7 @@
+# C51-MKT-TREES-01 — exploratory market-data protocol
+
+This companion illustration was specified after the five synthetic algorithm studies. It is not labelled preregistered. The universe is eight cached Yahoo Finance symbols: GOOG, GOOGL, XOM, CVX, WMT, TGT, JPM and BAC, with SPY as a common market-context series. Monthly adjusted-close levels produce own-asset 1/3/6/12 month momentum, own-asset 3-month volatility, SPY 3-month momentum and SPY 3-month volatility. Features at month end predict the next month's adjusted-close log return.
+
+Chronological split by feature month: training through 2014-12, validation 2015-01 through 2018-12, holdout from 2019-01. The incomplete December 2026 bar is omitted. Tree depth is selected from 1, 2, 3, 4, 5 by validation MSE, shallowest on a tie. Boosting length is selected among 25, 50, 80, 120 by validation MSE, fewest on a tie. The forest is fixed at 80 trees, depth 4, minimum leaf 12. All models refit on train plus validation after selection. Baselines: training mean and OLS. Report holdout MSE relative to the refit mean, R-squared, and mean monthly cross-sectional Spearman IC.
+
+Limitations: eight current survivors, paired classes and sector-linked pairs; no point-in-time universe, delistings, costs, portfolio implementation or independent-row uncertainty. Historical adjusted closes are retrospective and revised. Results are descriptive, not investment evidence.

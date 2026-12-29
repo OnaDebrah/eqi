@@ -1,0 +1,16 @@
+{
+  "experiment_id": "C53-REGIME-02",
+  "status": "preregistered",
+  "registered_on": "2026-12-11",
+  "hypothesis": "For two Gaussian states with unequal diagonal feature scales and separated means, a diagonal Gaussian mixture will recover the hidden labels at least as well on average as Euclidean k-means. Both methods' recovery will be limited by overlap in the chosen features.",
+  "design": "Twenty independent replications, n=500 each. In each replication, draw two equally likely latent classes with fixed three-feature Gaussian means and diagonal scales in run.py. Hide labels from preprocessing and fitting. Standardize features with the unlabeled within-replication sample mean and standard deviation. Fit k-means and a diagonal Gaussian mixture with k=2 to the same standardized observations. Use fixed, separate seed schedules and retain all replication-level metrics.",
+  "models": [
+    "Euclidean k-means, k=2, fixed seed per replication, 100-iteration cap",
+    "Diagonal-covariance Gaussian mixture by EM, k=2, fixed seed per replication, 150-iteration cap"
+  ],
+  "primary_metric": "Mean paired replication difference in adjusted Rand index (diagonal GMM minus k-means)",
+  "uncertainty": "Two-sided paired t interval using 19 degrees of freedom and critical value 2.093024; report each model's replication mean and standard deviation as descriptive quantities.",
+  "seed": 530054,
+  "stopping_and_failures": "Use algorithm iteration caps in run.py. Empty k-means clusters are reseeded. GMM diagonal variances are floored at 1e-4. Keep every replication; do not omit low-scoring runs.",
+  "interpretation_limit": "Synthetic stationary Gaussian methods illustration only. It has no temporal persistence, market data, portfolio action, costs, or evidence of investment performance. The prior exploratory run C53-REGIME-01 is archived separately and not pooled."
+}

@@ -1,0 +1,254 @@
+{
+  "experiment_id": "C69-MKT-ALLOC-01",
+  "status": "executed",
+  "registered_manifest_sha256": "4902085a893d967390a5affa2378e0d2eb17bf1f0f981ede6918ce80d2158773",
+  "source_hashes": {
+    "SPY": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "QQQ": "9d62bc30b454db14ca623476ba2cb8f7a763996b009282b576637b7e7d3b53c9",
+    "IWM": "52bd7b336ae3413e73a25a42d174bdffca5d85dda35f7ab37db6198d55c4185c",
+    "EFA": "53b42c24895b9e56b4480dc3e77bdae524c06ba1c73f2018d05638b9f29ca0ea",
+    "EEM": "65a36d0baa49df2daf0aa802a456546438d3ccf673703033904c5f909c5737f5",
+    "TLT": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "IEF": "c07c2e231658231c88b6f258e3135aabdc2f20eb227293722199e042f5bfbbf6",
+    "LQD": "ca35f9804ee6e0c5c42db4207f5c66c59caad7ab1cce4c2a5230ce44b44e005d",
+    "GLD": "2e080cf8966dd1b743b556f9ace2a5c1ba1c5b8cb5ff72862120735d678d6c26",
+    "VNQ": "3d551830f95849861add8fe224ea575afe4fc019390b67e70747682b081f7836",
+    "DBC": "a4d9a5f67179c93593b14d94eb215a8e334591aba98568f97c28155fdc042663"
+  },
+  "panel": {
+    "asset_count": 11,
+    "months": 250,
+    "price_start": "2006-02",
+    "price_end_complete": "2026-11",
+    "development_decisions": 59,
+    "validation_diagnostic_decisions": 72,
+    "holdout_decisions": 82
+  },
+  "methods": {
+    "Equal weight": {
+      "months": 82,
+      "cumulative_net_return": 0.6955334543270764,
+      "annualized_geometric_return": 0.08033147375622463,
+      "annualized_volatility": 0.12074114236369778,
+      "sharpe_zero_rf": 0.7018483892080674,
+      "maximum_drawdown": 0.21067725889083877,
+      "annualized_one_way_turnover": 0.3025820290972117,
+      "annualized_cost_drag": 0.00030258202909721175,
+      "annualized_CE_gamma4": 0.05558512936052176
+    },
+    "Inverse volatility": {
+      "months": 82,
+      "cumulative_net_return": 0.5089443644554523,
+      "annualized_geometric_return": 0.062055718233154256,
+      "annualized_volatility": 0.10526983258079868,
+      "sharpe_zero_rf": 0.6254309815274322,
+      "maximum_drawdown": 0.20659974339785048,
+      "annualized_one_way_turnover": 0.32405861150394694,
+      "annualized_cost_drag": 0.00032405861150394693,
+      "annualized_CE_gamma4": 0.043675539413058614
+    },
+    "Equal risk contribution": {
+      "months": 82,
+      "cumulative_net_return": 0.7013480885578336,
+      "annualized_geometric_return": 0.08087285803039279,
+      "annualized_volatility": 0.12132987615865466,
+      "sharpe_zero_rf": 0.7043000801264668,
+      "maximum_drawdown": 0.20635191709938883,
+      "annualized_one_way_turnover": 0.6331239917751519,
+      "annualized_cost_drag": 0.0006331239917751519,
+      "annualized_CE_gamma4": 0.05601076380292583
+    },
+    "EWMA return tilt": {
+      "months": 82,
+      "cumulative_net_return": 0.7959246709140235,
+      "annualized_geometric_return": 0.08946402759737526,
+      "annualized_volatility": 0.11979716886816989,
+      "sharpe_zero_rf": 0.7772020559095542,
+      "maximum_drawdown": 0.19589237914303792,
+      "annualized_one_way_turnover": 0.551679580964803,
+      "annualized_cost_drag": 0.000551679580964803,
+      "annualized_CE_gamma4": 0.06440388259882807
+    },
+    "SPY buy-and-hold": {
+      "months": 82,
+      "cumulative_net_return": 1.502673833201691,
+      "annualized_geometric_return": 0.14367614179270727,
+      "annualized_volatility": 0.16845832148745674,
+      "sharpe_zero_rf": 0.8845933255921671,
+      "maximum_drawdown": 0.2392718639677266,
+      "annualized_one_way_turnover": 0.14634146341463417,
+      "annualized_cost_drag": 0.00014634146341463417,
+      "annualized_CE_gamma4": 0.09226069467152115
+    }
+  },
+  "paired_six_month_block_bootstrap_CE_differences_vs_equal_weight": {
+    "Inverse volatility": [
+      -0.032192334517459995,
+      0.008487130313600969
+    ],
+    "Equal risk contribution": [
+      -0.0461082682113477,
+      0.04400111025296128
+    ],
+    "EWMA return tilt": [
+      -0.006920704260470997,
+      0.024411102136468008
+    ],
+    "SPY buy-and-hold": [
+      -0.014090170378034068,
+      0.08743977616478445
+    ]
+  },
+  "average_holdout_weights": {
+    "Equal weight": {
+      "SPY": 0.09090909090909086,
+      "QQQ": 0.09090909090909086,
+      "IWM": 0.09090909090909086,
+      "EFA": 0.09090909090909086,
+      "EEM": 0.09090909090909086,
+      "TLT": 0.09090909090909086,
+      "IEF": 0.09090909090909086,
+      "LQD": 0.09090909090909086,
+      "GLD": 0.09090909090909086,
+      "VNQ": 0.09090909090909086,
+      "DBC": 0.09090909090909086
+    },
+    "Inverse volatility": {
+      "SPY": 0.07702857001570426,
+      "QQQ": 0.06356738535659726,
+      "IWM": 0.05669878985941172,
+      "EFA": 0.07877189572815654,
+      "EEM": 0.07236778482434543,
+      "TLT": 0.08796746896522561,
+      "IEF": 0.1866012800451357,
+      "LQD": 0.14291087663049076,
+      "GLD": 0.09079580021243126,
+      "VNQ": 0.06615099587156781,
+      "DBC": 0.07713915249093364
+    },
+    "Equal risk contribution": {
+      "SPY": 0.06671763991210398,
+      "QQQ": 0.05436765573516031,
+      "IWM": 0.070113952608479,
+      "EFA": 0.07046211646264142,
+      "EEM": 0.06359158257009256,
+      "TLT": 0.08384584074072006,
+      "IEF": 0.16092191257573266,
+      "LQD": 0.08262571948591642,
+      "GLD": 0.09312516701990177,
+      "VNQ": 0.04429217489148626,
+      "DBC": 0.20993623799776565
+    },
+    "EWMA return tilt": {
+      "SPY": 0.11088126289848672,
+      "QQQ": 0.14041402582797147,
+      "IWM": 0.0935662078238144,
+      "EFA": 0.08736157220641735,
+      "EEM": 0.0815909436024767,
+      "TLT": 0.05776190639486942,
+      "IEF": 0.06058641692587122,
+      "LQD": 0.06441875387899995,
+      "GLD": 0.1183612137525766,
+      "VNQ": 0.07790400316530212,
+      "DBC": 0.10715369352321402
+    },
+    "SPY buy-and-hold": {
+      "SPY": 1.0,
+      "QQQ": 0.0,
+      "IWM": 0.0,
+      "EFA": 0.0,
+      "EEM": 0.0,
+      "TLT": 0.0,
+      "IEF": 0.0,
+      "LQD": 0.0,
+      "GLD": 0.0,
+      "VNQ": 0.0,
+      "DBC": 0.0
+    }
+  },
+  "development_and_validation_diagnostics": {
+    "Equal weight": {
+      "development_months": 59,
+      "validation_months": 72,
+      "validation_only_metrics": {
+        "months": 72,
+        "cumulative_net_return": 0.47311802726584773,
+        "annualized_geometric_return": 0.06669335759212802,
+        "annualized_volatility": 0.07238952443602996,
+        "sharpe_zero_rf": 0.9298561663332356,
+        "maximum_drawdown": 0.09127423665200729,
+        "annualized_one_way_turnover": 0.13752810432670592,
+        "annualized_cost_drag": 0.00013752810432670593,
+        "annualized_CE_gamma4": 0.05683135917862373
+      }
+    },
+    "Inverse volatility": {
+      "development_months": 59,
+      "validation_months": 72,
+      "validation_only_metrics": {
+        "months": 72,
+        "cumulative_net_return": 0.4600223506261978,
+        "annualized_geometric_return": 0.06510702887535902,
+        "annualized_volatility": 0.0609361649086255,
+        "sharpe_zero_rf": 1.0677704557137309,
+        "maximum_drawdown": 0.0701093511372004,
+        "annualized_one_way_turnover": 0.16818927892560148,
+        "annualized_cost_drag": 0.0001681892789256015,
+        "annualized_CE_gamma4": 0.057639404186387716
+      }
+    },
+    "Equal risk contribution": {
+      "development_months": 59,
+      "validation_months": 72,
+      "validation_only_metrics": {
+        "months": 72,
+        "cumulative_net_return": 0.34287554034149936,
+        "annualized_geometric_return": 0.05036270732036696,
+        "annualized_volatility": 0.067375922664418,
+        "sharpe_zero_rf": 0.7639427125131492,
+        "maximum_drawdown": 0.08210196968667804,
+        "annualized_one_way_turnover": 0.5853532218711299,
+        "annualized_cost_drag": 0.0005853532218711299,
+        "annualized_CE_gamma4": 0.042392315208568385
+      }
+    },
+    "EWMA return tilt": {
+      "development_months": 59,
+      "validation_months": 72,
+      "validation_only_metrics": {
+        "months": 72,
+        "cumulative_net_return": 0.498646570141412,
+        "annualized_geometric_return": 0.06975223869339309,
+        "annualized_volatility": 0.0771940212941317,
+        "sharpe_zero_rf": 0.9140408253334248,
+        "maximum_drawdown": 0.10066571412781766,
+        "annualized_one_way_turnover": 0.33116523458420827,
+        "annualized_cost_drag": 0.00033116523458420825,
+        "annualized_CE_gamma4": 0.0586406530873764
+      }
+    },
+    "SPY buy-and-hold": {
+      "development_months": 59,
+      "validation_months": 72,
+      "validation_only_metrics": {
+        "months": 72,
+        "cumulative_net_return": 1.031496334992545,
+        "annualized_geometric_return": 0.12538902069850755,
+        "annualized_volatility": 0.11219015320321533,
+        "sharpe_zero_rf": 1.1135971515724754,
+        "maximum_drawdown": 0.13532111502911515,
+        "annualized_one_way_turnover": 0.0,
+        "annualized_cost_drag": 0.0,
+        "annualized_CE_gamma4": 0.09976137409005836
+      }
+    }
+  },
+  "limits": [
+    "The current ETF products form a retrospective universe; point-in-time fund membership and delistings are unavailable in this panel.",
+    "Adjusted monthly prices do not model execution, spreads, market impact, borrow, taxes, financing or capacity; turnover cost is a scenario.",
+    "One historical holdout path does not estimate future performance; block intervals are descriptive and have limited calibration.",
+    "The study compares asset allocation proxies, not the actual strategy return streams from Chapters I and II.",
+    "December 2026 is incomplete at retrieval and excluded."
+  ],
+  "interpretation": "Descriptive historical allocation comparison on ETF asset proxies; not evidence of investable strategy performance."
+}

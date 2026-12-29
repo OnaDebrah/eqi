@@ -1,0 +1,24 @@
+{
+  "experiment_id": "C47-MKT-SELECT-01",
+  "generated_at_utc": "2026-12-12T22:19:18.574402+00:00",
+  "input_snapshot": "market-pilot-20261212T152702Z",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T152702Z/01_yahoo_finance_yfinance_SPY.json": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "datasets/raw/market-pilot-20261212T152702Z/02_yahoo_finance_yfinance_QQQ.json": "9d62bc30b454db14ca623476ba2cb8f7a763996b009282b576637b7e7d3b53c9",
+    "datasets/raw/market-pilot-20261212T152702Z/03_yahoo_finance_yfinance_IWM.json": "52bd7b336ae3413e73a25a42d174bdffca5d85dda35f7ab37db6198d55c4185c",
+    "datasets/raw/market-pilot-20261212T152702Z/04_yahoo_finance_yfinance_EFA.json": "53b42c24895b9e56b4480dc3e77bdae524c06ba1c73f2018d05638b9f29ca0ea",
+    "datasets/raw/market-pilot-20261212T152702Z/05_yahoo_finance_yfinance_EEM.json": "65a36d0baa49df2daf0aa802a456546438d3ccf673703033904c5f909c5737f5",
+    "datasets/raw/market-pilot-20261212T152702Z/06_yahoo_finance_yfinance_TLT.json": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "datasets/raw/market-pilot-20261212T152702Z/07_yahoo_finance_yfinance_IEF.json": "c07c2e231658231c88b6f258e3135aabdc2f20eb227293722199e042f5bfbbf6",
+    "datasets/raw/market-pilot-20261212T152702Z/08_yahoo_finance_yfinance_LQD.json": "ca35f9804ee6e0c5c42db4207f5c66c59caad7ab1cce4c2a5230ce44b44e005d",
+    "datasets/raw/market-pilot-20261212T152702Z/09_yahoo_finance_yfinance_GLD.json": "2e080cf8966dd1b743b556f9ace2a5c1ba1c5b8cb5ff72862120735d678d6c26",
+    "datasets/raw/market-pilot-20261212T152702Z/10_yahoo_finance_yfinance_VNQ.json": "3d551830f95849861add8fe224ea575afe4fc019390b67e70747682b081f7836",
+    "datasets/raw/market-pilot-20261212T152702Z/11_yahoo_finance_yfinance_DBC.json": "a4d9a5f67179c93593b14d94eb215a8e334591aba98568f97c28155fdc042663",
+    "research/experiments/ch47/run_market_validation.py": "1c37703c2a662d58d099181c3aa99c7afe8d324880f12570a29f7f4ee73896bc"
+  },
+  "outputs": {
+    "market_validation_metrics.json": "d03de9a3882e02a70f694c37aaa54f6a9158fce140ddad49f6d281e9291b4071",
+    "market_validation_table.tex": "2baf823065fc5a88d340dc1077f58e7de831301e6b19db794c0989ad871e7b8c",
+    "market_train_holdout.pdf": "2afdebffa16038d483679d564c9249dd011a83a0b1d1108f215a2dc8ca9ff115"
+  }
+}

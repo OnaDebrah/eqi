@@ -1,0 +1,20 @@
+{
+  "asset_sharpe_max": 0.76,
+  "asset_sharpe_min": 0.01,
+  "constant_notional_sharpe": 0.47,
+  "cost_breakeven_sma": "--",
+  "cost_breakeven_tsmom": "--",
+  "crisis_long_return": -0.6252102760537979,
+  "crisis_placebo_return": -0.03652837917328089,
+  "crisis_trend_return": 0.5106005131536402,
+  "lookback_100_400_trend": 0.56,
+  "lookback_5_20_trend": -0.19,
+  "perf_sharpe_random_sma": 0.19531165388986796,
+  "perf_sharpe_random_tsmom": 0.18822380440220693,
+  "perf_sharpe_regime_tsmom": 1.2393460624328339,
+  "perf_sharpe_trend_sma": 0.5905480250643007,
+  "perf_sharpe_trend_tsmom": 0.5562609825433542,
+  "signal_holding_tsmom": 0.16,
+  "signal_trades_sma": 6.45,
+  "vol_target_sharpe": 0.56
+}

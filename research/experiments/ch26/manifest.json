@@ -1,0 +1,41 @@
+{
+  "run_utc": "2026-12-29T01:03:29.138389+00:00",
+  "chapter": 26,
+  "experiments": [
+    "C26-CS-01",
+    "C26-TS-01",
+    "C26-TURN-01",
+    "C26-CRASH-01",
+    "C26-RESID-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch26/run.py",
+  "inputs": {
+    "research/experiments/ch26/run.py": "57f6612b50d252b10e54ba4f66d547defc9559155fb9b6e0cf8608572fd5c1cc",
+    "research/experiments/ch26/protocol.md": "4a5c75e0cc43923bc2da4db37c985fff6d0b647acf02ddea690aedceb946a5bb",
+    "evoquant/python/evoquant/strategies/momentum.py": "e8efbb975921a300c47095728d0c1ddd83bb7e7b06862f2c40ef7c76f74801ae"
+  },
+  "outputs": {
+    "betas.tex": "a56c2aa1ad0c0911c8e16f6b59e2e3c00fa541969682a477bf7584c8a8bedb37",
+    "crash.pdf": "cfd3877d8397b4bce1c2c2b6c21996345984b4b7fa52f2907e5dabcc59452dc4",
+    "crash.tex": "d8c24494bb1f4b3647008c6105aa8e17a662e05e435dc30147c3d53689fa4da3",
+    "drawdown.pdf": "8bf4c69a33e9952ff596741bd061ff913b20627cc949a63a9524b3348bf185a3",
+    "equity.pdf": "a5b4b157ac49e7f0d4940d396e0f55ba040c97584aa5f3df96e07e02bd865e79",
+    "granularity.tex": "d3943e9cb0acf9afd1224a119e693f6d621c7adbced70f67c953abdb3ca5ce2d",
+    "holding.tex": "0bd931be27ccca901d1a8041bb9a00baa688ac41efd11471edb7e7c4a3214fa3",
+    "legs.pdf": "3fc0c9afd7f0c4472c225dbd8de4efe5bac77ca22e50cf2ffb9c362eecc6219d",
+    "legs.tex": "b3e81fa58a71924127824dbc79012c9e1852398776228a7bd02ee3369681fd32",
+    "longonly.tex": "de8796dfd4027dddb9f3584f3d6192aa5e3cc5ef72ad1889232b95ce9a078b44",
+    "lookbacks.pdf": "cabb353132c7d7e78298a9d82c52f898231e0699a33ea47f97f0f3b49ab67e2f",
+    "lookbacks.tex": "87b17cb5ce23f44351b58fa286378d4fff45eb73a3f584e8bbbabcbab905acdb",
+    "residual.tex": "d6d5e844f7d72fa84716448f7907572080b02e61369213d56b86e7e2824174c6",
+    "subperiods.tex": "b37149313b980de2b02243ecd81a34f80f85cda78f84f37daade00b6649008cf",
+    "ts_cs.tex": "36c1cafc477e0ceeb5582b06409cc55e940e0446d7d1dfe49a2a27d603c8a77c",
+    "turnover.tex": "628ba5f47f5946bb0f4b883e532b91a824ac70a35dd1282097b6d2efb623f7e5"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "frozen_at_utc": "2026-12-28T04:19:12.824559+00:00",
+  "sha256": {
+    "research/experiments/vol1_market/protocol.md": "068c20956296b07557ca9e24cd821c702eb48a8f91c3e409694b089e8092fe3f",
+    "research/experiments/vol1_market/analysis.py": "10ce016b4b6ba11950d12f4a6a2875cbe6bbad54136f9d90c7fc4c073376127b",
+    "research/experiments/vol1_market/run.py": "8e56d08e759e59020825163f0b04b80c870cabe08acb9df4e87027313f77d477",
+    "evoquant/python/evoquant/strategies/momentum.py": "e8efbb975921a300c47095728d0c1ddd83bb7e7b06862f2c40ef7c76f74801ae"
+  }
+}

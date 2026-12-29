@@ -1,0 +1,31 @@
+{
+  "experiment_id": "C54-ENSEMBLE-01",
+  "status": "preregistered",
+  "registered_on": "2026-12-11",
+  "question": "In a controlled synthetic strategy-signal process, do equal-score ensembling, validation-selected ridge stacking, or a logistic meta-label filter improve mean net payoff per opportunity over a primary signal after a fixed transaction cost?",
+  "hypotheses": [
+    "The meta-label filter's mean test net payoff per timestamp exceeds that of the primary strategy because its secondary features include noisy evidence about regime-dependent signal reliability.",
+    "The ridge stack's test net payoff is no worse than the primary model on average, but uncertainty may include no incremental benefit because base signals are correlated."
+  ],
+  "design": "40 independent seeded replications, each with a 900-step two-state Markov regime sequence (stay probability 0.96), three correlated/noisy base scores, a noisy observable regime proxy, and synthetic outcome y. Use observations 0:450 to fit, 450:675 for model/threshold selection, and 675:900 as untouched test. Every method sees the same sequence, outcomes, and fixed per-trade cost 0.10 synthetic outcome units. No real financial data are used.",
+  "methods": [
+    "Primary: trade sign of base score 1 at every timestamp",
+    "Equal score ensemble: sign of the arithmetic mean of three base scores",
+    "Stacking: ridge regression from three base scores to outcome, penalty selected on validation by mean net payoff",
+    "Meta-label: logistic probability that the primary side's outcome exceeds the per-trade cost; threshold selected on validation over the fixed grid in run.py, with a 10% minimum validation coverage"
+  ],
+  "fixed_parameters": {
+    "seed": 540054,
+    "ridge_penalty_grid": [0.01, 0.1, 1.0, 10.0],
+    "meta_threshold_grid": [0.5, 0.55, 0.6, 0.65, 0.7, 0.75],
+    "meta_logistic_l2_penalty": 0.05,
+    "meta_logistic_max_gradient_steps": 1200,
+    "fixed_cost_per_active_trade": 0.1,
+    "minimum_validation_coverage_for_threshold": 0.1
+  },
+  "primary_metric": "Difference in average test net payoff per timestamp, meta-label filter minus primary; no-trade timestamps have zero payoff.",
+  "secondary_metrics": ["stack-minus-primary average net payoff per timestamp", "ensemble-minus-primary average net payoff per timestamp", "test trade coverage"],
+  "uncertainty": "Paired t intervals over 40 independent replication-level means; critical value 2.0227 for 39 degrees of freedom. These intervals describe variation under the specified synthetic design only.",
+  "selection_controls": "Feature scalers and model parameters are fit on training observations only. Stacking penalty and meta-label threshold are selected on validation observations only. Test outcomes are opened once for the preregistered comparison.",
+  "limitations": "Synthetic design with known-generating process, no real asset, no calibrated currency return, no market impact model, and no claim about live performance or comparative effectiveness in actual markets."
+}

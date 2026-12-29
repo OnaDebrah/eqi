@@ -1,0 +1,21 @@
+{
+  "experiment_id": "C55-ANN-01",
+  "status": "preregistered",
+  "registered_on": "2026-12-11",
+  "question": "On a known synthetic nonlinear return process, does a regularized one-hidden-layer MLP improve chronological test forecast MSE over a ridge linear model and histogram gradient boosting, when all use identical features and date splits?",
+  "hypotheses": [
+    "The MLP will have lower mean test MSE than ridge because the data-generating process contains an interaction and a state-dependent nonlinear term.",
+    "The MLP will not be assumed superior to gradient boosting; the paired difference will be reported with uncertainty as a comparison of distinct inductive biases."
+  ],
+  "design": "30 independent replications; each contains 72 dates and 24 assets per date. A common two-state Markov regime has persistence 0.90. Eight Gaussian features are observed; the target has a linear component, an x1*x2 interaction, a state-dependent ReLU component, a small linear component, and Gaussian noise. Use dates 0:36 for training, 36:54 for validation, and 54:72 for the untouched test. Scale X and y using training observations only. All methods share the exact same generated arrays and chronological boundaries.",
+  "models": [
+    "Ridge regression, penalty grid [0.01, 0.1, 1, 10], selected by validation MSE",
+    "One-hidden-layer 16-unit ReLU MLP, Adam, 0.10 inverted dropout, 1e-4 L2 weight decay, max 80 epochs, early stopping patience 8 by validation MSE",
+    "Histogram gradient boosting from the Chapter 51 implementation, max depth 2, 80 trees, learning rate 0.05, tree count selected from [20, 40, 80] by validation MSE"
+  ],
+  "primary_metric": "Difference in test mean squared error (MLP minus ridge), paired by replication; lower MSE is better.",
+  "secondary_metrics": ["MLP minus gradient boosting paired test-MSE difference", "test MSE by model", "date-level Spearman rank IC as descriptive only"],
+  "uncertainty": "Paired t intervals over 30 independent replication-level differences, critical value 2.0452 for 29 degrees of freedom.",
+  "selection_controls": "All scalers use only training dates. Penalty and tree count are chosen on validation. MLP uses validation early stopping. The test period is not used for model selection. Every replication is retained.",
+  "limitations": "Synthetic stationary conditional relationships with a persistent common state; no real market data, data revisions, market impact, trading costs, portfolio constraints, or evidence of live investment performance. The DGP intentionally includes nonlinear terms, so results are conditional on that design."
+}

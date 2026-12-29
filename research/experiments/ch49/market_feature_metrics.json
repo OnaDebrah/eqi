@@ -1,0 +1,361 @@
+{
+  "experiment_id": "C49-MKT-FEATURE-01",
+  "status": "exploratory_chronological_feature_illustration",
+  "source": "Yahoo Finance daily adjusted-close bars, cached local snapshot",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "universe_rule": "11 current ETF symbols in the cached snapshot; not point-in-time or survivorship-free.",
+  "sample": {
+    "common_price_start": "2006-02-06",
+    "common_price_end": "2026-12-11",
+    "training_feature_cutoff": "2016-12-30",
+    "test_feature_start": "2017-01-03"
+  },
+  "feature_protocol": {
+    "target": "forward 5-session log return",
+    "features": [
+      "log adjusted-close level",
+      "one-session log return",
+      "fractional difference d=0.4, threshold=0.0001, maximum lag=250"
+    ],
+    "fractional_filter_length": 251,
+    "fit": "per-asset univariate OLS with intercept; feature standardization and target-mean baseline fitted only on training observations",
+    "purge": "training labels whose end date exceeds 2016-12-30 are excluded",
+    "test": "single chronological evaluation; no test refit or feature selection"
+  },
+  "summary": {
+    "log_level": {
+      "median_test_mse_ratio_to_train_mean": 1.0049974320554487,
+      "mean_test_mse_ratio_to_train_mean": 1.0380918546081477,
+      "assets_below_baseline": 4
+    },
+    "daily_log_return": {
+      "median_test_mse_ratio_to_train_mean": 1.001065517206843,
+      "mean_test_mse_ratio_to_train_mean": 1.0031826758767812,
+      "assets_below_baseline": 5
+    },
+    "fractional_d_0_4": {
+      "median_test_mse_ratio_to_train_mean": 1.0174240899011633,
+      "mean_test_mse_ratio_to_train_mean": 1.0203727486445962,
+      "assets_below_baseline": 3
+    }
+  },
+  "by_asset": {
+    "SPY": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0005625172133556704,
+          "test_baseline_mse": 0.0005597200504335564,
+          "test_mse_ratio": 1.0049974320554487
+        },
+        "daily_log_return": {
+          "test_mse": 0.0005603164417783084,
+          "test_baseline_mse": 0.0005597200504335564,
+          "test_mse_ratio": 1.001065517206843
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0005800035627278005,
+          "test_baseline_mse": 0.0005597200504335564,
+          "test_mse_ratio": 1.0362386737415117
+        }
+      }
+    },
+    "QQQ": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0008721389212978376,
+          "test_baseline_mse": 0.0008699162239581614,
+          "test_mse_ratio": 1.0025550705670976
+        },
+        "daily_log_return": {
+          "test_mse": 0.0008668985717419845,
+          "test_baseline_mse": 0.0008699162239581614,
+          "test_mse_ratio": 0.996531100198998
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.000878838773350509,
+          "test_baseline_mse": 0.0008699162239581614,
+          "test_mse_ratio": 1.0102567915698246
+        }
+      }
+    },
+    "IWM": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0010205259319579542,
+          "test_baseline_mse": 0.0010146466194526833,
+          "test_mse_ratio": 1.0057944434964385
+        },
+        "daily_log_return": {
+          "test_mse": 0.0010201808961382483,
+          "test_baseline_mse": 0.0010146466194526833,
+          "test_mse_ratio": 1.0054543883352711
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0010323259133679383,
+          "test_baseline_mse": 0.0010146466194526833,
+          "test_mse_ratio": 1.0174240899011633
+        }
+      }
+    },
+    "EFA": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0006459245749039988,
+          "test_baseline_mse": 0.0005644113891509749,
+          "test_mse_ratio": 1.1444215820585077
+        },
+        "daily_log_return": {
+          "test_mse": 0.000571284015739137,
+          "test_baseline_mse": 0.0005644113891509749,
+          "test_mse_ratio": 1.0121766263407626
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0005976204055652663,
+          "test_baseline_mse": 0.0005644113891509749,
+          "test_mse_ratio": 1.0588383173207163
+        }
+      }
+    },
+    "EEM": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0009001170946573801,
+          "test_baseline_mse": 0.0007656805014462933,
+          "test_mse_ratio": 1.175577924417756
+        },
+        "daily_log_return": {
+          "test_mse": 0.000768524208785274,
+          "test_baseline_mse": 0.0007656805014462933,
+          "test_mse_ratio": 1.0037139607624972
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0007903946349319861,
+          "test_baseline_mse": 0.0007656805014462933,
+          "test_mse_ratio": 1.0322773447136375
+        }
+      }
+    },
+    "TLT": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.00036212785602498805,
+          "test_baseline_mse": 0.0003651351070884988,
+          "test_mse_ratio": 0.9917640045968467
+        },
+        "daily_log_return": {
+          "test_mse": 0.0003645972282402256,
+          "test_baseline_mse": 0.0003651351070884988,
+          "test_mse_ratio": 0.9985269045955012
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0003619459999103465,
+          "test_baseline_mse": 0.0003651351070884988,
+          "test_mse_ratio": 0.9912659530233028
+        }
+      }
+    },
+    "IEF": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 7.838608551768025e-05,
+          "test_baseline_mse": 7.916631255896509e-05,
+          "test_mse_ratio": 0.99014445644789
+        },
+        "daily_log_return": {
+          "test_mse": 7.91490672242122e-05,
+          "test_baseline_mse": 7.916631255896509e-05,
+          "test_mse_ratio": 0.9997821632182243
+        },
+        "fractional_d_0_4": {
+          "test_mse": 7.854885556570888e-05,
+          "test_baseline_mse": 7.916631255896509e-05,
+          "test_mse_ratio": 0.992200508356426
+        }
+      }
+    },
+    "LQD": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.00016621227537209907,
+          "test_baseline_mse": 0.00016686085518000175,
+          "test_mse_ratio": 0.9961130499588833
+        },
+        "daily_log_return": {
+          "test_mse": 0.0001676225039277629,
+          "test_baseline_mse": 0.00016686085518000175,
+          "test_mse_ratio": 1.004564574159347
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.00016595799624691428,
+          "test_baseline_mse": 0.00016686085518000175,
+          "test_mse_ratio": 0.9945891507501055
+        }
+      }
+    },
+    "GLD": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0005918908889592486,
+          "test_baseline_mse": 0.0005402298451734426,
+          "test_mse_ratio": 1.0956278966209654
+        },
+        "daily_log_return": {
+          "test_mse": 0.0005400800729365863,
+          "test_baseline_mse": 0.0005402298451734426,
+          "test_mse_ratio": 0.9997227620091812
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0005747239525363639,
+          "test_baseline_mse": 0.0005402298451734426,
+          "test_mse_ratio": 1.0638507991942705
+        }
+      }
+    },
+    "VNQ": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0008482727103902038,
+          "test_baseline_mse": 0.0008358519330050342,
+          "test_mse_ratio": 1.014860021128999
+        },
+        "daily_log_return": {
+          "test_mse": 0.0008472505536475587,
+          "test_baseline_mse": 0.0008358519330050342,
+          "test_mse_ratio": 1.0136371290086563
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0008564683309437492,
+          "test_baseline_mse": 0.0008358519330050342,
+          "test_mse_ratio": 1.0246651316155906
+        }
+      }
+    },
+    "DBC": {
+      "training_observations": 2491,
+      "test_observations": 2495,
+      "train_start": "2007-02-05",
+      "train_end_feature_date": "2016-12-22",
+      "train_end_label_date": "2016-12-30",
+      "test_start_feature_date": "2017-01-03",
+      "test_end_feature_date": "2026-12-04",
+      "test_end_label_date": "2026-12-11",
+      "representations": {
+        "log_level": {
+          "test_mse": 0.0006816619140076798,
+          "test_baseline_mse": 0.0006836071048028931,
+          "test_mse_ratio": 0.9971545193407928
+        },
+        "daily_log_return": {
+          "test_mse": 0.0006834938371277358,
+          "test_baseline_mse": 0.0006836071048028931,
+          "test_mse_ratio": 0.9998343088093125
+        },
+        "fractional_d_0_4": {
+          "test_mse": 0.0006853116619629223,
+          "test_baseline_mse": 0.0006836071048028931,
+          "test_mse_ratio": 1.0024934749040104
+        }
+      }
+    }
+  },
+  "limitations": [
+    "The ETF universe contains current symbols only and is not point-in-time or survivorship-free.",
+    "Adjusted closes are retrospective total-return proxies and do not provide point-in-time tradable marks.",
+    "Forward five-session labels overlap; the per-asset scores are descriptive and no independent-observation confidence interval is claimed.",
+    "Univariate linear models, one chronological split, and no transaction costs or portfolio construction do not establish investable predictability.",
+    "The fractional filter uses a fixed d and truncation chosen for illustration; it is not selected or calibrated on market outcomes."
+  ]
+}

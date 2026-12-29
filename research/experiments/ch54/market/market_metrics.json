@@ -1,0 +1,109 @@
+{
+  "experiment_id": "C54-MKT-ENSEMBLE-01",
+  "status": "exploratory_chronological_ensemble_and_meta_label_illustration",
+  "source": "Cached Yahoo Finance daily adjusted-close bars sampled monthly",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "universe_rule": "Eleven current ETF symbols with differing inceptions; not point-in-time or survivorship-free.",
+  "target": "following-month adjusted-close simple return for each ETF; meta-label is whether six-month momentum side has positive signed return",
+  "primary_signal": "sign of trailing six-month own-ETF log momentum",
+  "ensemble": "equal vote over signs of 1-, 3- and 6-month momentum; ties are flat",
+  "meta_features": [
+    "absolute 6-month momentum",
+    "3-month volatility",
+    "1-month momentum",
+    "3-month momentum",
+    "12-month momentum",
+    "mean direction vote across 1/3/6-month momentum"
+  ],
+  "sample": {
+    "daily_start": "2006-02-06",
+    "daily_end": "2026-12-11",
+    "training_feature_end": "2013-12-31",
+    "validation_start": "2014-01-31",
+    "validation_end": "2017-12-31",
+    "holdout_feature_start": "2018-01-31",
+    "holdout_feature_end": "2026-10-31",
+    "training_rows": 913,
+    "validation_rows": 528,
+    "refit_rows": 1441,
+    "holdout_rows": 1166
+  },
+  "protocol": {
+    "meta_model": "L2 logistic regression, fixed lambda=1, gradient descent; standardized features using training-only means/scales",
+    "validation_threshold": 0.5202313220046931,
+    "target_validation_coverage": 0.5,
+    "threshold_rule": "validation score quantile chosen for 50% coverage without using outcome labels; frozen before holdout",
+    "final_refit": "training plus validation labels; applied to later test features",
+    "portfolio": "equal notional per asset / 11, monthly rebalance; cash for flat/filter-rejected assets",
+    "cost_scenario": "10 bp per unit one-way turnover; illustrative assumption, not measured execution cost"
+  },
+  "meta_label_validation": {
+    "candidate_trades": 528,
+    "accepted_trades": 264,
+    "coverage": 0.5,
+    "primary_success_rate_all": 0.5757575757575758,
+    "primary_success_rate_accepted": 0.6287878787878788,
+    "mean_acceptance_score": 0.5189086067830156
+  },
+  "meta_label_holdout": {
+    "candidate_trades": 1166,
+    "accepted_trades": 1158,
+    "coverage": 0.9931389365351629,
+    "primary_success_rate_all": 0.5334476843910806,
+    "primary_success_rate_accepted": 0.5354058721934369,
+    "mean_acceptance_score": 0.5391158037444348
+  },
+  "holdout_portfolios": {
+    "Primary 6-month side": {
+      "months": 106,
+      "annualized_return_net": 0.0021737942937247734,
+      "annualized_volatility_net": 0.017842104273610562,
+      "sharpe_net": 0.13054267276674839,
+      "max_drawdown_net": -0.04103970202718643,
+      "mean_monthly_turnover_one_way": 0.33190394511149224,
+      "annualized_turnover_one_way": 3.982847341337907,
+      "cumulative_wealth_net": 1.0193661467278552
+    },
+    "Equal-vote 1/3/6-month ensemble": {
+      "months": 106,
+      "annualized_return_net": -0.0029978024949679494,
+      "annualized_volatility_net": 0.019848221443970207,
+      "sharpe_net": -0.1414361163280504,
+      "max_drawdown_net": -0.06585606808920375,
+      "mean_monthly_turnover_one_way": 0.5617495711835334,
+      "annualized_turnover_one_way": 6.740994854202401,
+      "cumulative_wealth_net": 0.9738282164939309
+    },
+    "Meta-filtered primary": {
+      "months": 106,
+      "annualized_return_net": 0.0029826115424720356,
+      "annualized_volatility_net": 0.01685620687740332,
+      "sharpe_net": 0.18504029385822926,
+      "max_drawdown_net": -0.033962919316748885,
+      "mean_monthly_turnover_one_way": 0.3439108061749571,
+      "annualized_turnover_one_way": 4.126929674099485,
+      "cumulative_wealth_net": 1.026656277931695
+    }
+  },
+  "limitations": [
+    "Current ETF symbols and differing inception dates do not form a point-in-time or survivorship-free universe.",
+    "Rows share dates and markets; monthly returns and rolling features are dependent; no iid confidence intervals are reported.",
+    "The primary is a simple momentum rule and the meta-model is a small illustrative logistic fit, not a fully nested production pipeline.",
+    "Ten basis points per unit turnover is a scenario, not an observed fill cost; borrowing, financing, taxes, capacity and market impact are omitted.",
+    "Adjusted closes are retrospective; no probability calibration or independent regime episodes are assessed.",
+    "Results describe this fixed rule and feature family; they do not establish persistent alpha or superiority of meta-labelling."
+  ]
+}

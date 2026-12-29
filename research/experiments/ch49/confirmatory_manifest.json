@@ -1,0 +1,51 @@
+{
+  "experiment_id": "C49-FEATURE-02",
+  "chapter": 49,
+  "title": "Confirmatory comparison of price-level representations",
+  "status": "preregistered",
+  "registered_before_execution": true,
+  "protocol_version": "1.0",
+  "purpose": "Independently confirm the feature-representation comparison under a fixed synthetic data-generating process, using a seed not used in the exploratory pilot.",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "First-difference test MSE is lower than raw-level test MSE on average across replications.",
+      "statistic": "paired replication-level first_difference test MSE minus raw_level test MSE",
+      "direction": "less than zero",
+      "support_rule": "The central 95 percent Monte Carlo percentile interval lies entirely below zero."
+    },
+    {
+      "id": "H2",
+      "claim": "Fractional-difference test MSE exceeds first-difference test MSE on average because the DGP's contemporaneous predictive component is most directly represented by the first increment.",
+      "statistic": "paired replication-level fractional_d_0_4 test MSE minus first_difference test MSE",
+      "direction": "greater than zero",
+      "support_rule": "The central 95 percent Monte Carlo percentile interval lies entirely above zero."
+    }
+  ],
+  "data": {
+    "type": "synthetic_only",
+    "replications": 300,
+    "observations_per_replication": 1600,
+    "latent_state": "stationary AR(1) with phi=0.98 and unit unconditional variance",
+    "observed_log_level": "random walk with increments equal to latent state plus independent measurement noise with standard deviation 0.5",
+    "target": "next-step outcome y_(t+1)=0.01*z_t+epsilon_(t+1); epsilon standard deviation 0.02, independent",
+    "representations": ["raw log level", "first difference", "fractional difference d=0.4, threshold=1e-4, maximum lag=250"]
+  },
+  "protocol": {
+    "seed": 490050,
+    "training_feature_times": "250 through 999 inclusive",
+    "test_feature_times": "1000 through 1498 inclusive",
+    "estimator": "Univariate OLS with intercept; training-only standardization; no refitting on test",
+    "primary_outcome": "Test mean squared prediction error per replication",
+    "secondary_outcomes": ["test correlation", "MSE relative to training-mean baseline"],
+    "summary": "Replication means, medians, central 95 percent Monte Carlo percentile intervals, and paired MSE differences against raw-level and first-difference models",
+    "exclusions": "No replication exclusions; feature warm-up fixed at 250; non-finite output counted as an error.",
+    "analysis": "No directional hypothesis changes or metric changes after execution."
+  },
+  "limitations": [
+    "Synthetic stationary latent AR signal and stylized integrated price-like series; no market data or market calibration.",
+    "A single feature and univariate linear model; no feature search, execution, transaction costs, or cross-sectional panel.",
+    "The experiment assesses predictive MSE under this generator only; it does not establish investable return."
+  ],
+  "artifacts": ["run_feature_experiment.py", "results_confirmatory.json"]
+}

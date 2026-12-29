@@ -1,0 +1,92 @@
+{
+  "provider": "DeepSeek API",
+  "model": "deepseek-flash",
+  "usage": {
+    "prompt_tokens": 218,
+    "completion_tokens": 1495,
+    "total_tokens": 1713,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1122
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 218
+  },
+  "candidates": [
+    {
+      "formula": "rank(mom_1m)"
+    },
+    {
+      "formula": "rank(mom_3m)"
+    },
+    {
+      "formula": "rank(mom_6m)"
+    },
+    {
+      "formula": "rank(mom_12m)"
+    },
+    {
+      "formula": "rank(vol_6m)"
+    },
+    {
+      "formula": "rank(reversal_1m)"
+    },
+    {
+      "formula": "-rank(mom_1m)"
+    },
+    {
+      "formula": "-rank(mom_3m)"
+    },
+    {
+      "formula": "-rank(mom_6m)"
+    },
+    {
+      "formula": "-rank(mom_12m)"
+    },
+    {
+      "formula": "-rank(vol_6m)"
+    },
+    {
+      "formula": "-rank(reversal_1m)"
+    },
+    {
+      "formula": "rank(mom_1m) + rank(mom_3m)"
+    },
+    {
+      "formula": "rank(mom_1m) - rank(mom_3m)"
+    },
+    {
+      "formula": "rank(mom_3m) - rank(mom_1m)"
+    },
+    {
+      "formula": "rank(mom_6m) + rank(mom_12m)"
+    },
+    {
+      "formula": "rank(mom_6m) - rank(mom_12m)"
+    },
+    {
+      "formula": "rank(mom_12m) - rank(mom_6m)"
+    },
+    {
+      "formula": "rank(mom_1m) + rank(reversal_1m)"
+    },
+    {
+      "formula": "rank(mom_1m) - rank(reversal_1m)"
+    },
+    {
+      "formula": "rank(reversal_1m) - rank(mom_1m)"
+    },
+    {
+      "formula": "rank(mom_3m) + rank(vol_6m)"
+    },
+    {
+      "formula": "rank(mom_3m) - rank(vol_6m)"
+    },
+    {
+      "formula": "rank(vol_6m) - rank(mom_3m)"
+    }
+  ],
+  "response_id": "e5c58962-e369-4d2c-8e83-0a8594901d5c"
+}

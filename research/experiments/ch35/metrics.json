@@ -1,0 +1,52 @@
+{
+  "accuracy": 87.06333333333335,
+  "changepoint": {
+    "calm_months": 457,
+    "cusum": {
+      "delay": 4.6,
+      "detected": 5,
+      "false_alarms": 1,
+      "timely": 4
+    },
+    "cusum_alarms": 5,
+    "filter": {
+      "delay": 3.375,
+      "detected": 8,
+      "false_alarms": 4,
+      "timely": 8
+    },
+    "onsets": 10
+  },
+  "delay_mean": 11.567164179104477,
+  "delay_median": 1.0,
+  "est_mu_bias_pp": [
+    0.046756865731602267,
+    0.12749084484393858
+  ],
+  "est_mu_bias_se_pp": [
+    0.049467571433815256,
+    0.14009599346558582
+  ],
+  "est_p_bias_pp": [
+    -6.099554895673749,
+    -9.730939056421288
+  ],
+  "est_p_bias_se_pp": [
+    1.1399065524216367,
+    1.5242668962173709
+  ],
+  "est_vol_bias_pp": [
+    -0.1222186413640506,
+    -0.5145692336600756
+  ],
+  "est_vol_bias_se_pp": [
+    0.033638270023519386,
+    0.12344997547749374
+  ],
+  "mu_stress_bias": 0.12749084484393852,
+  "regime_mdd": -0.22,
+  "regime_sharpe": 1.26,
+  "static_mdd": -0.11,
+  "static_sharpe": 0.96,
+  "unc_blend_l1": 0.8337418251277525
+}

@@ -1,0 +1,11 @@
+{
+  "experiment_id": "C40-MKT-QUOTE-01",
+  "snapshot": "datasets/raw/chapter40-iex-quotes-20261211",
+  "source_manifest_sha256": "70fac82020cc2cff6a336bd3d75885437f2cf3dc025ac000f2436a5e08818eb7",
+  "script_sha256": "982bbef8bea77121c7addd3078a0173de89461fc8ae642eef907062f96592aaf",
+  "outputs": {
+    "market_iex_spreads.pdf": "35b51ebda68c89672c23508a09addefe0a8d614bc881519838d6eb5e51c9483f",
+    "market_iex_spreads.tex": "1b8d15bbd4f7bc535fe4cf2f763d1c1378df66b4066addca105fa25edd790a8c",
+    "market_iex_spreads.json": "0664aba5fe754eb3e6888a1eb80b22c22e256b177a405b0e309db618870e7bb7"
+  }
+}

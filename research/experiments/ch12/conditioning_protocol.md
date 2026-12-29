@@ -1,0 +1,5 @@
+# C12-COND-01
+
+Follow the existing chapter's proposed curvature experiment. Fix n=128, unit budget, uniform start, alternating support, planted active weights 2/n and inactive margin 0.1. Set the smallest curvature to 1 and largest to 1, 10, 100 or 1000, geometrically spaced in coordinate order. Recompute the rewards so the same optimum remains feasible and unique. Use the existing projected-gradient and scaled ADMM implementations with step 1/L and penalty 1 respectively. Stop on simplex gap at most 1e-8 or 2000 completed updates. Hypothesis: the projected method needs more updates at wider curvature ranges. Retain exhausted cells and their final gaps. Verify a feasible final vector, the gap bound, and objective excess independently by the planted quadratic expansion. No elapsed-time ranking, sampled observations or fitted parameters. The follow-up was designed after the original dimension comparison.
+
+Run from repository root with PYTHONPATH=evoquant/python python research/experiments/ch12/conditioning.py. Outputs are the cell ledger and the typeset results table. The script checks the shared curvature-ten cell against the original experiment.
