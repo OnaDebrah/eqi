@@ -1,0 +1,27 @@
+{
+  "chapter": 17,
+  "standalone_pages": 33,
+  "page_scope": "Includes exercises, worked solutions and references",
+  "python_tests": 127,
+  "cpp_tests": 19,
+  "repository_validation": "pass",
+  "exercises_and_research_problems": 20,
+  "independent_simulations": 480,
+  "model_fits": 2400,
+  "deterministic_ledger_rerun": "identical SHA-256 across three executions",
+  "nested_training_loss_invariants": "passed on all 480 panels",
+  "artifact_hash_verification": "all manifest hashes match",
+  "tex_errors_undefined_references_overfull_boxes": 0,
+  "visually_inspected_pdf_pages": [
+    1,
+    16,
+    24,
+    29,
+    33
+  ],
+  "visual_scope": "Representative pages rendered and inspected; final edit increases paired standard-error precision",
+  "pdf_sha256": "5232ad00b553fc094548105d4e8d338042c06b47cbb6c222684539b2866e4fff",
+  "independent_review": "pending",
+  "historical_replication": "not performed",
+  "cpp_scope": "six-portfolio factor construction, not general regression"
+}

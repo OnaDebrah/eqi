@@ -1,0 +1,49 @@
+{
+  "run_utc": "2026-12-11T09:41:06.834122+00:00",
+  "chapter": 42,
+  "experiments": [
+    "C42-LADDER-01",
+    "C42-SCALING-01",
+    "C42-THREADS-01",
+    "C42-OPENMP-01",
+    "C42-PRECISION-01",
+    "C42-MC-01"
+  ],
+  "git_head": "b3e9961c316317fba2ffd1ab1fc37ac65d88d997",
+  "environment": {
+    "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+    "machine": "x86_64",
+    "python": "3.15.2",
+    "numpy": "2.5.5",
+    "logical_cores": "8",
+    "physical_cores": "4",
+    "memory_bytes": "34359738368",
+    "cache_line_bytes": "64",
+    "cpu": "Intel(R) Core(TM) i7-1068NG7 CPU @ 2.30GHz",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "flags": "-std=c++20 -march=native -O3 -Xpreprocessor -fopenmp -I/usr/local/opt/libomp/include -L/usr/local/opt/libomp/lib -lomp",
+    "openmp": true
+  },
+  "harness_runs": 5,
+  "harness_wall_seconds": 29.412,
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch42/run.py",
+  "inputs": {
+    "research/experiments/ch42/run.py": "359532aac9521d8834ba9ba47182558cd59ae84b8919e53ea6811a4e7b5e8d1b",
+    "research/experiments/ch42/bench.cpp": "0908b3e3af1fbdc9334e9ae253dd553c7d295b53d448622cc35213dd36b99ebd",
+    "research/experiments/ch42/protocol.md": "cec2d5cf2f16a9529e705198ed3ab3b453b1adcbe17c01532d30eb517671981f",
+    "evoquant/python/evoquant/hpc/kernels.py": "23a9e1cd3818e3abf8daaf0a7af4d5502ea2a7fdbaf0a5b284701e7c223ba247",
+    "evoquant/cpp/include/evoquant/hpc/kernels.hpp": "5f6b0c7ada2cd4f9673214be18ae02414747fb651c17dceb3b25583f9cea9689"
+  },
+  "outputs": {
+    "accumulation.tex": "9ef0f30e248006e648189bab7e26f0e4473d8278b26d9f8bb0ba8b03718a8da6",
+    "covariance.tex": "1108a788514d182dbc97111e348f8045e1ccf4ed9c1393e00f81811d1f03c63c",
+    "ladder.tex": "088bee8cfd2a404d22c74b4e86d0dbb512a4b361415f23b34aa91166bc87e1cb",
+    "montecarlo.tex": "5190ac2b70a7c0590239566047eeff5155ae44b87cc343e254a18609d967a62e",
+    "openmp.tex": "1579e50ce8fa5791d2b1514a371c3ad3d377b7511b972e733d362b72bfbc7a9c",
+    "precision.pdf": "564c526c3a83d03e690e98166cb6700ada19d64a59d45cfd1d038e599f4c4eab",
+    "precision.tex": "409453fece40ef3c0619f4b710dd0ded704049e5aaa0792958f31e333f33e814",
+    "scaling.pdf": "cb771c0d5f6ee42ab6ab35b36d1400a9a3e951ab4cbcfec22dfe4959b90df587",
+    "threads.pdf": "85c65ff726306d10210d01102ea366bdbca142ed2a06856e8c7316118b2ea06e",
+    "threads.tex": "7ced24f29cee5336db1956ac95071c08c4b7e11dc8737f790821c39dc04165c2"
+  }
+}

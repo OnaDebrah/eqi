@@ -1,0 +1,59 @@
+{
+  "experiment_id": "C61-MKT-TIMING-01",
+  "status": "descriptive_market_news_timestamp_alignment",
+  "news_provider": "Alpaca historical-news endpoint; only symbol-linked headline/summary metadata stored locally",
+  "news_window_utc": [
+    "2026-06-01T00:00:00Z",
+    "2026-12-12T00:00:00Z"
+  ],
+  "news_source": [
+    "fiscal.ai"
+  ],
+  "symbols": [
+    "AAPL",
+    "GOOG"
+  ],
+  "news_articles_unique": 861,
+  "article_symbol_links": 861,
+  "matched_links": 856,
+  "unmatched_links_at_end_of_price_panel": 5,
+  "matched_links_by_symbol": {
+    "AAPL": 432,
+    "GOOG": 424
+  },
+  "coverage_months": [
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "price_data_end": {
+    "AAPL": "2026-12-11",
+    "GOOG": "2026-12-11"
+  },
+  "matching_rule": "Assign each article to the first regular-session close at least 15 minutes after Alpaca created_at; associate the following close-to-close adjusted return for alignment diagnostics only.",
+  "timestamps": "created_at is treated as the provider-recorded availability proxy; it is not verified original publication or client receipt time.",
+  "next_session_return_descriptives": {
+    "AAPL": {
+      "n": 432,
+      "mean": 0.002267178854928333,
+      "median": 0.0015345075141437459
+    },
+    "GOOG": {
+      "n": 424,
+      "mean": -0.001782918435151939,
+      "median": -0.0014999171902796982
+    }
+  },
+  "limitations": [
+    "Six-month recent sample only; sampled earlier windows in 2024 and 2025 returned no AAPL stories for this account, so this is not a long-history news backtest.",
+    "created_at may differ from original publication, vendor receipt, and strategy receipt times.",
+    "The 15-minute buffer is a conservative matching convention, not a measured delivery-latency guarantee.",
+    "Articles are not scored for sentiment or event type; the linked next-session returns are descriptive and not causal effects.",
+    "Two current securities and retrospective adjusted prices; no point-in-time universe, execution costs, or independent-path inference."
+  ]
+}

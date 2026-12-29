@@ -1,0 +1,48 @@
+{
+  "experiments": [
+    "C20-HEDGE-01",
+    "C20-NUM-01"
+  ],
+  "generated_utc": "2026-12-04T17:23:05.788713+00:00",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "processor": "i386",
+  "git_head": "9898700f8cd3d77fe4de4928075cd07651ff1966",
+  "working_tree": "Uncommitted development; file hashes identify executed inputs",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch20/run.py",
+  "iv_status_counts": {
+    "rounded_floor": 3,
+    "solved": 42
+  },
+  "max_iv_repricing_residual": 2.859223968698643e-11,
+  "max_solved_vol_error": 4.379755955602471e-06,
+  "sha256": {
+    "research/experiments/ch20/run.py": "463cb39ba218a7c18eb01b3799ffc09a0e4ef3fcaea8f79ac738f55e246759ba",
+    "research/experiments/ch20/protocol.md": "725bd6c0204f944a117aa34edad8b03aa451cd976c46d3fee9c92e73e834b41a",
+    "evoquant/python/evoquant/pricing/black_scholes.py": "d174b17fb1842cdaeb26916ab59b9e5873cc6fefcd59df24ab6783e0988e3166",
+    "research/experiments/ch20/hedge_batches.csv": "f3a6c714cabc98c5642da5e5c31ea70c3f056496fe49182d6de7aa756ed0ccb3",
+    "research/experiments/ch20/pde.csv": "12e2a27b734654ef954bba43611323ef586eca99d813bc766e46a1cf79aca597",
+    "research/experiments/ch20/iv.csv": "069900686da29cb036c0e7899a30cb0102eff1a0fad9f4aaa4891a40e04e3105",
+    "research/experiments/ch20/iv_summary.tex": "4828a586a942aa4e410e59167e3b2537693ee1ba976434ed730d7002021052a7",
+    "research/experiments/ch20/cell4.tex": "6e8ca0237faecf9d6f7b3c79dae55a0757a6da4dfb708961ff94027d184d4aa6",
+    "research/experiments/ch20/cell5.tex": "3a0912f6020ebc77c98326996f820ebff6a377c2d7a47c20f8083509ee06157b",
+    "research/experiments/ch20/cell7.tex": "d77a04a13917e5678412a6136436123d5fb2c3d7971c8eed9d3e1efc37565418",
+    "research/experiments/ch20/cell6.tex": "2ec7b0071b40b490fa36747e71e10e6a1dbd7f14ce531c4c4ab7b1e4f9e79db5",
+    "research/experiments/ch20/cell2.tex": "b010397378c7fdc0ed125666028069e6330e404a495d09a545e3050c1aa43425",
+    "research/experiments/ch20/cell3.tex": "5149883bc605f358d18fe26466e6f5cd62a303ab368889d647c6789f0cef00a0",
+    "research/experiments/ch20/cell1.tex": "f284ee47e6f4ed3767ae3fb6be41b7b2c303b00a5127a90107859afd3acff296",
+    "research/experiments/ch20/cell8.tex": "84b63c523285b470e9880729f35732b46b6dc016c48eab0e2aae3cf26c81f12d",
+    "research/experiments/ch20/pde.tex": "a1789787c0d1775b8d824009352c02520cc0a1efe94a37c82f2dc5496d221b16",
+    "research/experiments/ch20/cell1.pdf": "ce12979362d77ef8910125d2bab01d1ad2bf1233e530f02dac6d66d76a34e7d4",
+    "research/experiments/ch20/cell3.pdf": "d2389ab630ed7ea0234981ba9b42122213001ada886cc91fa714d5d8b9c18650",
+    "research/experiments/ch20/cell2.pdf": "3e38f80cfd16ffbd8020cb713d48ac763442ff40d7e819ca320066136b5e6f97",
+    "research/experiments/ch20/cell6.pdf": "7dfd73d67a8496b10e8d0a183feb59bc506fc05f8b1be4d29cdb18f99490140b",
+    "research/experiments/ch20/cell7.pdf": "666fc6b158f4438abdaba2c7597f37a6efd0622a678265ca02496db68449b872",
+    "research/experiments/ch20/cell5.pdf": "4203fd2c2b32efb8fead5713a0a2f8fdf60c05e800c1a7829dde54ad7e618c8d",
+    "research/experiments/ch20/cell4.pdf": "dd9b38b88bc1a7573ce6a2e738a645ef16e2bb8882b4b0b6510ba7df3aaf0c4e",
+    "research/experiments/ch20/cell8.pdf": "60c060c9ebd5c336f186ff453c23926585db2d1735646031064b7746ad2673e3"
+  }
+}

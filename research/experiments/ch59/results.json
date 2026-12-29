@@ -1,0 +1,625 @@
+{
+  "experiment_id": "C59-RL-01",
+  "status": "executed",
+  "replications": 24,
+  "training_episodes": 100,
+  "training_steps_per_episode": 250,
+  "test_steps": 500,
+  "transaction_cost_per_unit_turnover": 0.0005,
+  "metrics": {
+    "q_mean_reward": {
+      "mean": -8.548220870498672e-05,
+      "ci95": [
+        -0.00018931540521094673,
+        1.8350987800973287e-05
+      ]
+    },
+    "q_cumulative_reward": {
+      "mean": -0.04274110435249336,
+      "ci95": [
+        -0.09465770260547338,
+        0.009175493900486643
+      ]
+    },
+    "q_turnover": {
+      "mean": 0.24216666666666667,
+      "ci95": [
+        0.04815264033171446,
+        0.4361806930016189
+      ]
+    },
+    "fixed_mean_reward": {
+      "mean": 0.0001827210783592988,
+      "ci95": [
+        4.6119762684425364e-05,
+        0.0003193223940341722
+      ]
+    },
+    "fixed_cumulative_reward": {
+      "mean": 0.09136053917964938,
+      "ci95": [
+        0.02305988134221268,
+        0.1596611970170861
+      ]
+    },
+    "fixed_turnover": {
+      "mean": 0.7253333333333334,
+      "ci95": [
+        0.702838946133089,
+        0.7478277205335778
+      ]
+    },
+    "zero_mean_reward": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "zero_cumulative_reward": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "zero_turnover": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "q_minus_fixed_mean_reward": {
+      "mean": -0.0002682032870642855,
+      "ci95": [
+        -0.00039302991839580595,
+        -0.000143376655732765
+      ]
+    },
+    "q_minus_zero_mean_reward": {
+      "mean": -8.548220870498672e-05,
+      "ci95": [
+        -0.00018931540521094673,
+        1.8350987800973287e-05
+      ]
+    },
+    "q_minus_fixed_cumulative": {
+      "mean": -0.13410164353214274,
+      "ci95": [
+        -0.196514959197903,
+        -0.07168832786638249
+      ]
+    }
+  },
+  "replication_metrics": [
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.0004847594023445414,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.2423797011722707,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.696,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 221,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.0003568835709931751,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.17844178549658757,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.768,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 241,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": -0.00022605159339522476,
+        "fixed": 0.00017007827135691303,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": -0.11302579669761238,
+        "fixed": 0.08503913567845651,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.004,
+        "fixed": 0.712,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 2,
+        "fixed": 228,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.000148996151434961,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.07449807571748049,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.656,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 214,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": -0.00012126372129905421,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": -0.06063186064952711,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.832,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 256,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 7.650449416085648e-05,
+        "fixed": -0.00010093455291013003,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.03825224708042824,
+        "fixed": -0.05046727645506501,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.404,
+        "fixed": 0.76,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 202,
+        "fixed": 236,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0001240589009908977,
+        "fixed": 0.0004925240996445261,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.06202945049544885,
+        "fixed": 0.24626204982226305,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.484,
+        "fixed": 0.796,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 242,
+        "fixed": 259,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": -0.00014794432769626368,
+        "fixed": 0.0006317924951404847,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": -0.07397216384813184,
+        "fixed": 0.3158962475702423,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.616,
+        "fixed": 0.656,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 278,
+        "fixed": 218,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.00045710041468158556,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.2285502073407928,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.612,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 197,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 9.820910966514611e-05,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.049104554832573054,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.756,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 237,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": -8.102725255287382e-05,
+        "fixed": 0.00023968011372920542,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": -0.04051362627643691,
+        "fixed": 0.11984005686460271,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.004,
+        "fixed": 0.728,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 2,
+        "fixed": 216,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": -0.0007540622665776661,
+        "fixed": -0.0005078610478054768,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": -0.37703113328883303,
+        "fixed": -0.2539305239027384,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 1.808,
+        "fixed": 0.716,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 476,
+        "fixed": 227,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 6.173613110254208e-05,
+        "fixed": 0.0004025948046579001,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.03086806555127104,
+        "fixed": 0.20129740232895005,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.188,
+        "fixed": 0.784,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 94,
+        "fixed": 244,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.00017065972231738587,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.08532986115869294,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.668,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 214,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": -0.0004044943922797328,
+        "fixed": -7.735035281850942e-05,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": -0.20224719613986641,
+        "fixed": -0.038675176409254705,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.004,
+        "fixed": 0.712,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 2,
+        "fixed": 224,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.00012429567814968486,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.062147839074842434,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.712,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 225,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": -0.0005054358418773799,
+        "fixed": 0.00010075234351093759,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": -0.25271792093868994,
+        "fixed": 0.050376171755468796,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.6,
+        "fixed": 0.832,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 300,
+        "fixed": 256,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.00023178016693651925,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.11589008346825963,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.748,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 236,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.00026886163505810366,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.13443081752905184,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.684,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 209,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": -0.00010602841408489617,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": -0.05301420704244809,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.724,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 223,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": -0.00023060756926398003,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": -0.11530378463199001,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.716,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 228,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": -0.0005742877943856585,
+        "fixed": -0.0001888677090982595,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": -0.2871438971928293,
+        "fixed": -0.09443385454912975,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 1.284,
+        "fixed": 0.704,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 322,
+        "fixed": 222,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0003794309335908222,
+        "fixed": 0.00031713845061745173,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.1897154667954111,
+        "fixed": 0.15856922530872586,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.416,
+        "fixed": 0.716,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 208,
+        "fixed": 224,
+        "zero": 0
+      }
+    },
+    {
+      "mean_net_reward": {
+        "q": 0.0,
+        "fixed": 0.0010221128176649554,
+        "zero": 0.0
+      },
+      "cumulative_net_reward": {
+        "q": 0.0,
+        "fixed": 0.5110564088324777,
+        "zero": 0.0
+      },
+      "turnover_per_step": {
+        "q": 0.0,
+        "fixed": 0.72,
+        "zero": 0.0
+      },
+      "trade_count": {
+        "q": 0,
+        "fixed": 218,
+        "zero": 0
+      }
+    }
+  ]
+}

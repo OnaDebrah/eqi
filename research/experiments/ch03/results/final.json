@@ -1,0 +1,54 @@
+{
+  "martingale": {
+    "20": {
+      "wealth": 0.9556733585219773,
+      "benchmark": 0.981300623476615,
+      "difference": -0.025627264954638185,
+      "formation_exposure": 0.42224999999999985,
+      "turnover": 26.49,
+      "difference_se": 0.013977278961722656
+    },
+    "55": {
+      "wealth": 0.9617329714408541,
+      "benchmark": 0.9848453350062216,
+      "difference": -0.02311236356536767,
+      "formation_exposure": 0.2969,
+      "turnover": 10.15,
+      "difference_se": 0.014536564799799792
+    },
+    "100": {
+      "wealth": 0.958564104966485,
+      "benchmark": 0.9910566892887772,
+      "difference": -0.032492584322292115,
+      "formation_exposure": 0.1866,
+      "turnover": 5.78,
+      "difference_se": 0.014871285705734833
+    }
+  },
+  "regime": {
+    "20": {
+      "wealth": 1.2568333146519586,
+      "benchmark": 1.0305590983869992,
+      "difference": 0.22627421626495958,
+      "formation_exposure": 0.43650000000000005,
+      "turnover": 22.48,
+      "difference_se": 0.02153711255823283
+    },
+    "55": {
+      "wealth": 1.1815555404620932,
+      "benchmark": 1.0222381121844732,
+      "difference": 0.15931742827762,
+      "formation_exposure": 0.32905000000000006,
+      "turnover": 8.91,
+      "difference_se": 0.01812396980654607
+    },
+    "100": {
+      "wealth": 0.9584511766308347,
+      "benchmark": 1.0106237521511492,
+      "difference": -0.05217257552031497,
+      "formation_exposure": 0.1515,
+      "turnover": 6.67,
+      "difference_se": 0.016959642736697065
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "request": {
+    "model": "deepseek-flash",
+    "temperature": 0.7,
+    "max_tokens": 2400,
+    "response_format": {
+      "type": "json_object"
+    },
+    "messages": [
+      {
+        "role": "system",
+        "content": "You propose candidate cross-sectional monthly ranking signals. Return JSON exactly as {\"candidates\":[{\"formula\":\"...\"}]}. Follow the supplied grammar. Expressions are proposals only; they will be parsed and evaluated in a separate locked evaluator."
+      },
+      {
+        "role": "user",
+        "content": "{\"features\": [\"mom_1m\", \"mom_3m\", \"mom_6m\", \"mom_12m\", \"vol_6m\", \"reversal_1m\"], \"operators\": [\"rank(expr)\", \"-expr\", \"expr + expr\", \"expr - expr\"], \"max_depth\": 3, \"constraints\": [\"Use only the named features and operators.\", \"Do not use constants, look-ahead data, external functions, code, or market performance claims.\", \"Return 24 distinct expressions as formula strings; no descriptions or prose.\"]}"
+      }
+    ]
+  },
+  "feature_contract": "Features use monthly adjusted-close returns/volatility computed through the decision month-end only.",
+  "candidate_budget": 24
+}

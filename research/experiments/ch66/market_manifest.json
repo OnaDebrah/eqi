@@ -1,0 +1,38 @@
+{
+  "experiment_id": "C66-MKT-FED-01",
+  "chapter": 66,
+  "title": "Descriptive FedAvg, pooled, and local forecasting on an ETF return panel",
+  "status": "registered_before_execution",
+  "registered_on": "2026-12-13",
+  "purpose": "Connect the synthetic federated-learning chapter experiment to a cached historical ETF prediction task while separating prediction, federation, privacy, and investment claims.",
+  "data": {
+    "source": "Cached Yahoo Finance adjusted-close bars in market-pilot-20261212T152702Z",
+    "assets": ["SPY", "QQQ", "IWM", "EFA", "EEM", "TLT", "IEF", "LQD", "GLD", "VNQ", "DBC"],
+    "sampling": "Monthly last available adjusted close, inner-aligned across the eleven current ETF products.",
+    "target": "Next-month adjusted return.",
+    "features": ["one-month momentum", "three-month momentum", "six-month momentum", "twelve-month momentum", "six-month realized volatility"],
+    "feature_timing": "Features at month t use adjusted prices through t; target is month t+1 return.",
+    "split": {"train_through": "2015-12-31", "validation": ["2016-01-01", "2019-12-31"], "holdout": ["2020-01-01", "2026-11-30"]}
+  },
+  "methods": {
+    "historical_mean": "Per-ETF mean return estimated on training observations only.",
+    "pooled_ols": "One intercept and five common feature coefficients fit by least squares over all training ETF-month rows.",
+    "fedavg": "Same shared linear model trained at 11 ETF partitions; 100 synchronous rounds, one full-batch local gradient step per round, learning rate 0.05, sample-count-weighted aggregation. Inputs are scaled by the fixed 0.05 return scale; no outcome-based tuning.",
+    "local_ols": "Separate intercept and five coefficients fit for each ETF using its training rows."
+  },
+  "primary_outcomes": ["holdout monthly cross-sectional MSE by method", "paired 95% six-month moving-block bootstrap intervals for method MSE differences"],
+  "secondary_outcomes": ["MAE", "directional accuracy", "per-ETF MSE", "FedAvg convergence", "declared scalar-payload accounting"],
+  "hypotheses": [
+    "FedAvg and pooled OLS will have similar holdout prediction error when the same linear objective is optimized sufficiently.",
+    "Local OLS and shared-model prediction errors will differ across this ETF panel, consistent with possible asset heterogeneity; the direction is not prespecified.",
+    "At 100 rounds, FedAvg model-parameter communication may exceed the scalar count for one-time centralized transfer of the training feature/target rows; this is a protocol count, not measured bytes or a privacy result."
+  ],
+  "analysis_plan": "No holdout tuning. Report all four methods on identical holdout asset-months. Bootstrap time blocks while retaining all assets within each sampled month. Report point estimates and intervals descriptively; do not infer a deployable forecast or strategy.",
+  "limitations": [
+    "The eleven currently available ETFs are not a point-in-time universe and do not represent institution-level clients.",
+    "A public market-data panel is not private data; the experiment demonstrates a distributed optimization protocol, not confidentiality or privacy.",
+    "No portfolio, transaction costs, execution, quantum processor, foundation model, secure aggregation, or differential privacy mechanism is evaluated.",
+    "Communication is counted in scalar values; bytes, metadata, encryption, retries, latency, and energy are excluded.",
+    "Historical adjusted prices are retrospective and the prediction task is not evidence of investable alpha."
+  ]
+}

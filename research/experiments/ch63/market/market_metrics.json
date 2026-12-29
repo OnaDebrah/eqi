@@ -1,0 +1,127 @@
+{
+  "experiment_id": "C63-MKT-SEARCH-01",
+  "status": "exploratory_chronological_historical_ETF_expression_search",
+  "data_snapshot": "market-pilot-20261212T152702Z",
+  "assets": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "common_price_start": "2006-02-28",
+  "common_price_end_month_label": "2026-12-31",
+  "latest_raw_observation_date": "2026-12-11",
+  "feature_origin_start": "2007-02-28",
+  "training_end": "2015-12-31",
+  "validation_period": [
+    "2016-01-31",
+    "2019-12-31"
+  ],
+  "holdout_period": [
+    "2020-01-31",
+    "2026-11-30"
+  ],
+  "monthly_eligible_origins": 238,
+  "cost_per_l1_turnover": 0.001,
+  "target_rule": "Each month select the top three of eleven ETFs by formula score, equal-weight them, and hold through the next month; equal-weight all 11 for the reference baseline.",
+  "fitness": "Training-period mean monthly cross-sectional Spearman rank IC between candidate score and next-month adjusted return.",
+  "proposal_protocol": {
+    "llm_model": "deepseek-flash",
+    "llm_returned": 24,
+    "llm_valid_unique": 24,
+    "llm_rejected_or_duplicate": 0,
+    "llm_rejections": [],
+    "random_candidates": 24,
+    "seed": 630063,
+    "no_feedback": "LLM received only feature definitions and operator grammar, not market observations or evaluation scores."
+  },
+  "selected_formulas": {
+    "LLM proposed": "rank(mom_3m)",
+    "Random proposer": "rank(mom_3m)",
+    "Fixed 12-month momentum": "rank(mom_12m)"
+  },
+  "training_selection_metrics": {
+    "LLM proposed": {
+      "selected_formula": "rank(mom_3m)",
+      "candidate_count": 24,
+      "mean_rank_ic": 0.11529311809685644
+    },
+    "Random proposer": {
+      "selected_formula": "rank(mom_3m)",
+      "candidate_count": 24,
+      "mean_rank_ic": 0.11529311809685644
+    },
+    "Fixed 12-month momentum": {
+      "selected_formula": "rank(mom_12m)",
+      "candidate_count": 1,
+      "mean_rank_ic": 0.07850467289719629
+    }
+  },
+  "validation_metrics": {
+    "LLM proposed": {
+      "cumulative_net_return": 0.22794608177877018,
+      "annualized_geometric_return": 0.05267624933320736,
+      "annualized_volatility": 0.10049350580957044,
+      "sharpe_rf_zero": 0.5615358791997872,
+      "max_drawdown": -0.15911626831182468,
+      "mean_turnover_l1": 0.8432596331858263
+    },
+    "Random proposer": {
+      "cumulative_net_return": 0.22794608177877018,
+      "annualized_geometric_return": 0.05267624933320736,
+      "annualized_volatility": 0.10049350580957044,
+      "sharpe_rf_zero": 0.5615358791997872,
+      "max_drawdown": -0.15911626831182468,
+      "mean_turnover_l1": 0.8432596331858263
+    },
+    "Fixed 12-month momentum": {
+      "cumulative_net_return": 0.07300973705888891,
+      "annualized_geometric_return": 0.017772977140044555,
+      "annualized_volatility": 0.11222038756615771,
+      "sharpe_rf_zero": 0.21251472277023745,
+      "max_drawdown": -0.17925821701502487,
+      "mean_turnover_l1": 0.5841785192802494
+    }
+  },
+  "holdout_metrics": {
+    "LLM proposed": {
+      "cumulative_net_return": 1.0717876075697186,
+      "annualized_geometric_return": 0.11105781865596454,
+      "annualized_volatility": 0.13976453261314326,
+      "sharpe_rf_zero": 0.8255714180004113,
+      "max_drawdown": -0.2053816247225485,
+      "mean_turnover_l1": 0.7679452141586222
+    },
+    "Random proposer": {
+      "cumulative_net_return": 1.0717876075697186,
+      "annualized_geometric_return": 0.11105781865596454,
+      "annualized_volatility": 0.13976453261314326,
+      "sharpe_rf_zero": 0.8255714180004113,
+      "max_drawdown": -0.2053816247225485,
+      "mean_turnover_l1": 0.7679452141586222
+    },
+    "Fixed 12-month momentum": {
+      "cumulative_net_return": 0.9987671443057535,
+      "annualized_geometric_return": 0.10530896323272376,
+      "annualized_volatility": 0.13187928053709078,
+      "sharpe_rf_zero": 0.8276339055743026,
+      "max_drawdown": -0.1869002602245584,
+      "mean_turnover_l1": 0.43661281118020445
+    }
+  },
+  "limitations": [
+    "Eleven current ETF products form a survivor and product-history sample; this is not a point-in-time investable universe.",
+    "Expressions are a small allowlisted grammar; LLM proposal quality is not representative of a full agent search system.",
+    "Only one LLM proposal call and one market history are used; no independent-market uncertainty or confirmatory replication is available.",
+    "10 bp per unit L1 turnover is a stylized cost, not measured execution; no market impact, tax, financing or capacity model.",
+    "Adjusted closing prices are retrospective; decisions and fills are idealized at monthly closes.",
+    "The result is descriptive and is not evidence that LLM-generated alpha generalizes or is investable."
+  ]
+}

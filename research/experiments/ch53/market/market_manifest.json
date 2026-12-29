@@ -1,0 +1,24 @@
+{
+  "experiment_id": "C53-MKT-REGIME-01",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T152702Z/01_yahoo_finance_yfinance_SPY.json": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "datasets/raw/market-pilot-20261212T152702Z/02_yahoo_finance_yfinance_QQQ.json": "9d62bc30b454db14ca623476ba2cb8f7a763996b009282b576637b7e7d3b53c9",
+    "datasets/raw/market-pilot-20261212T152702Z/03_yahoo_finance_yfinance_IWM.json": "52bd7b336ae3413e73a25a42d174bdffca5d85dda35f7ab37db6198d55c4185c",
+    "datasets/raw/market-pilot-20261212T152702Z/04_yahoo_finance_yfinance_EFA.json": "53b42c24895b9e56b4480dc3e77bdae524c06ba1c73f2018d05638b9f29ca0ea",
+    "datasets/raw/market-pilot-20261212T152702Z/05_yahoo_finance_yfinance_EEM.json": "65a36d0baa49df2daf0aa802a456546438d3ccf673703033904c5f909c5737f5",
+    "datasets/raw/market-pilot-20261212T152702Z/06_yahoo_finance_yfinance_TLT.json": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "datasets/raw/market-pilot-20261212T152702Z/07_yahoo_finance_yfinance_IEF.json": "c07c2e231658231c88b6f258e3135aabdc2f20eb227293722199e042f5bfbbf6",
+    "datasets/raw/market-pilot-20261212T152702Z/08_yahoo_finance_yfinance_LQD.json": "ca35f9804ee6e0c5c42db4207f5c66c59caad7ab1cce4c2a5230ce44b44e005d",
+    "datasets/raw/market-pilot-20261212T152702Z/09_yahoo_finance_yfinance_GLD.json": "2e080cf8966dd1b743b556f9ace2a5c1ba1c5b8cb5ff72862120735d678d6c26",
+    "datasets/raw/market-pilot-20261212T152702Z/10_yahoo_finance_yfinance_VNQ.json": "3d551830f95849861add8fe224ea575afe4fc019390b67e70747682b081f7836",
+    "datasets/raw/market-pilot-20261212T152702Z/11_yahoo_finance_yfinance_DBC.json": "a4d9a5f67179c93593b14d94eb215a8e334591aba98568f97c28155fdc042663",
+    "research/experiments/ch53/run_market.py": "4f4bb7829e79a8236f09dff26b3e1e987473531316a23fca0532b8cb1aaa5611"
+  },
+  "outputs": {
+    "market_metrics.json": "d354d059170303c74c44647989158678b4792c26a63f9ba81b40225b19533355",
+    "market_cluster_scatter.pdf": "03d02d74c770dbda54be8ba618e958bbf06661054a09a068eecda51576d3eda1",
+    "market_forward_outcomes.pdf": "627476057f3ebae823451cb199fd65a867f4c2c3b29c7a92784b24fd150668f9",
+    "market_state_table.tex": "57408cea1c4d84ecb8fd3b155fe2e734c88f83da932cbb53635e35ec2fe32af7"
+  },
+  "generated_at_utc": "2026-12-13T00:34:20.223745+00:00"
+}

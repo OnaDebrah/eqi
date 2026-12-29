@@ -1,0 +1,24 @@
+{
+  "experiment_id": "C49-MKT-FEATURE-01",
+  "generated_at_utc": "2026-12-12T22:44:27.452240+00:00",
+  "input_snapshot": "market-pilot-20261212T152702Z",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T152702Z/01_yahoo_finance_yfinance_SPY.json": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "datasets/raw/market-pilot-20261212T152702Z/02_yahoo_finance_yfinance_QQQ.json": "9d62bc30b454db14ca623476ba2cb8f7a763996b009282b576637b7e7d3b53c9",
+    "datasets/raw/market-pilot-20261212T152702Z/03_yahoo_finance_yfinance_IWM.json": "52bd7b336ae3413e73a25a42d174bdffca5d85dda35f7ab37db6198d55c4185c",
+    "datasets/raw/market-pilot-20261212T152702Z/04_yahoo_finance_yfinance_EFA.json": "53b42c24895b9e56b4480dc3e77bdae524c06ba1c73f2018d05638b9f29ca0ea",
+    "datasets/raw/market-pilot-20261212T152702Z/05_yahoo_finance_yfinance_EEM.json": "65a36d0baa49df2daf0aa802a456546438d3ccf673703033904c5f909c5737f5",
+    "datasets/raw/market-pilot-20261212T152702Z/06_yahoo_finance_yfinance_TLT.json": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "datasets/raw/market-pilot-20261212T152702Z/07_yahoo_finance_yfinance_IEF.json": "c07c2e231658231c88b6f258e3135aabdc2f20eb227293722199e042f5bfbbf6",
+    "datasets/raw/market-pilot-20261212T152702Z/08_yahoo_finance_yfinance_LQD.json": "ca35f9804ee6e0c5c42db4207f5c66c59caad7ab1cce4c2a5230ce44b44e005d",
+    "datasets/raw/market-pilot-20261212T152702Z/09_yahoo_finance_yfinance_GLD.json": "2e080cf8966dd1b743b556f9ace2a5c1ba1c5b8cb5ff72862120735d678d6c26",
+    "datasets/raw/market-pilot-20261212T152702Z/10_yahoo_finance_yfinance_VNQ.json": "3d551830f95849861add8fe224ea575afe4fc019390b67e70747682b081f7836",
+    "datasets/raw/market-pilot-20261212T152702Z/11_yahoo_finance_yfinance_DBC.json": "a4d9a5f67179c93593b14d94eb215a8e334591aba98568f97c28155fdc042663",
+    "research/experiments/ch49/run_market_features.py": "ec1292d400bb6c98f996c495f3aee7e1fc00aca5e1209a3d7f838f3b483baaac"
+  },
+  "outputs": {
+    "market_feature_metrics.json": "5eaaa7c0a6e2a7b2d3e7a6769419bdf53cb0a421103d287bedf41921e3c81b03",
+    "market_feature_table.tex": "de2d6bffca654770b56fd1338b5a3eb9c917915e9cd4ce98a95e64d0245e3b47",
+    "market_feature_mse.pdf": "8403163894801ef2162fc95ae6868e4cd30bf3caf9bf1e3ec841781b046f2cf2"
+  }
+}

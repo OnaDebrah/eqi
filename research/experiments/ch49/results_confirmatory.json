@@ -1,0 +1,137 @@
+{
+  "experiment_id": "C49-FEATURE-02",
+  "seed": 490050,
+  "replications": 300,
+  "n": 1600,
+  "phi": 0.98,
+  "fractional_order": 0.4,
+  "fractional_filter_length": 251,
+  "train_feature_times": [
+    250,
+    999
+  ],
+  "test_feature_times": [
+    1000,
+    1498
+  ],
+  "test_target_times": [
+    1001,
+    1499
+  ],
+  "summary": {
+    "raw_level": {
+      "test_mse": {
+        "mean": 0.0005577195156264776,
+        "median": 0.000522678584117763,
+        "sample_sd": 0.00012476203532252488,
+        "percentile_95_interval": [
+          0.0004268243051051353,
+          0.0009047496075795106
+        ]
+      },
+      "test_correlation": {
+        "mean": 0.007049941184340272,
+        "median": 0.010858845929703452,
+        "sample_sd": 0.11888499671367117,
+        "percentile_95_interval": [
+          -0.2432744972314432,
+          0.24714912867319497
+        ]
+      },
+      "baseline_mse_ratio": {
+        "mean": 1.0816062907250745,
+        "median": 1.0130641072201245,
+        "sample_sd": 0.1992952954535509,
+        "percentile_95_interval": [
+          0.9502373509952328,
+          1.5609521965228241
+        ]
+      }
+    },
+    "first_difference": {
+      "test_mse": {
+        "mean": 0.0004275800979427405,
+        "median": 0.0004265222417006235,
+        "sample_sd": 2.6124651741524917e-05,
+        "percentile_95_interval": [
+          0.00037803593028076505,
+          0.0004798558102204183
+        ]
+      },
+      "test_correlation": {
+        "mean": 0.3412938652153851,
+        "median": 0.3377405409015038,
+        "sample_sd": 0.08456616314266324,
+        "percentile_95_interval": [
+          0.18410866324747827,
+          0.515212077330852
+        ]
+      },
+      "baseline_mse_ratio": {
+        "mean": 0.8379402445165883,
+        "median": 0.8475799242794579,
+        "sample_sd": 0.07896891087096097,
+        "percentile_95_interval": [
+          0.6562161785300087,
+          0.9559292314762521
+        ]
+      }
+    },
+    "fractional_d_0_4": {
+      "test_mse": {
+        "mean": 0.0005235360651786397,
+        "median": 0.0005059526656317496,
+        "sample_sd": 8.155566797939001e-05,
+        "percentile_95_interval": [
+          0.0004148697883257057,
+          0.0007267878317828556
+        ]
+      },
+      "test_correlation": {
+        "mean": 0.19560147773192557,
+        "median": 0.19286442423702926,
+        "sample_sd": 0.09375360820967367,
+        "percentile_95_interval": [
+          -0.012545084388116962,
+          0.37857636136836675
+        ]
+      },
+      "baseline_mse_ratio": {
+        "mean": 1.0193415757347737,
+        "median": 0.9949382029403562,
+        "sample_sd": 0.13134100542760585,
+        "percentile_95_interval": [
+          0.8419220404338956,
+          1.3567041723086293
+        ]
+      }
+    }
+  },
+  "paired_mse_differences": {
+    "first_difference_minus_raw_mse": {
+      "mean": -0.0001301394176837372,
+      "sample_sd": 0.00012026855881555601,
+      "percentile_95_interval": [
+        -0.0004523549771271937,
+        -2.0361533787273785e-05
+      ]
+    },
+    "fractional_d_0_4_minus_raw_mse": {
+      "mean": -3.4183450447837966e-05,
+      "sample_sd": 8.68213640157423e-05,
+      "percentile_95_interval": [
+        -0.000263740608234582,
+        8.88814355355594e-05
+      ]
+    },
+    "fractional_minus_first_difference_mse": {
+      "mean": 9.595596723589922e-05,
+      "sample_sd": 7.455533031196805e-05,
+      "percentile_95_interval": [
+        1.4337314077821815e-05,
+        0.00027717278768570736
+      ]
+    }
+  },
+  "scope": "Synthetic Monte Carlo only; no market data or investable-return claim."
+}

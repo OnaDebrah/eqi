@@ -1,0 +1,38 @@
+{
+  "run_utc": "2026-12-10T18:41:47.014084+00:00",
+  "chapter": 27,
+  "experiments": [
+    "C27-OU-01",
+    "C27-Z-01",
+    "C27-BREAK-01",
+    "C27-XS-01"
+  ],
+  "git_head": "8202598585f05a68d83fcbed4761b8cfd583c120",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch27/run.py",
+  "inputs": {
+    "research/experiments/ch27/run.py": "51e05c9240add897a651794147452e9a7c79e530afff19cc25e939a48323b800",
+    "research/experiments/ch27/protocol.md": "39b10c9dd37d116cd1abe9090b45fa2f0a71ad7b9ee37cc0d18ffb7b0a554903",
+    "evoquant/python/evoquant/strategies/reversion.py": "c1d4c8dcc3ed11247f76c76d8e004b8e9125e118b97dd8e2bb566fdd896e768d",
+    "evoquant/python/evoquant/strategies/momentum.py": "e8efbb975921a300c47095728d0c1ddd83bb7e7b06862f2c40ef7c76f74801ae"
+  },
+  "outputs": {
+    "break.pdf": "17306e43026ec1d9ad716bbad3b0bb9a0a32a5ac78d654de547cf689e2466f81",
+    "break.tex": "00052692b27a62cd52722a9e4a06931a0e9bd00d3833b7c62c3a2b0a5f962b5e",
+    "costs.tex": "3aa78cf4dc144236a70a96a003af25aabcf3324757082e7a6e198ddb699268f6",
+    "diag.tex": "95aaedb719562ad42071faff0ad1287e4dfe14c9bc339072ef6c2cb991fe968a",
+    "exit_grid.tex": "d5df0a820b0f35d87880f948aabf7ed570504c64efe940b9d7b344a20e5f94ed",
+    "halflife.pdf": "750cf8b989afe9c73cb5aa4074f010d7977d954b05ff3cbbe426676b07bc2ffb",
+    "ou_fit.tex": "2f68f13a9a1e0b583a62bb3052f56851f947eff437ad9dd2fe6d65a886ae117d",
+    "paths.pdf": "381de9ccbb098ce7265fff4ec2ed9898e16ff916f565c7e05fe837fa71e8a30e",
+    "xs.pdf": "f1057ec5e53dfa2122657b67165338d444203edd9fe3949b56d3e3f23672c55b",
+    "xs.tex": "5337c1cfe39609dc63e92c87e87be4892c317ec2bda24658a5fa712cf951cde2",
+    "zgrid.pdf": "eca1e7bc9a11dce669b20881fb49f6cf66ff4485a04eed89fed30284960a51f1",
+    "zgrid.tex": "202b7ce43380beb6cc2c6817ee446cffe3fe992ac1f4c038d56b16fa34b91fe7",
+    "zscore.pdf": "6c63ff2f321410823dfe00c2d6c55a1a5a1d3f6555131aa13c940b064cd2ec60"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "experiment_id": "C62-RAG-01",
+  "status": "executed",
+  "registered_on": "2026-12-11",
+  "question": "In a controlled synthetic financial QA process, how do a stale prior-only response rule and an as-of evidence-gated retrieval-and-extraction pipeline compare on answer accuracy, source support, abstention, local runtime, and token-count cost proxy?",
+  "hypotheses": [
+    "The as-of evidence pipeline will have higher end-to-end resolution (correct answer with eligible citation, or correct abstention) than the prior-only rule.",
+    "The prior-only rule will answer more items but have lower exact accuracy and no valid source citations when values change after its prior snapshot.",
+    "The as-of pipeline will abstain on a larger share of unanswerable or not-yet-available questions and incur a larger token-count proxy."
+  ],
+  "design": {
+    "replications": 20,
+    "queries_per_replication": 500,
+    "synthetic_entities": 50,
+    "generator": "Each query asks for a fictional issuer, metric, and period. The current value differs from a stale prior snapshot by a nonzero signed increment. Current evidence is answerable with probability 0.85 and available by cutoff with probability 0.85. The synthetic retrieval gate succeeds with probability 0.90 on eligible answerable records. Other questions have missing evidence or delayed evidence. This experiment uses no real filings, model API, or market data.",
+    "systems": {
+      "prior_only": "A deterministic stale-memory baseline that always returns the old value without a current evidence citation.",
+      "asof_grounded": "A deterministic as-of retrieval-and-extraction pipeline that answers only when current evidence is available and the synthetic retrieval gate succeeds; otherwise abstains. Returned values carry a source identifier and supporting span."
+    },
+    "primary_metric": "Replication-level end-to-end resolution rate: correct answer with eligible supporting citation on answerable and available queries, plus correct abstention when no eligible evidence exists, divided by all queries.",
+    "secondary_metrics": [
+      "Coverage: fraction of all queries answered rather than abstained",
+      "Exact answer accuracy conditional on answerable queries for answered cases",
+      "Citation support fraction among emitted answers",
+      "Abstention precision and recall for missing or delayed evidence",
+      "Measured local runner wall time per 500-query replication",
+      "Token-count cost proxy (input plus output tokens; not currency price)"
+    ],
+    "uncertainty": "Paired two-sided 95% t intervals across 20 independent seeded replications (19 degrees of freedom); query rows are not treated as independent experimental replications.",
+    "selection_controls": "The generator and systems are fixed in the manifest and runner; no test outcomes select parameters. All query fields are synthetic.",
+    "scope_note": "E3 synthetic architecture demonstration only. This does not evaluate an actual large language model, commercial API, market data, analyst decisions, or investment returns.",
+    "limitations": [
+      "Deterministic key matching is easier than semantic retrieval from real filings.",
+      "The stale-prior comparator is deliberately vulnerable to changed values and is not a representative foundation model.",
+      "Latency measures local Python logic, not model serving or network latency.",
+      "Token count is a rough cost proxy and not a provider price.",
+      "No human adjudication or portfolio decision is evaluated."
+    ]
+  },
+  "artifacts": [
+    "run.py",
+    "results.json"
+  ],
+  "executed_on": "2026-12-11"
+}

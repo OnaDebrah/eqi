@@ -1,0 +1,2 @@
+# Chapter 13 exploratory synthetic experiments
+Run `python research/experiments/ch13/run_experiments.py` from repository root after installing development requirements. Seed 2026; four assets, 360 monthly observations, 60-month rolling estimation, 300 evaluation months. Results are not historical or preregistered QSBS results. The guarded tangency rule uses equal weight on invalid normalization or gross leverage above 3. Costs are simplified; no financing charges. See chapter for assumptions.

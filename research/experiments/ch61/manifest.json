@@ -1,0 +1,27 @@
+{
+  "experiment_id": "C61-TEXT-01",
+  "status": "executed",
+  "registered_on": "2026-12-11",
+  "executed_on": "2026-12-11",
+  "question": "In a controlled synthetic process where text contains a noisy event signal, how much held-out forecast-loss improvement does sentiment add over a price-only feature when only text available by the decision cutoff is used, and how much apparent lift is created by substituting event date for availability time?",
+  "hypotheses": [
+    "Price plus correctly timestamped text will reduce mean squared error relative to price-only in this generator, which intentionally embeds a noisy textual predictor.",
+    "The event-date shortcut will show larger apparent loss improvement because it includes documents that arrive after the decision cutoff.",
+    "The price-only model will have lower out-of-sample R-squared than the timestamped text model in most replications, though uncertainty will be reported across independent synthetic streams."
+  ],
+  "design": {
+    "replications": 20,
+    "training_days": 4000,
+    "test_days": 2000,
+    "data_generating_process": "Daily latent event z in {-1,0,+1} with probabilities 0.15, 0.70, 0.15. One synthetic sentence is generated per day; sentiment wording identifies nonzero z correctly with probability 0.80. Document ingestion is before decision cutoff with probability 0.80 and after cutoff with probability 0.20, independently of z. Next-day return is 0.0015*z + 0.15*previous_return + Gaussian(0,0.01). No market observations are used.",
+    "text_feature": "Lowercase tokenization, frozen three-category toy lexicon with one-token negation, normalized signed score, and availability indicator. The event-date diagnostic deliberately ignores ingestion time.",
+    "models": "Same intercept and ridge linear regression fit on training observations. Price-only features are previous return. Price-plus-text adds available score and availability indicator. A separate invalid event-date model uses the sentence even when ingestion is after the cutoff.",
+    "primary_metric": "Paired replication-level held-out MSE reduction: price-only MSE minus price-plus-available-text MSE.",
+    "secondary_metrics": ["Held-out R-squared", "Event-date shortcut MSE reduction", "Available-text coverage"],
+    "uncertainty": "Paired two-sided 95% t intervals across 20 independent replications (19 degrees of freedom); daily observations are not treated as independent replicates.",
+    "selection_controls": "No test observations select model, vocabulary, lexicon, regularization, or timestamp rule. Model and lexicon are fixed in the manifest and runner.",
+    "scope_note": "Synthetic method demonstration only; no historical market data, actual vendor text, trading strategy, or claim of real-world predictability.",
+    "limitations": ["Known stylized signal generator", "Toy sentence templates and lexicon", "Single synthetic return series per replication", "No costs or portfolio construction", "Designed post-cutoff document delay mechanism"]
+  },
+  "artifacts": ["run.py", "results.json"]
+}

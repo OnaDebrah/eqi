@@ -1,0 +1,25 @@
+{
+  "experiment_id": "C58-GRAPH-01",
+  "status": "executed",
+  "registered_on": "2026-12-11",
+  "executed_on": "2026-12-11",
+  "question": "When predictive signal is shared through a known, point-in-time relation graph, does a graph-aggregated feature improve chronological next-period prediction over own-feature and pooled non-graph baselines?",
+  "hypotheses": [
+    "A graph-augmented pooled linear model will have lower test MSE than its own-feature pooled counterpart when the DGP includes a stable neighbor-mediated component.",
+    "The experiment is designed to demonstrate dependence on graph information, not to show that market relations are stable or that graph models outperform on real securities."
+  ],
+  "design": "Amended before any usable test result: 12 independent replications, each with 20 nodes and 240 sequential observations, due to the workspace Python runtime lacking NumPy and the initial pure-Python implementation exceeding the available execution window. Nodes occupy four latent groups; the fixed undirected graph connects same-group peers, with a small fraction of cross-group links. At each tick t, standardized node covariates x_t are observed before outcome y_t is realized, and y_(t-1) is available at forecast issue time. The target follows 0.35 times own current covariate plus 0.45 times the contemporaneous graph-neighbor mean plus Gaussian noise, with a modest AR component. Train/validation/test use chronological target indices 1..129, 130..174, and 175..239. Graph topology is specified before outcomes and is static. Pooled ridge models share coefficients across nodes; node-wise ridge models fit each node independently. Hyperparameter selection uses validation only. Primary comparisons use paired replication-level test MSE.",
+  "models": [
+    "Zero forecast",
+    "Node-wise ridge autoregression on own lagged target and current own covariate",
+    "Pooled ridge on own lagged target and current own covariate, without graph features",
+    "Pooled ridge on the same features plus contemporaneous graph-neighbor covariate mean"
+  ],
+  "primary_metric": "Paired test MSE difference for graph-augmented pooled ridge minus pooled own-feature ridge; lower is better.",
+  "secondary_metrics": ["All models' test MSE", "Graph model minus node-wise ridge", "Performance under randomized topology as a diagnostic"],
+  "uncertainty": "Paired t intervals over 12 independent synthetic replications; replications, not node-time rows, are the sampling units. Intervals are imprecise at this replication count.",
+  "selection_controls": "Validation period selects ridge penalty from a fixed grid. Test windows are held out until the final comparison. All models forecast identical nodes and dates.",
+  "scope_note": "This is a low-dimensional synthetic feature-aggregation ablation, not a learned GCN/GAT versus independent market model and not a financial-market backtest. The graph is intentionally informative in the data-generating process. The blueprint's full empirical graph-versus-independent evaluation with licensed point-in-time security relationships remains future work.",
+  "limitations": "No market data, changing graph, corporate actions, transaction costs, execution, portfolio constraints, or live performance. Fixed true topology creates an easier setting than noisy estimated relations. The amended small replication count and node panel limit statistical precision.",
+  "protocol_amendment": "Before obtaining or inspecting any usable outcome, the original 24-replication, 36-node, 420-time-point plan was reduced to 12 replications, 20 nodes, and 240 observations because NumPy was unavailable and the first pure-Python run exceeded the execution window. The first run was interrupted without saving results. No test metrics were inspected before amendment."
+}

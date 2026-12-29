@@ -1,0 +1,213 @@
+{
+  "experiment_id": "C60-MKT-DRL-01",
+  "status": "exploratory_chronological_historical_bar_replay",
+  "source": "Cached Yahoo Finance daily adjusted-close bars",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "assets": [
+    "SPY",
+    "IEF"
+  ],
+  "data_start": "2002-07-30",
+  "data_end": "2026-12-11",
+  "universe_rule": "Two broad US-listed ETF proxies with histories available at extraction; no point-in-time universe study.",
+  "features": [
+    "20-session log return for SPY and IEF",
+    "60-session log return for SPY and IEF",
+    "20-session daily-return volatility for SPY and IEF",
+    "current risky weights"
+  ],
+  "actions": {
+    "0": [
+      0.0,
+      0.0
+    ],
+    "1": [
+      1.0,
+      0.0
+    ],
+    "2": [
+      0.0,
+      1.0
+    ],
+    "3": [
+      0.5,
+      0.5
+    ]
+  },
+  "event_order": "Observe close-t features; rebalance to target at close t; charge 5 bp per unit L1 risky-weight turnover against NAV; earn next close-to-close adjusted return; flatten at evaluation endpoint.",
+  "training": {
+    "end": "2015-12-31",
+    "episodes": 300,
+    "episode_length_sessions": 252,
+    "seed": 600060,
+    "learning_rate": 0.0005,
+    "gamma": 0.99,
+    "training_origins": 3320,
+    "normalization": "Feature mean and standard deviation estimated from training origins only."
+  },
+  "validation": {
+    "start": "2016-01-01",
+    "end": "2019-12-31",
+    "origins": 1005,
+    "metrics": {
+      "Cash": {
+        "cumulative_net_return": 0.0,
+        "annualized_geometric_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_rf_zero": 0.0,
+        "max_drawdown": 0.0,
+        "average_risky_exposure": 0.0,
+        "turnover_per_day": 0.0
+      },
+      "SPY buy-and-hold": {
+        "cumulative_net_return": 0.729424780181229,
+        "annualized_geometric_return": 0.1472365054536029,
+        "annualized_volatility": 0.12859569735718152,
+        "sharpe_rf_zero": 1.1328177884910529,
+        "max_drawdown": -0.19348911627766852,
+        "average_risky_exposure": 1.0,
+        "turnover_per_day": 0.0009950248756218905
+      },
+      "IEF buy-and-hold": {
+        "cumulative_net_return": 0.12410320007219267,
+        "annualized_geometric_return": 0.029768163808466364,
+        "annualized_volatility": 0.047991999069239684,
+        "sharpe_rf_zero": 0.6352248829152004,
+        "max_drawdown": -0.08817393215896896,
+        "average_risky_exposure": 1.0,
+        "turnover_per_day": 0.0009950248756218905
+      },
+      "Daily 50/50": {
+        "cumulative_net_return": 0.4085326227751669,
+        "annualized_geometric_return": 0.08968945343522727,
+        "annualized_volatility": 0.05913845437717326,
+        "sharpe_rf_zero": 1.4822055345365701,
+        "max_drawdown": -0.0878135471826067,
+        "average_risky_exposure": 1.0,
+        "turnover_per_day": 0.004368283699488895
+      },
+      "Neural policy": {
+        "cumulative_net_return": 0.09452781228312146,
+        "annualized_geometric_return": 0.02290658435784354,
+        "annualized_volatility": 0.0303964136352386,
+        "sharpe_rf_zero": 0.7602702239602156,
+        "max_drawdown": -0.052642885998079314,
+        "average_risky_exposure": 0.11641791044776119,
+        "turnover_per_day": 0.05427655967520646
+      }
+    }
+  },
+  "holdout": {
+    "start": "2020-01-02",
+    "end": "2026-12-11",
+    "origins": 1745,
+    "metrics": {
+      "Cash": {
+        "cumulative_net_return": 0.0,
+        "annualized_geometric_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_rf_zero": 0.0,
+        "max_drawdown": 0.0,
+        "average_risky_exposure": 0.0,
+        "turnover_per_day": 0.0
+      },
+      "SPY buy-and-hold": {
+        "cumulative_net_return": 1.3852552039373047,
+        "annualized_geometric_return": 0.13375911692330855,
+        "annualized_volatility": 0.20125489069024013,
+        "sharpe_rf_zero": 0.7247902397240013,
+        "max_drawdown": -0.3371725882604555,
+        "average_risky_exposure": 1.0,
+        "turnover_per_day": 0.0005730659025787965
+      },
+      "IEF buy-and-hold": {
+        "cumulative_net_return": -0.012221655535850195,
+        "annualized_geometric_return": -0.0017742593446736787,
+        "annualized_volatility": 0.0735396717641792,
+        "sharpe_rf_zero": 0.012579287725152991,
+        "max_drawdown": -0.23924790788272032,
+        "average_risky_exposure": 1.0,
+        "turnover_per_day": 0.0005730659025787965
+      },
+      "Daily 50/50": {
+        "cumulative_net_return": 0.5939154336467876,
+        "annualized_geometric_return": 0.06964222422000144,
+        "annualized_volatility": 0.1048868783182973,
+        "sharpe_rf_zero": 0.6943946146342379,
+        "max_drawdown": -0.20351926563855838,
+        "average_risky_exposure": 1.0,
+        "turnover_per_day": 0.005044523499046885
+      },
+      "Neural policy": {
+        "cumulative_net_return": -0.02251179147186444,
+        "annualized_geometric_return": -0.0032827378864039858,
+        "annualized_volatility": 0.07318313215970954,
+        "sharpe_rf_zero": -0.00840964826612068,
+        "max_drawdown": -0.14974151721926066,
+        "average_risky_exposure": 0.2183381088825215,
+        "turnover_per_day": 0.1275012226812136
+      }
+    }
+  },
+  "portfolio_convention": "Daily target weights over a two-asset long-only portfolio; residual cash earns zero; actual weights drift after each return and are rebalanced at the next close.",
+  "limitations": [
+    "Historical replay is not a market simulator; orders are assumed to fill at adjusted closes and actions do not affect prices.",
+    "The 5 bp cost is stylized and excludes spread, market impact, taxes, financing and ETF tracking effects.",
+    "Adjusted histories are retrospective; point-in-time constituents, delisted instruments and historical fund conditions are not modeled.",
+    "Episodes are overlapping windows from one realized market history, not independent samples.",
+    "Only two ETFs, four target allocations and one locked holdout path are studied; results are descriptive, with no statistical inference."
+  ],
+  "results": {
+    "Cash": {
+      "cumulative_net_return": 0.0,
+      "annualized_geometric_return": 0.0,
+      "annualized_volatility": 0.0,
+      "sharpe_rf_zero": 0.0,
+      "max_drawdown": 0.0,
+      "average_risky_exposure": 0.0,
+      "turnover_per_day": 0.0
+    },
+    "SPY buy-and-hold": {
+      "cumulative_net_return": 1.3852552039373047,
+      "annualized_geometric_return": 0.13375911692330855,
+      "annualized_volatility": 0.20125489069024013,
+      "sharpe_rf_zero": 0.7247902397240013,
+      "max_drawdown": -0.3371725882604555,
+      "average_risky_exposure": 1.0,
+      "turnover_per_day": 0.0005730659025787965
+    },
+    "IEF buy-and-hold": {
+      "cumulative_net_return": -0.012221655535850195,
+      "annualized_geometric_return": -0.0017742593446736787,
+      "annualized_volatility": 0.0735396717641792,
+      "sharpe_rf_zero": 0.012579287725152991,
+      "max_drawdown": -0.23924790788272032,
+      "average_risky_exposure": 1.0,
+      "turnover_per_day": 0.0005730659025787965
+    },
+    "Daily 50/50": {
+      "cumulative_net_return": 0.5939154336467876,
+      "annualized_geometric_return": 0.06964222422000144,
+      "annualized_volatility": 0.1048868783182973,
+      "sharpe_rf_zero": 0.6943946146342379,
+      "max_drawdown": -0.20351926563855838,
+      "average_risky_exposure": 1.0,
+      "turnover_per_day": 0.005044523499046885
+    },
+    "Neural policy": {
+      "cumulative_net_return": -0.02251179147186444,
+      "annualized_geometric_return": -0.0032827378864039858,
+      "annualized_volatility": 0.07318313215970954,
+      "sharpe_rf_zero": -0.00840964826612068,
+      "max_drawdown": -0.14974151721926066,
+      "average_risky_exposure": 0.2183381088825215,
+      "turnover_per_day": 0.1275012226812136
+    }
+  },
+  "policy_action_counts": {
+    "0": 1364,
+    "1": 24,
+    "2": 162,
+    "3": 195
+  }
+}

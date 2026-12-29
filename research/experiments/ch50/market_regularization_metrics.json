@@ -1,0 +1,112 @@
+{
+  "experiment_id": "C50-MKT-RIDGE-01",
+  "status": "exploratory_chronological_regularization_illustration",
+  "source": "Yahoo Finance daily adjusted-close bars, cached local snapshot; converted to month-end features",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "universe_rule": "11 current ETF symbols in the cached panel; not point-in-time or survivorship-free.",
+  "sample": {
+    "common_price_start": "2006-02-28",
+    "common_price_end": "2026-11-30",
+    "training_feature_end": "2013-12-31",
+    "validation_feature_start": "2014-01-31",
+    "validation_feature_end": "2016-12-31",
+    "test_feature_start": "2017-01-31",
+    "test_feature_end": "2026-10-31"
+  },
+  "features": [
+    "momentum_1m",
+    "momentum_3m",
+    "momentum_6m",
+    "momentum_12m",
+    "volatility_3m"
+  ],
+  "target": "next-month adjusted-close log return; feature at month-end t predicts return ending at month-end t+1",
+  "model": "Pooled linear regression over asset-month rows; feature means/scales fit only on training dates; intercept unpenalized.",
+  "ridge_objective": "(1/(2n))*squared_error + (lambda/2)*sum(standardized_feature_coefficients^2)",
+  "validation": {
+    "penalty_grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "training_rows": 913,
+    "validation_rows": 396,
+    "baseline_mse": 0.001480012897923156,
+    "mse_by_model": {
+      "OLS": {
+        "mse": 0.0015785448343376314,
+        "coefficient_l2_norm": 0.012885036857591077
+      },
+      "ridge_0.001": {
+        "mse": 0.0015782319809157371,
+        "coefficient_l2_norm": 0.012840681002038676
+      },
+      "ridge_0.01": {
+        "mse": 0.001575550315912826,
+        "coefficient_l2_norm": 0.012463923065429214
+      },
+      "ridge_0.1": {
+        "mse": 0.0015570070109918956,
+        "coefficient_l2_norm": 0.01004306516361273
+      },
+      "ridge_1": {
+        "mse": 0.0015099439298118236,
+        "coefficient_l2_norm": 0.004719551641481677
+      },
+      "ridge_10": {
+        "mse": 0.0014837593611288814,
+        "coefficient_l2_norm": 0.0009420016557489656
+      },
+      "ridge_100": {
+        "mse": 0.0014803627967163752,
+        "coefficient_l2_norm": 0.00010841643833073125
+      }
+    },
+    "selected_lambda": 100.0,
+    "selection_rule": "minimum validation MSE; smallest lambda breaks ties"
+  },
+  "test": {
+    "training_rows_after_refit": 1309,
+    "test_rows": 1298,
+    "baseline_mse": 0.0020892611632511004,
+    "ols": {
+      "mse": 0.002141637516159911,
+      "coefficient_l2_norm": 0.007746023341921524,
+      "mse_ratio_to_baseline": 1.02506931820209
+    },
+    "selected_ridge": {
+      "mse": 0.00208945709996814,
+      "coefficient_l2_norm": 7.853055040256719e-05,
+      "lambda": 100.0,
+      "mse_ratio_to_baseline": 1.0000937827785659
+    },
+    "ols_to_ridge_mse_ratio": 1.0249731933680604
+  },
+  "predictor_dependence": {
+    "median_absolute_pairwise_training_correlation": 0.3933749228151318,
+    "maximum_absolute_pairwise_training_correlation": 0.7614027022484033
+  },
+  "limitations": [
+    "The ETF universe contains current symbols only and is not point-in-time or survivorship-free.",
+    "Adjusted closes are retrospective total-return proxies; the exercise is forecast MSE, not a portfolio or trading-cost study.",
+    "Cross-sectional observations share dates and market shocks; no independent-row confidence interval is claimed.",
+    "One validation interval selects lambda and one later interval evaluates it; results are descriptive for this history and feature family.",
+    "The small feature set and omitted market-impact, fees, financing, taxes, and portfolio constraints preclude investment conclusions."
+  ]
+}

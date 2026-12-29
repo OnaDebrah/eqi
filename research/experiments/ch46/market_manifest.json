@@ -1,0 +1,15 @@
+{
+  "experiment_id": "C46-MKT-MEAS-01",
+  "generated_at_utc": "2026-12-12T22:05:52.545763+00:00",
+  "input_snapshot": "market-pilot-20261212T152702Z",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T152702Z/01_yahoo_finance_yfinance_SPY.json": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "datasets/raw/market-pilot-20261212T152702Z/06_yahoo_finance_yfinance_TLT.json": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "research/experiments/ch46/run_market_illustration.py": "dd20d9cb7d60acb520582d62fd1a43c5b326119c551a1b436572ec2f3dedf1eb"
+  },
+  "outputs": {
+    "market_metrics.json": "a74af26991dfac3d8ba30661f848123eeb49d2059c872d8559d18162fb464c96",
+    "market_metrics_table.tex": "4d6f68e71ffd710ab07bebf37005109adf09a81decbe84b06c3ddf692ef85e0f",
+    "market_wealth_drawdown.pdf": "42da7ce5540215635c97fa1f385eace021326ed61c45a19690b25a9b8474f52b"
+  }
+}

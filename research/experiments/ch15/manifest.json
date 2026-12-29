@@ -1,0 +1,26 @@
+{
+  "10_Industry_Portfolios_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/10_Industry_Portfolios_CSV.zip",
+    "sha256": "cee051709825e60cc38f2aff01c2dec52265aa7ea4a1fefa023a2c8114a5166e"
+  },
+  "Europe_3_Factors_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_CSV.zip",
+    "sha256": "a8615ddb136af22e47608f1f01249cc369878b2d6f3556427fa63e05d6ca782f"
+  },
+  "Europe_6_Portfolios_ME_BE-ME_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_6_Portfolios_ME_BE-ME_CSV.zip",
+    "sha256": "f76acebbe9eae10227ad2c50ff2cbfc36bde7968205104941522d3156b267713"
+  },
+  "F-F_Research_Data_Factors_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+    "sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618"
+  },
+  "Japan_3_Factors_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_3_Factors_CSV.zip",
+    "sha256": "b1e51fe866d4bd8ef0627247299ee13926ed7a6025f08c5570a7cba7d5bcafc7"
+  },
+  "Japan_6_Portfolios_ME_BE-ME_CSV.zip": {
+    "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Japan_6_Portfolios_ME_BE-ME_CSV.zip",
+    "sha256": "a964959833c406806a717d246e59c896e98dddc33b81c82082993cbf8bbadd4b"
+  }
+}

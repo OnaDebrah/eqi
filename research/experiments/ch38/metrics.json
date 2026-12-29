@@ -1,0 +1,121 @@
+{
+  "breakeven_delay_150bp": 173.3,
+  "capacity": {
+    "turnover_1": {
+      "aum_bn": 12.6,
+      "binding": "cap",
+      "net_1bn": 386.0,
+      "net_5bn": 373.0
+    },
+    "turnover_10": {
+      "aum_bn": 1.21,
+      "binding": "alpha",
+      "net_1bn": 33.0,
+      "net_5bn": -380.0
+    },
+    "turnover_3": {
+      "aum_bn": 4.2,
+      "binding": "cap",
+      "net_1bn": 335.0,
+      "net_5bn": 267.0
+    }
+  },
+  "impact_delta_free": 0.5094,
+  "impact_eta_fixed": 0.566,
+  "impact_eta_free": 0.562,
+  "impact_noise_sd": 0.3,
+  "impact_r2": 0.853,
+  "impact_rmse_fixed": 5.55,
+  "impact_rmse_free": 5.55,
+  "impact_rmse_linear": 11.53,
+  "impact_rmse_linear_scaled": 6.62,
+  "impactgrid": {
+    "p_1": 2.37,
+    "p_10": 7.5,
+    "p_250": 37.5,
+    "p_50": 16.77
+  },
+  "is": {
+    "immediate": {
+      "execution_bp": 10.38,
+      "fill_rate": 1.0,
+      "opportunity_bp": 0.0,
+      "sd_bp": 43.42,
+      "sd_execution_bp": 2.93,
+      "total_bp": 18.82
+    },
+    "patient": {
+      "execution_bp": -1.18,
+      "fill_rate": 0.47,
+      "opportunity_bp": 32.88,
+      "sd_bp": 104.58,
+      "sd_execution_bp": 1.25,
+      "total_bp": 37.33
+    },
+    "worked": {
+      "execution_bp": 8.42,
+      "fill_rate": 1.0,
+      "opportunity_bp": 0.0,
+      "sd_bp": 39.2,
+      "sd_execution_bp": 2.33,
+      "total_bp": 17.61
+    }
+  },
+  "is_identity_max_error": 1.1641532182693481e-10,
+  "selection_error_max": 0.0005,
+  "sharpe": {
+    "aum_0.1bn": 0.327,
+    "aum_0.5bn": 0.163,
+    "aum_1.0bn": 0.041,
+    "aum_2.0bn": -0.132
+  },
+  "sharpe_participation_at_2bn": 39.7,
+  "slicing_factor": 0.7497,
+  "slippage": {
+    "150_120": {
+      "mean_abs": 66.58,
+      "p95": 163.43,
+      "sd": 83.21
+    },
+    "150_30": {
+      "mean_abs": 33.43,
+      "p95": 82.14,
+      "sd": 41.6
+    },
+    "150_5": {
+      "mean_abs": 13.61,
+      "p95": 33.21,
+      "sd": 16.98
+    },
+    "300_120": {
+      "mean_abs": 133.57,
+      "p95": 325.34,
+      "sd": 166.41
+    },
+    "300_30": {
+      "mean_abs": 66.3,
+      "p95": 162.19,
+      "sd": 83.21
+    },
+    "300_5": {
+      "mean_abs": 27.25,
+      "p95": 66.98,
+      "sd": 33.97
+    },
+    "60_120": {
+      "mean_abs": 26.67,
+      "p95": 65.58,
+      "sd": 33.28
+    },
+    "60_30": {
+      "mean_abs": 13.32,
+      "p95": 32.52,
+      "sd": 16.64
+    },
+    "60_5": {
+      "mean_abs": 5.42,
+      "p95": 13.32,
+      "sd": 6.79
+    }
+  }
+}

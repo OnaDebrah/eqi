@@ -1,0 +1,22 @@
+{
+  "beta_ls": 0.05,
+  "crash_bear": -0.03198269380862062,
+  "crash_raw": -0.0012470544887797086,
+  "crash_scaled": 0.008191185561507774,
+  "cs_sharpe": 0.43,
+  "hold_12_sharpe": 0.46,
+  "leg_long_momentum": 12.2,
+  "leg_short_momentum": -6.86,
+  "longonly_sharpe": 0.72,
+  "lookback_12_momentum": 0.43,
+  "lookback_3_momentum": 0.13,
+  "mix_sharpe": 0.62,
+  "quantile10_sharpe": 0.08,
+  "raw_momentum_sharpe": 0.43,
+  "resid_crash_raw": -0.0012470544887797086,
+  "resid_crash_resid": 0.13962336663990715,
+  "resid_momentum_sharpe": 0.08,
+  "ts_cs_corr": 0.3568334133282982,
+  "ts_sharpe": 0.63,
+  "turnover_monthly_10bp": 0.43
+}

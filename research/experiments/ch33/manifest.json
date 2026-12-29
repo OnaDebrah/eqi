@@ -1,0 +1,36 @@
+{
+  "run_utc": "2026-12-29T09:01:21.882604+00:00",
+  "chapter": 33,
+  "experiments": [
+    "C33-CLUSTER-01",
+    "C33-HRP-01",
+    "C33-LINK-01",
+    "C33-STAB-01",
+    "C33-DENDRO-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch33/run.py",
+  "inputs": {
+    "research/experiments/ch33/run.py": "8ad0e5232480e74d3cc045de5e0a575fa69496f8eafa4c581d44d6b914e86aa7",
+    "research/experiments/ch33/protocol.md": "1dd132ecc48585d8cb7a996e575fad90b2360c0dbe67ae27701ae113186a0864",
+    "evoquant/python/evoquant/strategies/hrp.py": "a63b269ac7c9f334fc1e0639b4802dfd1effeeb913d2344df240a44069427bc5"
+  },
+  "outputs": {
+    "cluster.tex": "17b4613e48cc26aa5f2bde034d46d0dbecec917f9fa4aa50af7d01a9e8a3411e",
+    "dendro.tex": "3430836d014973316a3080a7ffc85e907e5ea4c0910f25817ffb5dc8b72c7419",
+    "dendrogram.pdf": "f80d75e6f95fdb06c665fd32fea849d887c50fd1db53e97dc0b8cf71fc777a6d",
+    "hrp.tex": "cf3b05ca6515671340248874d8c4c5b1fde21efa18d7be0b9a91480f9ee8017b",
+    "linkage.tex": "53707f20bae9eaf701e0a3b498479b75dc2445ab3611d4a788c02020e23b8016",
+    "market_hrp.pdf": "a37935527021f72f609f2b5f58e3471f56ce2b2f61e7e7a27bf01dcd3550f8ea",
+    "market_hrp_tree.pdf": "b34e91841a26d17e1868fdbc58498211535a416bf6ecc876e50088f79649d3fc",
+    "market_summary.tex": "7b695e08f6eaed34f4976b955ae7f06358a3fc8788cafb7475a670b062308b54",
+    "ordered.pdf": "aab551dd9bea7dea67f9fc2812db15c5ae3bbf3864fb720b800cb5da450683bb",
+    "stability.tex": "35e37dae3aa8b437ef94048d19724903cb4dc9f3bbf67c9b1f4db2851cbb2edb",
+    "weights.pdf": "b9abef71b347054c53bdca575ca21d028eb5ea361a6e821a7248ac9f46d68890"
+  }
+}

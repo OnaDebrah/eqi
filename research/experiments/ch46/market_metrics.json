@@ -1,0 +1,46 @@
+{
+  "experiment_id": "C46-MKT-MEAS-01",
+  "status": "exploratory_descriptive_market_data_illustration",
+  "source": "Yahoo Finance daily adjusted OHLCV bars, cached local snapshot",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "method": "SPY and TLT adjusted-close total-return proxies; fixed initial 60/40 capital allocation with buy-and-hold units; daily returns",
+  "annualization_periods": 252,
+  "zero_return_reference": "Sharpe ratios use a zero-return reference because no synchronized risk-free series is included; they are not cash-excess Sharpe estimates.",
+  "hac_method": "Horizon variance from sample autocovariances through lag 12; truncation is an estimator choice, not a confidence interval.",
+  "portfolio": {
+    "observations": 6132,
+    "start": "2002-07-31",
+    "end": "2026-12-11",
+    "cumulative_return": 7.159377496139008,
+    "cagr": 0.09009753414246546,
+    "annualized_arithmetic_mean": 0.09279259296552769,
+    "annualized_volatility": 0.11411459169775157,
+    "sharpe_zero_reference_iid": 0.8131527404602371,
+    "sharpe_zero_reference_hac12": 0.8752141255996596,
+    "max_drawdown": -0.28858550422711615
+  },
+  "benchmark_spy": {
+    "observations": 6132,
+    "start": "2002-07-31",
+    "end": "2026-12-11",
+    "cumulative_return": 11.04674635126427,
+    "cagr": 0.10769273024832704,
+    "annualized_arithmetic_mean": 0.11997312711484417,
+    "annualized_volatility": 0.18796687993157005,
+    "sharpe_zero_reference_iid": 0.6382673753935842,
+    "sharpe_zero_reference_hac12": 0.7564715293131837,
+    "max_drawdown": -0.5518946070685669
+  },
+  "active_vs_spy": {
+    "annualized_arithmetic_active_return": -0.027180534149316465,
+    "annualized_tracking_error_iid": 0.10543455095103145,
+    "information_ratio_iid": -0.2577953232990989
+  },
+  "limitations": [
+    "ETF proxies are not a client portfolio or a tested strategy; holdings, fees, taxes, financing, and trading costs are omitted.",
+    "Yahoo adjusted closes are retrospective total-return proxies, not point-in-time executable marks or institutional account valuations.",
+    "The 60/40 weights are fixed only at inception and drift; the benchmark comparison is descriptive and does not identify skill or causality.",
+    "The zero-return Sharpe reference is not a risk-free excess-return measure; daily square-root annualization assumes away serial dependence.",
+    "The HAC estimate truncates autocovariances at 12 lags and does not provide inferential uncertainty."
+  ]
+}

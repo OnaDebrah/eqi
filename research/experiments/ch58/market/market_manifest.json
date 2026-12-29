@@ -1,0 +1,21 @@
+{
+  "experiment_id": "C58-MKT-GRAPH-01",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T162009Z/01_yahoo_finance_yfinance_SPY.json": "d655ee0c774ed5cb8d456152ee85e706d377a62b16775cc42b6fa6fedcf1e443",
+    "datasets/raw/market-pilot-20261212T162009Z/04_yahoo_finance_yfinance_GOOG.json": "9fd84bd4ef82513ca9e432412dfbfd2b8bcdaf065e7d301ceafeb609eac77ebc",
+    "datasets/raw/market-pilot-20261212T162009Z/05_yahoo_finance_yfinance_GOOGL.json": "332e1a92b3864fa862d4162e883bf9fd555b81d43137f531eb33519ee5929186",
+    "datasets/raw/market-pilot-20261212T162009Z/06_yahoo_finance_yfinance_XOM.json": "254e05add810cfbcd7a9c6c5fb57a6411ccac013febaba2541b3e33490a6d780",
+    "datasets/raw/market-pilot-20261212T162009Z/07_yahoo_finance_yfinance_CVX.json": "bad4bce33d9941d1817524972537b44cf7c94253f0371b2f2afbd79883b2e46e",
+    "datasets/raw/market-pilot-20261212T162009Z/08_yahoo_finance_yfinance_WMT.json": "59ac615cf8b9b5abac66263480ca9ea0c0efb42c245e0f747da86336e40966b6",
+    "datasets/raw/market-pilot-20261212T162009Z/09_yahoo_finance_yfinance_TGT.json": "a0229af927148f6bbbd1dccd15b0b61edd6756ace125fc250796352e1861afcc",
+    "datasets/raw/market-pilot-20261212T162009Z/10_yahoo_finance_yfinance_JPM.json": "e8b64620261bb0068e7e2cea5422e210ce635c66487ef480a1585cfd66b60ed7",
+    "datasets/raw/market-pilot-20261212T162009Z/11_yahoo_finance_yfinance_BAC.json": "4ec7b3dc04562625a9bf1de342388daa60e69f9115b9cda7dcff5dc07e8aa03c",
+    "research/experiments/ch58/run_market.py": "133e3991d678e6708f08a654eefa909ac21134e1a2bf464be7b4348e05ebd3d9"
+  },
+  "outputs": {
+    "market_metrics.json": "82678f271ce5f6c6831d8442e70adfe0816319637b38275067a35dc27ba2b3e9",
+    "market_results_table.tex": "825c037c61c0b2a50999cf71234110e3ef48f9fff0566ad5c17b4a68783160fd",
+    "market_holdout.pdf": "790cc3728308ea64e3262655aa70ec6dc3e0ed2d867aadce70ed16432c78200d",
+    "market_graph.pdf": "027e52e3efb5e2314789802a23a116af2eb31a641b8f0d427a028e3361ce5f8c"
+  }
+}

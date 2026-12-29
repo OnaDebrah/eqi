@@ -1,0 +1,35 @@
+{
+  "run_utc": "2026-12-28T23:55:40.695813+00:00",
+  "chapter": 37,
+  "experiments": [
+    "C37-BOOK-01",
+    "C37-IMB-01",
+    "C37-SPREAD-01",
+    "C37-QUEUE-01",
+    "C37-FRAG-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch37/run.py",
+  "inputs": {
+    "research/experiments/ch37/run.py": "7f04dc1b38f78c69b10939dd14ee812666852e06ba41345c5571c55a09c922c9",
+    "research/experiments/ch37/protocol.md": "073bed5de50e92d4d5ddb44e45a74ce3e5a8550d1da5e3985183493113330aa9",
+    "evoquant/python/evoquant/strategies/microstructure.py": "6ff13249b4e6cf5c9de52aaa598a52385242c47c291a27cc3467099657ea0a69"
+  },
+  "outputs": {
+    "book.tex": "c2f90f03aa3111952adedd77705bc762aefb41bf51f87d8457f09c16dd62c5f7",
+    "depth.pdf": "2aefc1ae0c76d39149bc7ed48c877e096d03f4e0089c06c3a0d5c645caf8814e",
+    "fragmentation.tex": "84d91e78fd77fcfc6b85714e992a9bb49b8efa0a8b13e6ed36469b875cdd7a23",
+    "imbalance.pdf": "fe952f6ad4d6a00139efffd0deb57bcbdc56484b6a13ecc09df7c9abaf12e5df",
+    "imbalance.tex": "e15ce3b49243754e2acf9db5aecf26f2a95f2c4ad1fab6e4f1f68747b4414d52",
+    "market_illiq.pdf": "eb042cf497a418b070a2399b3d3637a2340373639c44f6930aaec6c64da42051",
+    "market_illiq_summary.tex": "e880fefeec4ae9a8eed822efb287c9ba4ac717dce1cf8db448211276ff5342fd",
+    "queue.pdf": "78d82227e02b4bcb8ef33dbe70d7b7fa72426259232fde330ff458f3b7ca8c82",
+    "queue.tex": "4b6171442899d033f0cff8b1bb37299e04bc684c4a6cc9dd33e8e73a87e46b00",
+    "roll.tex": "bb2b87090aeeb2e8d103faec3f5e0efc5cb54401191692351f7b475b6fc30649"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "experiment_id": "C39-MKT-VWAP-01",
+  "snapshot": "datasets/raw/chapter39-intraday-20261212",
+  "source_manifest_sha256": "61f264aee36018bc7945d44ea82ba8a13c1c1b101343774ae4a62361034a0e30",
+  "script_sha256": "4612caab3b4799fae5c3b40ff2eeb6f055568786dd226139f2d98de2f6c29392",
+  "outputs": {
+    "market_volume_profiles.pdf": "d9087812f9a17d8e5e0cb8e6828748363be6ffae2eafa94c6eeed3d09e61fa35",
+    "market_volume_profiles.tex": "0a91837d2f8096e03a23c4542e3a88547518d87d1dc7fc603f8a1587fbbe58bd",
+    "market_volume_profiles.json": "8e7787ba12ecc62eca1630acb97336faa542b7c0dcbef1ab31d37af8d1f5bb52"
+  }
+}

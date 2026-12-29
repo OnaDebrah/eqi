@@ -1,0 +1,57 @@
+{
+  "experiment_id": "C71-GOV-01",
+  "title": "Synthetic monitoring of model deterioration and release controls",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-12",
+  "execution_date": "2026-12-12",
+  "purpose": "Compare a pointwise residual limit with a cumulative drift detector under a known positive residual shift, then verify a deterministic model-version approval gate. This is a pedagogical simulation, not an estimate of regulatory compliance or investment performance.",
+  "data": {
+    "source": "Generated standard-normal residual sequences; no market, personal, client, or vendor data",
+    "replications": 300,
+    "periods_per_replication": 600,
+    "pre_shift_periods": 300,
+    "seed": 71041,
+    "shift_mean_in_standard_deviations": 0.75
+  },
+  "methods": {
+    "pointwise_3sigma": "One-sided alarm when the standardized residual exceeds 3.0; the rule is evaluated each period.",
+    "positive_cusum": "C_t=max(0,C_(t-1)+z_t-0.25), alarm at C_t >= 6.0; the rule is evaluated each period.",
+    "release_gate": "Accept only a model artifact hash present in the signed approved-version registry; reject an unregistered hash before activation."
+  },
+  "primary_outcomes": [
+    "pre-shift episode false-alarm rate",
+    "post-shift detection rate by end of horizon",
+    "mean detection delay among detected replications"
+  ],
+  "analysis": "The two sequential monitors receive the same residual path in each replication. A pre-shift false alarm is an alarm during the first 300 observations. Detection delay is measured from the first shifted observation; undetected runs are right-censored at 300 and excluded from the conditional mean, with detection rate reported separately. The release-gate check is deterministic and is not included in Monte Carlo uncertainty. No repeated-look correction or financial loss function is inferred.",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "The cumulative detector has a lower episode false-alarm rate than repeated one-sided 3-sigma testing over the 300-period baseline window.",
+      "analysis": "paired replication-level episode rates"
+    },
+    {
+      "id": "H2",
+      "claim": "The cumulative detector detects the specified +0.75 standard-deviation shift with higher probability or shorter conditional delay than the pointwise rule.",
+      "analysis": "paired detection rates and conditional delay; censoring reported"
+    },
+    {
+      "id": "H3",
+      "claim": "The release gate accepts the declared approved artifact and rejects every unregistered artifact in the fixture.",
+      "analysis": "deterministic invariant check"
+    }
+  ],
+  "limits": [
+    "Gaussian residuals, a single permanent mean shift, one-sided monitoring, and fixed thresholds omit real model and market complexity.",
+    "Thresholds are selected for illustration and are not calibrated for any institution or legal requirement.",
+    "Conditional delay is subject to right-censoring and is not a complete measure of monitoring quality.",
+    "The experiment tests neither fairness nor regulatory compliance; it only illustrates detection and release-control mechanics."
+  ],
+  "outputs": [
+    "research/experiments/ch71/replications.csv",
+    "research/experiments/ch71/results.json",
+    "research/experiments/ch71/results_table.tex",
+    "research/experiments/ch71/figure.tex"
+  ]
+}

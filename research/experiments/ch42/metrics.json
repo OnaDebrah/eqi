@@ -1,0 +1,303 @@
+{
+  "amdahl": {
+    "f_heavy": 0.9904588950199065,
+    "f_sum": 0.9747198077609025,
+    "implied_f_by_p": {
+      "2": 0.9698155969918616,
+      "3": 1.0044926004228327,
+      "4": 1.000897576543333,
+      "6": 0.9747198077609025,
+      "8": 0.9484143187695658
+    },
+    "speedup_at_4": 4.0108
+  },
+  "covariance": [
+    {
+      "n": 64,
+      "rank1_gflops": 1.998,
+      "rank1_ms": 0.276395,
+      "ratio": 4.4819,
+      "strided_gflops": 0.461,
+      "strided_iqr": 0.9203,
+      "strided_med_ms": 3.696533,
+      "strided_ms": 1.473171
+    },
+    {
+      "n": 128,
+      "rank1_gflops": 1.753,
+      "rank1_ms": 1.573688,
+      "ratio": 4.5346,
+      "strided_gflops": 0.314,
+      "strided_iqr": 1.2374,
+      "strided_med_ms": 16.540259,
+      "strided_ms": 6.286216
+    },
+    {
+      "n": 256,
+      "rank1_gflops": 0.941,
+      "rank1_ms": 8.259022,
+      "ratio": 4.4348,
+      "strided_gflops": 0.189,
+      "strided_iqr": 1.2585,
+      "strided_med_ms": 84.999985,
+      "strided_ms": 36.62672
+    }
+  ],
+  "covariance_max_abs_diff": 0.0,
+  "environment": {
+    "cache_line_bytes": "64",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "cpu": "Intel(R) Core(TM) i7-1068NG7 CPU @ 2.30GHz",
+    "flags": "-std=c++20 -march=native -O3 -Xpreprocessor -fopenmp -I/usr/local/opt/libomp/include -L/usr/local/opt/libomp/lib -lomp",
+    "logical_cores": "8",
+    "machine": "x86_64",
+    "memory_bytes": "34359738368",
+    "numpy": "2.5.5",
+    "openmp": true,
+    "physical_cores": "4",
+    "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+    "python": "3.15.2"
+  },
+  "ladder": {
+    "cpp_checksum": 0.504485816400367,
+    "cpp_o0_ns": 2438371.91015625,
+    "cpp_o3_ns": 212160.12109375,
+    "iqr_rel": 0.4966,
+    "n": 256,
+    "numpy_blas_ns": 11736.132819351042,
+    "numpy_checksum": 69792.36075492951,
+    "numpy_rows_ns": 527211.8710877293,
+    "python_lists_ns": 82399553.75029239,
+    "python_loop_ns": 822551497.7493731
+  },
+  "ladder_ns_by_run": [
+    229186.0,
+    263620.0,
+    838806.0,
+    212160.0,
+    377069.0
+  ],
+  "monte_carlo": {
+    "antithetic": {
+      "estimate": 8.923927485681691,
+      "paths_for_0.1pct": 699159.6369231832,
+      "rel_se": 0.00059125275344948,
+      "se": 0.005271631590814222,
+      "se_ratio": 0.5396700352328446,
+      "seconds_for_0.1pct": 0.17042030482629933
+    },
+    "loop": {
+      "median_ms": 1050.202400998387,
+      "paths": 20000,
+      "paths_per_s": 19043.948081804774,
+      "seconds_for_0.1pct": 126.05577581015906
+    },
+    "price": 8.916037278572539,
+    "vectorised": {
+      "estimate": 8.918304480938685,
+      "median_ms": 487.500409995846,
+      "paths": 2000000,
+      "paths_for_0.1pct": 2400599.6499402914,
+      "paths_per_s": 4102560.6522403583,
+      "rel_se": 0.0010955819572127617,
+      "se": 0.009768249572240447,
+      "seconds_for_0.1pct": 0.5851466567908882
+    }
+  },
+  "openmp": [
+    {
+      "omp_heavy_ms": 34.401512,
+      "omp_sum_ms": 15.750649,
+      "p": 1,
+      "std_heavy_ms": 37.288724,
+      "std_sum_ms": 14.627772,
+      "sum_ratio": 0.807
+    },
+    {
+      "omp_heavy_ms": 24.346644,
+      "omp_sum_ms": 7.347966,
+      "p": 2,
+      "std_heavy_ms": 23.583813,
+      "std_sum_ms": 6.860735,
+      "sum_ratio": 0.6813
+    },
+    {
+      "omp_heavy_ms": 25.616979,
+      "omp_sum_ms": 8.588101,
+      "p": 3,
+      "std_heavy_ms": 16.827902,
+      "std_sum_ms": 5.21613,
+      "sum_ratio": 0.3638
+    },
+    {
+      "omp_heavy_ms": 21.240908,
+      "omp_sum_ms": 4.187631,
+      "p": 4,
+      "std_heavy_ms": 13.38748,
+      "std_sum_ms": 4.159145,
+      "sum_ratio": 0.3288
+    },
+    {
+      "omp_heavy_ms": 23.188992,
+      "omp_sum_ms": 11.310988,
+      "p": 6,
+      "std_heavy_ms": 8.894513,
+      "std_sum_ms": 3.082058,
+      "sum_ratio": 0.1161
+    },
+    {
+      "omp_heavy_ms": 26.605878,
+      "omp_sum_ms": 15.715209,
+      "p": 8,
+      "std_heavy_ms": 7.152311,
+      "std_sum_ms": 2.331498,
+      "sum_ratio": 0.068
+    }
+  ],
+  "openmp_ratio_ranges": {
+    "omp_1": [
+      0.7683,
+      0.9287
+    ],
+    "omp_2": [
+      0.4692,
+      0.9337
+    ],
+    "omp_3": [
+      0.3365,
+      0.6074
+    ],
+    "omp_4": [
+      0.2944,
+      0.9932
+    ],
+    "omp_6": [
+      0.09,
+      0.2817
+    ],
+    "omp_8": [
+      0.0537,
+      0.2351
+    ]
+  },
+  "precision": {
+    "accumulation": {
+      "exact": 1.00000000003e+16,
+      "float32_naive": 1.0000000272564224e+16,
+      "kahan": 1.00000000003e+16,
+      "naive": 1e+16,
+      "numpy_pairwise": 1.0000000000299992e+16
+    },
+    "offset": {
+      "float32_two_pass": 65536.328125,
+      "naive": -12032.0,
+      "truth": 1.0,
+      "two_pass": 1.0001462082191839,
+      "welford": 1.0001462323610466
+    }
+  },
+  "threads": [
+    {
+      "heavy_ms": 36.223049,
+      "heavy_speedup": 1.0,
+      "p": 1,
+      "sum_bits_equal": true,
+      "sum_iqr": 0.1243,
+      "sum_med_ms": 18.262677,
+      "sum_ms": 13.943356,
+      "sum_speedup": 1.0
+    },
+    {
+      "heavy_ms": 20.609366,
+      "heavy_speedup": 1.9752,
+      "p": 2,
+      "sum_bits_equal": false,
+      "sum_iqr": 0.1391,
+      "sum_med_ms": 9.521157,
+      "sum_ms": 7.791551,
+      "sum_speedup": 1.9414
+    },
+    {
+      "heavy_ms": 15.573608,
+      "heavy_speedup": 2.9952,
+      "p": 3,
+      "sum_bits_equal": false,
+      "sum_iqr": 0.2501,
+      "sum_med_ms": 6.541578,
+      "sum_ms": 4.56576,
+      "sum_speedup": 3.0272
+    },
+    {
+      "heavy_ms": 11.649597,
+      "heavy_speedup": 4.3586,
+      "p": 4,
+      "sum_bits_equal": false,
+      "sum_iqr": 0.1607,
+      "sum_med_ms": 5.042849,
+      "sum_ms": 3.522832,
+      "sum_speedup": 4.0108
+    },
+    {
+      "heavy_ms": 7.874704,
+      "heavy_speedup": 5.7268,
+      "p": 6,
+      "sum_bits_equal": false,
+      "sum_iqr": 0.5719,
+      "sum_med_ms": 4.715873,
+      "sum_ms": 2.690768,
+      "sum_speedup": 5.3267
+    },
+    {
+      "heavy_ms": 6.732987,
+      "heavy_speedup": 6.4078,
+      "p": 8,
+      "sum_bits_equal": false,
+      "sum_iqr": 0.3371,
+      "sum_med_ms": 5.20987,
+      "sum_ms": 2.3723,
+      "sum_speedup": 5.8776
+    }
+  ],
+  "threads_by_run": [
+    [
+      1.0,
+      1.94,
+      2.99,
+      4.01,
+      5.47,
+      4.12
+    ],
+    [
+      1.0,
+      1.93,
+      3.03,
+      4.09,
+      5.03,
+      6.07
+    ],
+    [
+      1.0,
+      2.88,
+      3.96,
+      5.75,
+      7.71,
+      8.55
+    ],
+    [
+      1.0,
+      1.79,
+      3.05,
+      3.96,
+      5.18,
+      5.88
+    ],
+    [
+      1.0,
+      2.05,
+      2.97,
+      3.87,
+      5.33,
+      4.0
+    ]
+  ]
+}

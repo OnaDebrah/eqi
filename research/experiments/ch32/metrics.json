@@ -1,0 +1,17 @@
+{
+  "aversion_lambda5_gain": -0.97,
+  "ellipsoid_worst_mean": 0.0009652164286202982,
+  "inject_nominal_eta2": 5.26,
+  "inject_robust_eta2": 6.06,
+  "price_kappa008_ce": 6.34,
+  "price_kappa0_ce": 6.11,
+  "radius_best_in_sample": "0.000",
+  "radius_best_true": "0.008",
+  "scenario_ce": 6.12,
+  "scenario_worst_mean": -0.01446334762618268,
+  "walk_ellip_ce": 5.86,
+  "walk_ellip_sharpe": 0.52,
+  "walk_nominal_ce": 5.65,
+  "walk_nominal_sharpe": 0.5,
+  "weights_erc_like_norm": 0.487
+}

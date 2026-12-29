@@ -1,0 +1,102 @@
+{
+  "continuous": [
+    {
+      "n": 8,
+      "method": "projected",
+      "iterations": 105,
+      "excess": 1.1102230246251565e-16,
+      "gap": 9.400943236564319e-09,
+      "feasibility": 1.1102230246251565e-16,
+      "weight_error": 6.708467281679731e-09
+    },
+    {
+      "n": 8,
+      "method": "admm",
+      "iterations": 37,
+      "excess": 5.551115123125783e-17,
+      "gap": 7.32657520839275e-09,
+      "feasibility": 0.0,
+      "weight_error": 2.906542062586226e-09
+    },
+    {
+      "n": 8,
+      "method": "clarabel",
+      "iterations": 8,
+      "excess": 1.0134648675830249e-10,
+      "gap": 1.2691078685949944e-10,
+      "feasibility": 1.1102230246251565e-15,
+      "weight_error": 5.213829645800416e-10
+    },
+    {
+      "n": 32,
+      "method": "projected",
+      "iterations": 118,
+      "excess": 5.551115123125783e-17,
+      "gap": 9.148588983899041e-09,
+      "feasibility": 0.0,
+      "weight_error": 8.659962455470627e-09
+    },
+    {
+      "n": 32,
+      "method": "admm",
+      "iterations": 41,
+      "excess": 2.7755575615628914e-17,
+      "gap": 8.586208111945739e-09,
+      "feasibility": 0.0,
+      "weight_error": 3.208597276760372e-09
+    },
+    {
+      "n": 32,
+      "method": "clarabel",
+      "iterations": 7,
+      "excess": 6.516378270315926e-10,
+      "gap": 7.015262570969639e-10,
+      "feasibility": 1.1102230246251565e-15,
+      "weight_error": 9.213909357708161e-10
+    },
+    {
+      "n": 128,
+      "method": "projected",
+      "iterations": 104,
+      "excess": 5.898059818321144e-17,
+      "gap": 9.39139198830787e-09,
+      "feasibility": 0.0,
+      "weight_error": 9.145774108529348e-09
+    },
+    {
+      "n": 128,
+      "method": "admm",
+      "iterations": 39,
+      "excess": 1.0061396160665481e-16,
+      "gap": 8.241577210108871e-09,
+      "feasibility": 0.0,
+      "weight_error": 3.021197968883227e-09
+    },
+    {
+      "n": 128,
+      "method": "clarabel",
+      "iterations": 7,
+      "excess": 3.238931761684327e-10,
+      "gap": 5.04065448239462e-10,
+      "feasibility": 8.881784197001252e-16,
+      "weight_error": 1.654508821613554e-10
+    }
+  ],
+  "discrete": {
+    "qp_lower": -0.43297338060030344,
+    "sparse_value": -0.1464015208708359,
+    "pair": [
+      0,
+      6
+    ],
+    "first_weight": 0.6890010077680965,
+    "milp_value": 2.8,
+    "milp_weights": [
+      0.4,
+      -0.0,
+      0.6,
+      -0.0
+    ],
+    "enumeration": 2.8
+  }
+}

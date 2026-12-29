@@ -1,0 +1,43 @@
+{
+  "snapshot": "datasets/raw/chapter40-iex-quotes-20261211",
+  "session_date": "2026-12-11",
+  "summaries": {
+    "SPY": {
+      "valid_minute_quotes": 5,
+      "median_spread_bp": 0.5680607825032112,
+      "p90_spread_bp": 0.7377099673544514,
+      "median_bid_size_shares": 120.0,
+      "median_ask_size_shares": 480.0,
+      "median_spread_by_time_bp": {
+        "09:30": 0.5680607825032112
+      }
+    },
+    "EFA": {
+      "valid_minute_quotes": 5,
+      "median_spread_bp": 1.016828511870548,
+      "p90_spread_bp": 1.0170974099435284,
+      "median_bid_size_shares": 900.0,
+      "median_ask_size_shares": 4200.0,
+      "median_spread_by_time_bp": {
+        "09:30": 1.016828511870548
+      }
+    },
+    "DBC": {
+      "valid_minute_quotes": 5,
+      "median_spread_bp": 3.47282514325458,
+      "p90_spread_bp": 6.939145513602543,
+      "median_bid_size_shares": 1600.0,
+      "median_ask_size_shares": 2000.0,
+      "median_spread_by_time_bp": {
+        "09:30": 3.47282514325458
+      }
+    }
+  },
+  "method": "Valid uncrossed IEX quotes are sampled as the last quote per clock minute; time-of-day curve reports the median spread of minute snapshots per half-hour.",
+  "limitations": [
+    "IEX is a single exchange and not the consolidated US NBBO.",
+    "Top-of-book quotes omit depth, queue priority, hidden liquidity, latency and other venues.",
+    "One session is descriptive and cannot establish strategy performance or profitability.",
+    "No dealer orders, fills, fees, hedges or realized P&L are observed."
+  ]
+}

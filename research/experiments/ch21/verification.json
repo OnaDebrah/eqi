@@ -1,0 +1,33 @@
+{
+  "chapter": 21,
+  "standalone_pages": 33,
+  "page_scope": "Includes exercises, worked solutions and references",
+  "python_tests": 146,
+  "cpp_tests": 23,
+  "repository_validation": "pass",
+  "exercises_and_research_problems": 20,
+  "convergence_rows": 96,
+  "stopping_rows": 36,
+  "boundary_summary_rows": 1432,
+  "fine_reference_pairs": 3,
+  "deterministic_ledger_rerun": "All four CSV ledgers have identical SHA-256 across three completed executions",
+  "artifact_hash_verification": "All experiment manifest hashes match",
+  "experiment_invariants": "Finite errors, complete contract/grid coverage, exercise-rights ordering, error arithmetic, boundary ranges, nested fine-reference ordering",
+  "tex_errors_undefined_references_overfull_boxes": 0,
+  "visually_inspected_pdf_pages": [
+    1,
+    11,
+    17,
+    23,
+    30,
+    33
+  ],
+  "visual_scope": "Representative rendered pages inspected; convergence-axis tick crowding corrected and final page 17 reinspected",
+  "pdf_sha256": "a53c25ec5d1d82467615ce642f7aa6813650c6c09410928fb90d4b938b3e8d3c",
+  "independent_review": "pending",
+  "historical_validation": "not performed",
+  "primary_source_limitation": "Boyle 1986 original article not inspected; bibliographic details marked primary_text_pending",
+  "cpp_scope": "CRR and grouped trinomial European and grid-American scalar vanilla pricing",
+  "timing_claim": "None; node counts and asymptotic work/storage derived analytically",
+  "layout_adjustment": "Convergence x-axis tick labels simplified; all numerical ledgers unchanged"
+}

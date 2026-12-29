@@ -1,0 +1,259 @@
+{
+  "experiment_id": "C72-AUTONOMY-01",
+  "replications": 100,
+  "evaluation_months_per_replication": 120,
+  "transaction_cost_per_one_way_weight_turnover": 0.0005,
+  "risk_aversion": 4.0,
+  "maximum_weight": 0.6,
+  "maximum_monthly_one_way_turnover": 0.25,
+  "methods": {
+    "static_equal": {
+      "certainty_equivalent": {
+        "mean": 0.043743159605233964,
+        "ci95": [
+          0.0405676739487991,
+          0.0468896768267463
+        ]
+      },
+      "annualized_net_return": {
+        "mean": 0.05004261826507787,
+        "ci95": [
+          0.04693424685205585,
+          0.053331878369380414
+        ]
+      },
+      "annualized_volatility": {
+        "mean": 0.05599176400613693,
+        "ci95": [
+          0.055253251224000224,
+          0.05672879533697565
+        ]
+      },
+      "sharpe": {
+        "mean": 0.8934980568513771,
+        "ci95": [
+          0.8400807594301724,
+          0.9490849078447907
+        ]
+      },
+      "max_drawdown": {
+        "mean": -0.09089917996833854,
+        "ci95": [
+          -0.09687863701530738,
+          -0.08521529359181694
+        ]
+      },
+      "annualized_one_way_turnover": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "terminal_wealth": {
+        "mean": 1.644273590991431,
+        "ci95": [
+          1.58980786390819,
+          1.6964233132469135
+        ]
+      },
+      "feasible_rate": 1.0,
+      "mean_max_weight": 0.25,
+      "mean_max_monthly_turnover": 0.0
+    },
+    "constrained_mean_variance": {
+      "certainty_equivalent": {
+        "mean": 0.04107714796926363,
+        "ci95": [
+          0.03704799427665627,
+          0.04487439880768591
+        ]
+      },
+      "annualized_net_return": {
+        "mean": 0.05133648047728251,
+        "ci95": [
+          0.04740182170756512,
+          0.0552110388820941
+        ]
+      },
+      "annualized_volatility": {
+        "mean": 0.07125700392552527,
+        "ci95": [
+          0.06983206969254173,
+          0.0726914715075574
+        ]
+      },
+      "sharpe": {
+        "mean": 0.727366959757231,
+        "ci95": [
+          0.6707346726654492,
+          0.7840189680234801
+        ]
+      },
+      "max_drawdown": {
+        "mean": -0.12833471920563383,
+        "ci95": [
+          -0.1380881059948052,
+          -0.1194461116995614
+        ]
+      },
+      "annualized_one_way_turnover": {
+        "mean": 0.6396889610396665,
+        "ci95": [
+          0.6148723084527193,
+          0.6650556436655553
+        ]
+      },
+      "terminal_wealth": {
+        "mean": 1.6576010170842685,
+        "ci95": [
+          1.596714035897363,
+          1.7210691381512668
+        ]
+      },
+      "feasible_rate": 1.0,
+      "mean_max_weight": 0.593365217402028,
+      "mean_max_monthly_turnover": 0.2338099150226746
+    },
+    "ewma_adaptive": {
+      "certainty_equivalent": {
+        "mean": 0.04349897178934833,
+        "ci95": [
+          0.04013528321032269,
+          0.04682295023741695
+        ]
+      },
+      "annualized_net_return": {
+        "mean": 0.05087760906933518,
+        "ci95": [
+          0.04740890267471115,
+          0.054210927593042614
+        ]
+      },
+      "annualized_volatility": {
+        "mean": 0.0605946148258228,
+        "ci95": [
+          0.059761638787026325,
+          0.061404686975299036
+        ]
+      },
+      "sharpe": {
+        "mean": 0.8383132512586506,
+        "ci95": [
+          0.7841951999476954,
+          0.8926827509334568
+        ]
+      },
+      "max_drawdown": {
+        "mean": -0.10022062138939343,
+        "ci95": [
+          -0.10663794375420058,
+          -0.0940164816731902
+        ]
+      },
+      "annualized_one_way_turnover": {
+        "mean": 0.5920035122982086,
+        "ci95": [
+          0.5869008060486308,
+          0.597075260391298
+        ]
+      },
+      "terminal_wealth": {
+        "mean": 1.6553411303164418,
+        "ci95": [
+          1.601411400619725,
+          1.7086369845602922
+        ]
+      },
+      "feasible_rate": 1.0,
+      "mean_max_weight": 0.5187564926564058,
+      "mean_max_monthly_turnover": 0.1603368682012101
+    },
+    "bounded_autonomous": {
+      "certainty_equivalent": {
+        "mean": 0.04168398978751703,
+        "ci95": [
+          0.038190637295563996,
+          0.04516650869598654
+        ]
+      },
+      "annualized_net_return": {
+        "mean": 0.05009373872921621,
+        "ci95": [
+          0.04650439631798633,
+          0.053424237000646184
+        ]
+      },
+      "annualized_volatility": {
+        "mean": 0.0646082193789623,
+        "ci95": [
+          0.06355112006150673,
+          0.06569099782223785
+        ]
+      },
+      "sharpe": {
+        "mean": 0.7801259124194664,
+        "ci95": [
+          0.7240229343995059,
+          0.8359882792412567
+        ]
+      },
+      "max_drawdown": {
+        "mean": -0.11366819458392326,
+        "ci95": [
+          -0.12165296239720315,
+          -0.10558215398858062
+        ]
+      },
+      "annualized_one_way_turnover": {
+        "mean": 0.6388402955691849,
+        "ci95": [
+          0.602692455747229,
+          0.6762553857393232
+        ]
+      },
+      "terminal_wealth": {
+        "mean": 1.63963646266124,
+        "ci95": [
+          1.5837888065104913,
+          1.6921944516128524
+        ]
+      },
+      "feasible_rate": 1.0,
+      "mean_max_weight": 0.583423565957541,
+      "mean_max_monthly_turnover": 0.25
+    }
+  },
+  "paired_ce_differences": {
+    "constrained_mean_variance_minus_static_equal": {
+      "mean": -0.0026660116359703253,
+      "ci95": [
+        -0.005087730352108073,
+        -0.00019185496635284674
+      ]
+    },
+    "ewma_adaptive_minus_static_equal": {
+      "mean": -0.0002441878158856203,
+      "ci95": [
+        -0.0017157913994568718,
+        0.001233400219789848
+      ]
+    },
+    "bounded_autonomous_minus_static_equal": {
+      "mean": -0.0020591698177169263,
+      "ci95": [
+        -0.0039792701662617735,
+        -0.00010066995604286607
+      ]
+    },
+    "bounded_autonomous_minus_ewma_adaptive": {
+      "mean": -0.0018149820018313067,
+      "ci95": [
+        -0.003276723205285819,
+        -0.00043639164183133347
+      ]
+    }
+  },
+  "all_feasible": true,
+  "interpretation": "Synthetic allocation simulation only; not market data, live performance, or evidence that general AI autonomy adds value."
+}

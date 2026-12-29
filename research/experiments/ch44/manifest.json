@@ -1,0 +1,20 @@
+{
+  "experiment_id": "C44-SEARCH-01",
+  "status": "executed; synthetic objective only",
+  "run_date": "2026-12-11",
+  "repetitions": 500,
+  "budget_per_method": 24,
+  "master_seed": 440000,
+  "python": "3.15.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "repeat_run_hash_match": true,
+  "inputs": {
+    "protocol_sha256": "51af76f2238e0fc90422fa7e445812c8faf97cc4dd9cbc4b711e6c9ca715a8d0",
+    "script_sha256": "24d81ce73c5a2c7985aef7c15e660c820e7cd261b7971e883e724cedc25242a2"
+  },
+  "outputs": {
+    "results.json_sha256": "4c0e631087d6e91c5c0d3440b765da11830f4676afc641e13c8dce50818f4f96"
+  },
+  "external_data": false,
+  "scope": "equal-budget search comparison on one known synthetic surface; no strategy-performance inference"
+}

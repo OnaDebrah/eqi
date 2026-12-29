@@ -1,0 +1,29 @@
+{
+  "experiment_id": "C64-SCM-01",
+  "chapter": 64,
+  "title": "Confounding, adjustment, and intervention in a synthetic structural causal model",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-11",
+  "execution_date": "2026-12-11",
+  "question": "How do observational association, measured-confounder adjustment, and randomized intervention differ when treatment assignment depends on a common cause?",
+  "evidence_grade": "E3 synthetic methods illustration; not market evidence",
+  "data_source": "Generated data only; no market, personal, or policy data",
+  "data_generating_process": {
+    "replications": 500,
+    "observations_per_replication": 1000,
+    "seed": 6401,
+    "confounded_arm": "U~Bernoulli(0.5); X~Bernoulli(logit^{-1}(-0.5+1.5U)); Y=1.5X+2U+epsilon, epsilon~Normal(0,1)",
+    "randomized_arm": "U~Bernoulli(0.5); X~Bernoulli(0.5), independent of U; Y=1.5X+2U+epsilon, epsilon~Normal(0,1)",
+    "true_average_treatment_effect": 1.5,
+    "estimators": ["unadjusted difference in means", "OLS adjustment for observed U", "unadjusted difference in randomized arm"]
+  },
+  "primary_outcomes": ["replication mean of each estimate", "replication standard deviation", "95% percentile interval across replications", "absolute bias from the known ATE"],
+  "hypotheses": [
+    "H1: the confounded unadjusted association is upward biased relative to the known ATE.",
+    "H2: adjustment for the observed common cause has smaller absolute bias than the unadjusted association.",
+    "H3: randomized assignment has smaller absolute bias than the confounded unadjusted association."
+  ],
+  "analysis_plan": "Compute each estimator separately within each replication. Report means, standard deviations, percentile intervals, and absolute bias. No tuning or exclusions. The interval describes replication variability, not uncertainty about the stipulated synthetic data-generating process.",
+  "artifacts": ["run_scm.py", "results.json", "replications.csv", "figure.tex"]
+}

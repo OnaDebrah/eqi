@@ -1,0 +1,46 @@
+{
+  "experiment_id": "C52-KERNEL-01",
+  "protocol_version": "1.0",
+  "registered_utc": "2026-12-11T13:05:00Z",
+  "status": "aborted_no_results",
+  "execution_note": "Initial simplified SMO implementation reached its iteration cap before emitting results. No result file was produced and no test metrics were inspected. Retained as an aborted pilot; confirmatory run is registered separately with a constrained quadratic-program solver.",
+  "question": "How do linear and RBF-kernel support vector classifiers compare as predictor dimension rises and the label boundary shifts?",
+  "estimand": "Mean held-out balanced accuracy difference (RBF minus linear) across independent synthetic replications, after validation-only hyperparameter selection.",
+  "data_source": "Synthetic only; no market dataset accessed.",
+  "generator": {
+    "replications": 5,
+    "seed": 520052,
+    "dimensions": [6, 32],
+    "regimes": ["stationary", "shifted"],
+    "n_train": 180,
+    "n_validation": 90,
+    "n_test": 120,
+    "signal": "label is sign(x1*x2 + 0.45*x3 + epsilon), where epsilon is N(0,0.25^2); x4...xp are noise predictors",
+    "label_flip_probability": 0.08,
+    "shift": "After training, negate the coefficient on x3 in validation and test; the interaction term remains unchanged."
+  },
+  "models": {
+    "linear_svm": {"C_grid": [0.1, 1.0, 10.0]},
+    "rbf_svm": {"C_grid": [0.1, 1.0, 10.0], "gamma_grid": "[1/p, 4/p]"},
+    "selection": "highest validation balanced accuracy; ties choose smaller C, then smaller gamma"
+  },
+  "primary_metric": "test balanced accuracy",
+  "hypotheses": [
+    "H1: In the stationary regime with p=6, validation-selected RBF has higher mean test balanced accuracy than validation-selected linear SVM.",
+    "H2: The RBF advantage is smaller at p=32 than at p=6 because added irrelevant dimensions dilute pairwise distance information.",
+    "H3: Both models lose balanced accuracy under the post-training regime shift; the shift effect is estimated separately by dimension."
+  ],
+  "uncertainty": "Paired replication-level differences; report mean, standard deviation, and t-based 95% interval with 4 degrees of freedom. Small replication count makes intervals descriptive and imprecise.",
+  "constraints": [
+    "Generate all rows and labels before model fitting; split by ordered synthetic time blocks.",
+    "Fit scaling on training rows only and reuse it for validation and test.",
+    "Choose C and gamma on validation balanced accuracy only; do not tune on test.",
+    "No claims about real-market prediction or investment returns.",
+    "Stop and report solver nonconvergence; do not silently substitute a different model."
+  ],
+  "limitations_declared_in_advance": [
+    "Synthetic labels, Gaussian features, one controlled regime shift, and small replication count.",
+    "Exact kernel matrices are used; large-n scalability is addressed analytically and not benchmarked here.",
+    "Balanced accuracy is a classification measure, not portfolio utility; costs and trading are outside scope."
+  ]
+}

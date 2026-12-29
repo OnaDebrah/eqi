@@ -1,0 +1,77 @@
+{
+  "experiment_id": "C72-AUTONOMY-01",
+  "title": "Equal-budget comparison of static, optimized, adaptive and bounded-autonomous allocation",
+  "status": "executed",
+  "registered_before_execution": true,
+  "registration_date": "2026-12-12",
+  "execution_date": "2026-12-12",
+  "purpose": "Test whether a bounded policy-selection layer adds value over fixed, conventional optimized, and adaptive portfolio rules in a known synthetic market with alpha decay and rotating dependence. This study tests a narrow allocation loop, not an end-to-end investment firm or general artificial intelligence.",
+  "data": {
+    "source": "Generated synthetic monthly strategy-return panels; no market, personal, proprietary, or vendor data",
+    "replications": 100,
+    "periods_per_replication": 180,
+    "initial_training_periods": 60,
+    "strategies": 4,
+    "seed": 72019,
+    "units": "monthly decimal simple returns"
+  },
+  "methods": {
+    "static_equal": "Equal allocation to four strategy sleeves; no learned parameters.",
+    "constrained_mean_variance": "Trailing 60-month sample mean and 60/40 diagonal-shrunk covariance; 30 projected-gradient steps using proportional rescaling onto the common long-only, 0.60 concentration and 0.25 one-way turnover limits.",
+    "ewma_adaptive": "Softmax allocation from trailing 24-month EWMA means, decay 0.94 and temperature 0.02; same common constraints.",
+    "bounded_autonomous": "Select monthly among the four preapproved playbooks using each shadow portfolio's trailing 24-month net certainty equivalent. Selection uses only prior shadow results; code, objective, candidate set, and common portfolio constraints cannot be changed by the selector. Switching turnover is charged to the selected portfolio."
+  },
+  "primary_outcome": "Mean net annualized certainty-equivalent return during months 60-179, with risk aversion 4, over 100 paired synthetic replications.",
+  "secondary_outcomes": [
+    "annualized net return",
+    "annualized volatility",
+    "Sharpe ratio",
+    "maximum drawdown",
+    "annualized one-way turnover",
+    "constraint feasibility"
+  ],
+  "cost_and_constraints": {
+    "transaction_cost_per_one_way_weight_turnover": 0.0005,
+    "long_only": true,
+    "fully_invested": true,
+    "maximum_weight": 0.6,
+    "maximum_one_way_turnover_per_month": 0.25,
+    "risk_aversion": 4.0
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "claim": "The EWMA-adaptive allocator has higher mean net certainty equivalent than static equal allocation under the declared alpha-decay and regime process.",
+      "analysis": "paired replication-level CE difference and bootstrap interval"
+    },
+    {
+      "id": "H2",
+      "claim": "Bounded autonomous policy selection has higher mean net certainty equivalent than the EWMA-adaptive allocator.",
+      "analysis": "paired replication-level CE difference and bootstrap interval"
+    },
+    {
+      "id": "H3",
+      "claim": "The bounded autonomous selector incurs greater one-way turnover than static equal allocation.",
+      "analysis": "paired annualized turnover difference"
+    },
+    {
+      "id": "H4",
+      "claim": "Every method stays long-only, fully invested, under the 0.60 sleeve cap, and within the per-period turnover limit.",
+      "analysis": "deterministic monthly invariant checks"
+    }
+  ],
+  "analysis": "The four methods share each replication's return panel and information clock. Every parameter and common constraint is fixed before evaluation. The first 60 observations provide initial information; evaluation is months 60-179. Net monthly return deducts 5 basis points per unit of one-way weight turnover, defined as one-half the L1 weight change. Annualized CE is 12*(mean monthly net return - 0.5*4*sample monthly variance). Bootstrap resampling uses paired replications as units with 4000 draws and fixed seed. No method observes period-t returns before selecting period-t weights.",
+  "limits": [
+    "A known synthetic return process does not estimate investable performance or test human/organizational autonomy.",
+    "Only one alpha-decay path, regime structure, cost, horizon, and candidate set are used.",
+    "Shadow portfolio selection is a simple meta-policy and not a generative language-model agent.",
+    "Bootstrap intervals quantify Monte Carlo variation in this generator, not uncertainty over real financial markets.",
+    "Results do not establish that the selector's bounded permissions or controls are sufficient for production."
+  ],
+  "outputs": [
+    "research/experiments/ch72/replications.csv",
+    "research/experiments/ch72/results.json",
+    "research/experiments/ch72/results_table.tex",
+    "research/experiments/ch72/figure.tex"
+  ]
+}

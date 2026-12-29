@@ -1,0 +1,35 @@
+{
+  "experiment_id": "C49-FEATURE-01",
+  "chapter": 49,
+  "title": "Raw, first-differenced, and fractionally differenced signal features",
+  "status": "exploratory_completed",
+  "registered_before_execution": true,
+  "directional_hypotheses_preregistered": false,
+  "scope_note": "This initial run registered the DGP, splits, estimator, metrics, and seed before execution, but did not record directional hypotheses. It is retained as an exploratory pilot; directional claims are tested only in C49-FEATURE-02.",
+  "purpose": "Compare out-of-sample predictive performance of three representations of a nonstationary synthetic price-like series when a persistent latent state predicts the next outcome.",
+  "data": {
+    "type": "synthetic_only",
+    "replications": 300,
+    "observations_per_replication": 1600,
+    "latent_state": "stationary AR(1) with phi=0.98 and unit unconditional variance",
+    "observed_log_level": "random walk with increments equal to latent state plus independent measurement noise with standard deviation 0.5",
+    "target": "next-step outcome y_(t+1)=0.01*z_t+epsilon_(t+1); epsilon standard deviation 0.02, independent",
+    "representations": ["raw log level", "first difference", "fractional difference d=0.4, threshold=1e-4, maximum lag=250"]
+  },
+  "protocol": {
+    "seed": 490049,
+    "training_feature_times": "250 through 999 inclusive",
+    "test_feature_times": "1000 through 1498 inclusive",
+    "estimator": "Univariate OLS with intercept; training-only standardization; no refitting on test",
+    "primary_outcome": "Test mean squared prediction error per replication",
+    "secondary_outcomes": ["test correlation", "MSE relative to training-mean baseline"],
+    "summary": "Replication means, medians, central 95 percent Monte Carlo percentile intervals, and paired MSE differences against the raw-level model",
+    "exclusions": "No replication exclusions; feature warm-up fixed at 250; non-finite output counted as an error."
+  },
+  "limitations": [
+    "Synthetic stationary latent AR signal and stylized integrated price-like series; no market data or market calibration.",
+    "A single feature and univariate linear model; no feature search, execution, transaction costs, or cross-sectional panel.",
+    "The experiment assesses predictive MSE under this generator only; it does not establish investable return."
+  ],
+  "artifacts": ["run_feature_experiment.py", "results.json"]
+}

@@ -1,0 +1,14 @@
+{
+  "experiment_id": "C61-MKT-TIMING-01",
+  "inputs": {
+    "datasets/raw/chapter61-alpaca-news-2026/alpaca_news_AAPL_GOOG.json": "e6c1be1f95dfa973014155c82e64e4fdac49b73d53125600a3c0877f76bc8598",
+    "datasets/raw/chapter61-alpaca-news-2026/manifest.json": "156bcb8e2d9ce2998aafb6c43d837973853fadfb76056ee46b3333ffeaafae46",
+    "datasets/raw/market-pilot-20261212T144617Z/01_yahoo_finance_yfinance_AAPL.json": "0bacb11f40069973781e4f03ddda20b08a728bbd87be70ae16e368e7e930c551",
+    "datasets/raw/market-pilot-20261212T162009Z/04_yahoo_finance_yfinance_GOOG.json": "9fd84bd4ef82513ca9e432412dfbfd2b8bcdaf065e7d301ceafeb609eac77ebc",
+    "research/experiments/ch61/run_market_illustration.py": "a74a123a1967eacfaf883eb4de021820438a67127e598eebc30873d14b5172d6"
+  },
+  "outputs": {
+    "news_alignment_metrics.json": "022e3c3da2fb46f356b84cf5d948083dc40c297a6795f0197ab142f04956f221",
+    "news_coverage_and_time.pdf": "f0cbcda7114609c8b394892cd7cd0bb26271ab7f6afba3e4b727c68f48b2948f"
+  }
+}

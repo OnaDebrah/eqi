@@ -1,0 +1,29 @@
+{
+  "stable": {
+    "acceptance": 0.9166666666666666,
+    "ungated_mean": 0.1938916669282001,
+    "gated_mean": 0.1834997139422224,
+    "ungated_se": 0.01319219506471234,
+    "gated_se": 0.014776893263754127,
+    "ungated_loss": 0.03333333333333333,
+    "gated_loss": 0.03333333333333333
+  },
+  "independent": {
+    "acceptance": 0.0,
+    "ungated_mean": -0.019938144507909466,
+    "gated_mean": 0.0,
+    "ungated_se": 0.01906600827295225,
+    "gated_se": 0.0,
+    "ungated_loss": 0.5666666666666667,
+    "gated_loss": 0.0
+  },
+  "break": {
+    "acceptance": 0.9166666666666666,
+    "ungated_mean": 0.03764218047128314,
+    "gated_mean": 0.03805632929105744,
+    "ungated_se": 0.009240846850860403,
+    "gated_se": 0.00916824637541576,
+    "ungated_loss": 0.2833333333333333,
+    "gated_loss": 0.25
+  }
+}

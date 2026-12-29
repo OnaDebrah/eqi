@@ -1,0 +1,19 @@
+{
+  "composite_mdd": -0.06289484437437609,
+  "composite_sharpe": 1.0167073872798966,
+  "gross_composite": 1.7,
+  "longonly_beta": 0.99,
+  "longonly_sharpe": 0.24,
+  "ls_beta": -0.01,
+  "net_composite": 1.02,
+  "regime_decay_second": 0.86,
+  "regime_premia": 1.02,
+  "sector_neutral_sharpe": 0.48,
+  "sector_raw_share": 14.2,
+  "sector_raw_sharpe": 1.02,
+  "single_lowvol": -0.01,
+  "single_size": 0.15,
+  "single_value": 0.45,
+  "turnover_monthly": 2.39,
+  "weights_invvol": 0.99
+}

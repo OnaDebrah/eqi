@@ -1,0 +1,13 @@
+{
+  "max_heston_quadrature_difference": 2.407485322208913e-10,
+  "heston_atm_reference": 8.43821524010199,
+  "garch_start_failures": 0,
+  "calibration_failures": 0,
+  "garch_worked_h": [
+    0.0001,
+    0.000124,
+    0.0001216,
+    0.00011144
+  ],
+  "sabr_atm_example": 0.1744143521629607
+}

@@ -1,0 +1,30 @@
+{
+  "chapter": 19,
+  "standalone_pages": 31,
+  "page_scope": "Includes exercises, worked solutions and references",
+  "python_tests": 135,
+  "cpp_tests": 21,
+  "repository_validation": "pass",
+  "exercises_and_research_problems": 20,
+  "independent_calibration_panels": 640,
+  "independent_barrier_batches": 80,
+  "paths_per_batch": 1024,
+  "shared_fine_paths": 81920,
+  "barrier_batch_grid_rows": 320,
+  "deterministic_ledger_rerun": "Both CSV ledgers have identical SHA-256 across two executions",
+  "experiment_invariants": "Probability bounds, nested endpoint monotonicity, paired differences, distinct panel seeds",
+  "artifact_hash_verification": "all manifest hashes match",
+  "tex_errors_undefined_references_overfull_boxes": 0,
+  "visually_inspected_pdf_pages": [
+    1,
+    8,
+    17,
+    21,
+    31
+  ],
+  "visual_scope": "Representative rendered pages inspected for layout and readability",
+  "pdf_sha256": "ea41b148965ebb89f56c2028c46ad02ecbe23a5d4d7928f8f63b8cdef85ff779",
+  "independent_review": "pending",
+  "historical_validation": "not performed",
+  "cpp_scope": "exact log transition and scalar lower-bridge probability"
+}

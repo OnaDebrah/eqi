@@ -1,0 +1,43 @@
+{
+  "chapter": 70,
+  "experiments": [
+    "C70-FAULT-01",
+    "C70-PRETRADE-01",
+    "C70-RECON-01",
+    "C70-MONITOR-01",
+    "C70-LATENCY-01"
+  ],
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch70/run.py",
+  "replications": 50,
+  "steps_per_day": 390,
+  "seed_base": 7000,
+  "controls": {
+    "dedupe": true,
+    "pretrade": true,
+    "max_order_notional": 500000.0,
+    "max_position": 50000.0,
+    "price_collar": 0.02,
+    "kill_drawdown": 2000.0,
+    "stale_threshold_steps": 5
+  },
+  "outputs": [
+    "fault.pdf",
+    "fault.tex",
+    "fault_metrics.json",
+    "gates.pdf",
+    "latency.pdf",
+    "latency.tex",
+    "latency_metrics.json",
+    "lifecycle.pdf",
+    "monitor.pdf",
+    "monitor.tex",
+    "monitor_metrics.json",
+    "pretrade.pdf",
+    "pretrade.tex",
+    "pretrade_metrics.json",
+    "recon.pdf",
+    "recon.tex",
+    "recon_metrics.json",
+    "recorded_fault.tex"
+  ]
+}

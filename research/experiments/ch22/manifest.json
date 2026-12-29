@@ -1,0 +1,36 @@
+{
+  "run_utc": "2026-12-10T14:50:56.050164+00:00",
+  "git_head": "ec02fa96092ddb7eb138df7c6ed6cf82cdf9f147",
+  "worktree_status": "omitted",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "machine": "x86_64",
+  "processor": "i386",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch22/run.py",
+  "inputs": {
+    "research/experiments/ch22/run.py": "f05008ebde9a8c28fd725a2af894a1a4dcf983c2c421ee043efecfbd83774187",
+    "research/experiments/ch22/protocol.md": "d7fda8bb956f2348d842bbfbdf3dcb6fd7f2b829c99c7f29ee2b2df059e90396",
+    "evoquant/python/evoquant/pricing/volatility.py": "afcf4caed596612883204439ae67cc496616dd638bd48d6e49cceff634f8b312"
+  },
+  "outputs": {
+    "research/experiments/ch22/calibration.csv": "4b67d7519658f355425d2794e73030824112d970624bf3277470e6b57685b768",
+    "research/experiments/ch22/calibration_quotes.csv": "ea03b2e3777c4aaa34fa863d61cb5d89f229f8ac753fdd04877f8a3e2cc5fc96",
+    "research/experiments/ch22/calibration_table.tex": "d299288d8c912a062825efeef4595341c09ba2001da3c03c56af34e1cd0c2982",
+    "research/experiments/ch22/forecast.pdf": "29e4e0bb7393a4060bf24543783a1e2d5594d453f910fe2381cedadb752be6e5",
+    "research/experiments/ch22/forecast_summary.csv": "c064fb565bd4ba0e255bd53b4be12285bb2ee786adfeb89d1a9d835f66a0a792",
+    "research/experiments/ch22/forecast_table.tex": "0cf344cd8dd539b077f3ffa12ec6ac7b72c67fbb00f510077cbad7657839f8f7",
+    "research/experiments/ch22/forecasts.csv": "4792168620aedcb2ad627645079ea6428711933f52c04122731ed4c40f01b574",
+    "research/experiments/ch22/garch_fits.csv": "3dfa702b50404e1816d136c8e90bbb56e44567baaa15516e7cec274708a26957",
+    "research/experiments/ch22/metrics.json": "cbcacf3a0e20753e59484c708940c4985e17a649b3fa518b2235cc246c998aa6",
+    "research/experiments/ch22/persistence.pdf": "5326fd1c807bbc94e1177828d90e25ac8d227bf31ff1a9948b1ff02bbfa944bd",
+    "research/experiments/ch22/price_table.tex": "0c536ae4a8a342bfce6514954351de06d46f3539c08190abf8f098e4f4810d7c",
+    "research/experiments/ch22/prices.csv": "f592340a775b3052349575c1877b7f4129aaa6f23ddcf8520e741c1a0f8c23b3",
+    "research/experiments/ch22/sabr.pdf": "6f99da589fe4e70a6a600b5d966ae783c3f0e2e40dbc517a7eb005780fcb6a86",
+    "research/experiments/ch22/simulation.csv": "3b8770b328ea96675e38b76b10f72f1ddced6fc01ce5fa303a9b3914597a7c7c",
+    "research/experiments/ch22/simulation_table.tex": "ab7f5d890fd52a594321f73e590a3e9b94ef3e60f5f2756acc9e920ade643a00",
+    "research/experiments/ch22/smiles.pdf": "160b6f20a8a1b9fa7b91a3b7d28fc608cc4d0b52096ed32ee3b5aaa79045de99"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "run_utc": "2026-12-11T13:31:04.250221+00:00",
+  "chapter": 51,
+  "experiments": [
+    "C51-TREE-01",
+    "C51-FOREST-01",
+    "C51-BOOST-01",
+    "C51-IMPORT-01",
+    "C51-FAIL-01"
+  ],
+  "git_head": "5074e405702dbcdea877a9e88b824ac49a9a33ad",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "seed": 510000,
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch51/run.py",
+  "panel": {
+    "dates": 100,
+    "assets": 150,
+    "features": 10,
+    "train_rows": 9000,
+    "val_rows": 3000,
+    "test_rows": 3000,
+    "target_sd": 2.4945963863556906,
+    "variance_explained_ceiling": 0.35722435394814234
+  },
+  "inputs": {
+    "research/experiments/ch51/run.py": "28cc473c20781a4c41be908b79cd8d9f40caa94ba23562039a025a3b1a91cf87",
+    "research/experiments/ch51/protocol.md": "574192cd9239dda4d7cc4b7bdf00bd2a4dc60de40bf654be484d5d5bff902ae7",
+    "evoquant/python/evoquant/ml/trees.py": "71896be8417584161ce1cdc1e5a79267cde7874c94bb97485455fdd63413df9d"
+  },
+  "outputs": {
+    "boost.tex": "6e15a59fa34b9c15836bc89cf85db2672a6d5a7d39ad110a2f1177536aadd9f5",
+    "boosting.pdf": "fdd387ea36eea4e278e8b85d8c0dca512d2a3c071e6179455ec7aecf3df2d1bd",
+    "depth.pdf": "d7c82767eddebe9bf3986a51af00e74c18940aa8fd51e073610f2f3d03ac8872",
+    "failure.tex": "6fd1ec7b3e974d6ed3f897db7f640c4e7d86daa8bf1a1d512cde481c2efe3595",
+    "forest.tex": "052165f0fb63869b5509d45bfa65aaebc65fe1036f2aa3313881de5a951fdc6b",
+    "forest_models.tex": "8b73ce0d630884efb0a4ac18f31055cfe822d0d71e2fd43d5afcdcd575736db4",
+    "importance.pdf": "c1a8ddf77b04e8a163b5e27c677afe9f101a1233baff2d037a469fb1f5446bb9",
+    "importance.tex": "76f68eea9ed0c87af6ad83057228147c61b87a86b7e23254101f2cd69de21d6e",
+    "models.tex": "63510ad68998a8d6c5a9a520e82db9ab26e0d063f10e69911e5baadbd847e27d",
+    "pd.pdf": "08fd9e729656f74af38c1000e2793af9ac624480d26ac4980fc81852658073fe",
+    "pd.tex": "24c68bdca0ee1e03f0f1f84035321d44100af9755d6d8947a8639281ec9323df",
+    "tree.tex": "af781123694efb79bc2a2c4bb88b41aa7d60e324a8a33a3cb28b66dd2cb338c9"
+  }
+}

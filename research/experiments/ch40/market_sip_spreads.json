@@ -1,0 +1,55 @@
+{
+  "snapshot": "datasets/raw/chapter40-sip-quotes-20261211",
+  "session_date": "2026-12-11",
+  "summaries": {
+    "SPY": {
+      "valid_minute_quotes": 5,
+      "median_spread_bp": 0.5680607825032112,
+      "p90_spread_bp": 0.7377099673544514,
+      "median_bid_size_shares": 120.0,
+      "median_ask_size_shares": 480.0,
+      "median_spread_by_time_bp": {
+        "09:30": 0.5680607825032112,
+        "09:31": 0.5680527152914625,
+        "09:32": 0.5682221748714724,
+        "09:33": 0.8507018290097706,
+        "09:34": 0.5674805283238558
+      }
+    },
+    "EFA": {
+      "valid_minute_quotes": 5,
+      "median_spread_bp": 1.016828511870548,
+      "p90_spread_bp": 1.0170974099435284,
+      "median_bid_size_shares": 900.0,
+      "median_ask_size_shares": 4200.0,
+      "median_spread_by_time_bp": {
+        "09:30": 1.0170353419786542,
+        "09:31": 1.016828511870548,
+        "09:32": 1.0171387885867778,
+        "09:33": 1.0163118044621287,
+        "09:34": 1.0165184243955177
+      }
+    },
+    "DBC": {
+      "valid_minute_quotes": 5,
+      "median_spread_bp": 3.47282514325458,
+      "p90_spread_bp": 6.939145513602543,
+      "median_bid_size_shares": 1600.0,
+      "median_ask_size_shares": 2000.0,
+      "median_spread_by_time_bp": {
+        "09:30": 6.9348127600565626,
+        "09:31": 3.469210754552649,
+        "09:32": 3.4704147145589324,
+        "09:33": 6.94203401596653,
+        "09:34": 3.47282514325458
+      }
+    }
+  },
+  "method": "Valid uncrossed historical SIP quotes are sampled as the last quote per minute over a five-minute opening window.",
+  "limitations": [
+    "Five minutes on one date is a small descriptive sample, not a stable spread estimate.",
+    "Top-of-book quotes omit depth, queue priority, hidden liquidity, latency and the dealer's own executions.",
+    "The sample cannot establish strategy performance or profitability.",
+    "No dealer orders, fills, fees, hedges or realized P&L are observed."
+  ]
+}

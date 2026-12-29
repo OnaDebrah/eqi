@@ -1,0 +1,24 @@
+{
+  "experiment_id": "C48-MKT-WF-01",
+  "generated_at_utc": "2026-12-12T22:31:04.033730+00:00",
+  "input_snapshot": "market-pilot-20261212T152702Z",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T152702Z/01_yahoo_finance_yfinance_SPY.json": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "datasets/raw/market-pilot-20261212T152702Z/02_yahoo_finance_yfinance_QQQ.json": "9d62bc30b454db14ca623476ba2cb8f7a763996b009282b576637b7e7d3b53c9",
+    "datasets/raw/market-pilot-20261212T152702Z/03_yahoo_finance_yfinance_IWM.json": "52bd7b336ae3413e73a25a42d174bdffca5d85dda35f7ab37db6198d55c4185c",
+    "datasets/raw/market-pilot-20261212T152702Z/04_yahoo_finance_yfinance_EFA.json": "53b42c24895b9e56b4480dc3e77bdae524c06ba1c73f2018d05638b9f29ca0ea",
+    "datasets/raw/market-pilot-20261212T152702Z/05_yahoo_finance_yfinance_EEM.json": "65a36d0baa49df2daf0aa802a456546438d3ccf673703033904c5f909c5737f5",
+    "datasets/raw/market-pilot-20261212T152702Z/06_yahoo_finance_yfinance_TLT.json": "b73604a7edaeabe4f1838fa8f17085fb79827245e71e587a3507a4d922e1665e",
+    "datasets/raw/market-pilot-20261212T152702Z/07_yahoo_finance_yfinance_IEF.json": "c07c2e231658231c88b6f258e3135aabdc2f20eb227293722199e042f5bfbbf6",
+    "datasets/raw/market-pilot-20261212T152702Z/08_yahoo_finance_yfinance_LQD.json": "ca35f9804ee6e0c5c42db4207f5c66c59caad7ab1cce4c2a5230ce44b44e005d",
+    "datasets/raw/market-pilot-20261212T152702Z/09_yahoo_finance_yfinance_GLD.json": "2e080cf8966dd1b743b556f9ace2a5c1ba1c5b8cb5ff72862120735d678d6c26",
+    "datasets/raw/market-pilot-20261212T152702Z/10_yahoo_finance_yfinance_VNQ.json": "3d551830f95849861add8fe224ea575afe4fc019390b67e70747682b081f7836",
+    "datasets/raw/market-pilot-20261212T152702Z/11_yahoo_finance_yfinance_DBC.json": "a4d9a5f67179c93593b14d94eb215a8e334591aba98568f97c28155fdc042663",
+    "research/experiments/ch48/run_market_walkforward.py": "440a59d4d63e966f8d3085618eec721cd9af14b1dd38156393e4298c1caae67d"
+  },
+  "outputs": {
+    "market_walkforward_metrics.json": "7a1f9e7e42945ca9054955edfeb79fa14df02588febba1ac64dc6fa1c5a52d29",
+    "market_walkforward_table.tex": "93f4c755bf01ee979edcd6b6f664c776e32497a4e8557726004a2abcf538e646",
+    "market_walkforward_paths.pdf": "fd201bc36fddf28433e399224fb2147c5e54714d26bd7af43140141666dd33ca"
+  }
+}

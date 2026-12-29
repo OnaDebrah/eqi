@@ -1,0 +1,29 @@
+{
+  "run_utc": "2026-12-11T08:06:08.126955+00:00",
+  "git_head": "b3e9961c316317fba2ffd1ab1fc37ac65d88d997",
+  "python": "3.15.2 (main, Oct 25 2026, 16:57:51) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "cpp_compile": "c++ -std=c++20 -O2 -Wall -Wextra -pedantic -I evoquant/cpp/include evoquant/cpp/tests/simulate_market_making.cpp -o /tmp/qie-ch40-simulator",
+  "cpp_run": "/tmp/qie-ch40-simulator research/experiments/ch40/simulation.csv",
+  "python_command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch40/analyze.py",
+  "inputs": {
+    "research/experiments/ch40/protocol.md": "4dd718fa4e1ceafacb7783cd0a2d40ffa93b09caef549cae29f1691a642cbf4a",
+    "evoquant/cpp/include/evoquant/market_making/simulator.hpp": "984e358114c3a98b8333f192899fd9367fae0354fdb811fb7f54054e284a2e8b",
+    "evoquant/cpp/tests/simulate_market_making.cpp": "fa6c983dc941cb1328697364ec5bf75c8f08f4b939ce000e6400880ad113b1aa",
+    "research/experiments/ch40/analyze.py": "3692e4102ea81b4fe57a247b0ee8b02a68d50b6b8de9750f9d579e89efeefbe8"
+  },
+  "outputs": {
+    "research/experiments/ch40/simulation.csv": "3b69b01b4cb6a86bd7c40013c8ae7d27a1035138d4f2476259bc2750eda32638",
+    "research/experiments/ch40/example_path.csv": "0e0f5efe888e777c3ff9b4294ebe202afc7934900836400386df294b6ec57617",
+    "research/experiments/ch40/paired_table.tex": "3ffb6eaf00f8a33f0927444df73920e97794d2f9fe69ba5c2df79908c68f9d02",
+    "research/experiments/ch40/summary.csv": "902f913bac4b6ef84d54ad57ea064b5ac26dfe4a699021eea4319a8714dccf44",
+    "research/experiments/ch40/paired.csv": "bc36a47bc16a74e109caaab4565c2478cae06f1fae9e7060f611efc156b8bf8d",
+    "research/experiments/ch40/summary_table.tex": "3a8911d1b85130b300ea095755cefbd6db1c17a89ca834cac05ba723cc6825b6",
+    "research/experiments/ch40/pnl_comparison.pdf": "e2f0d0bbc0c786ad617cd3dd9746921d61194c5129ce890f12dcb479e430d20a",
+    "research/experiments/ch40/inventory_summary.pdf": "88439a4184a1184d49ba7553788afc8474503a7d76f05f287f609a3a648feaab",
+    "research/experiments/ch40/example_path.pdf": "017ee14f77e92014f7badcc1f444d9dd645ad6d4b9d0a7c9caf0252f08da429c"
+  }
+}

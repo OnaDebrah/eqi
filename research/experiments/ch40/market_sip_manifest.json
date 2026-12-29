@@ -1,0 +1,11 @@
+{
+  "experiment_id": "C40-MKT-QUOTE-01",
+  "snapshot": "datasets/raw/chapter40-sip-quotes-20261211",
+  "source_manifest_sha256": "7dd8b1dd8ce2e654566b717b9b7d41c777c3c36db490c66b0c2f8aec5676244f",
+  "script_sha256": "49b14fb22f8ee7c80bba9306a396ce1e7dbd042b3280bbe35402460fcb6c3bb2",
+  "outputs": {
+    "market_sip_spreads.pdf": "1a1464ff31b5f2484cbf10b730294b1dc3d283f77d26596de8db999e70d6d741",
+    "market_sip_spreads.tex": "1b8d15bbd4f7bc535fe4cf2f763d1c1378df66b4066addca105fa25edd790a8c",
+    "market_sip_spreads.json": "7a10f1f5ad71928fd8e38dea1a40f49ab1ccce9db9f813cb108293d18605ab50"
+  }
+}

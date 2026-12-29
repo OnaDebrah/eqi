@@ -1,0 +1,22 @@
+{
+  "break_aware_pnl": 0.5590500681063619,
+  "break_aware_window": -0.08881879784651227,
+  "break_static_pnl": 0.0854397946658283,
+  "break_static_window": -0.09173873142956075,
+  "cost_0_sharpe": 0.6,
+  "cost_10_sharpe": 0.58,
+  "exit_best": "0.61",
+  "ou_failures": 0,
+  "ou_hl_mean": 0.29915663742686044,
+  "ou_hl_sd": 0.08851458786557725,
+  "ou_theta_mean": 2.5197499441187987,
+  "vr_ou_k10": "0.97",
+  "xs_mom_persistent": 5.52,
+  "xs_mom_transitory": 0.32,
+  "xs_rev_persistent": -7.42,
+  "xs_rev_transitory": 1.32,
+  "z_best_entry": 1.5,
+  "z_best_frac_positive": 0.99,
+  "z_best_lookback": 252,
+  "z_best_sharpe": 0.598206356673643
+}

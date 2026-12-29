@@ -1,0 +1,12 @@
+{
+  "experiment_id": "C62-REAL-SEC-01",
+  "inputs": {
+    "source_excerpt_sha256": "46f8c8fa8db0e6c3f927a31e302b93bcd5df0ee148556942e79816cb8d52f9e8",
+    "runner_sha256": "f255ec93f0d6104c1f31b34ab5cbf404b0054374e8f37e5dba23e27f159e4be4"
+  },
+  "outputs": {
+    "request_record.json": "ff032934bafea96b9fa8088f805828dea0965793dbba2866c004f343d13573bd",
+    "model_response.json": "f3dca1d861f6efe307fd0158d25df79c5efcaff20bd48c18e449d66881daa8b2",
+    "metrics.json": "cf028a3fc3c7b0d84b51bbdbb21c87bd967e25f9bf15e2819cfb3e93cec28910"
+  }
+}

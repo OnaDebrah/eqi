@@ -1,0 +1,105 @@
+{
+  "experiment_id": "C53-MKT-REGIME-01",
+  "status": "exploratory_frozen_kmeans_market_state_illustration",
+  "source": "Cached Yahoo Finance daily adjusted-close bars converted to log returns",
+  "snapshot_id": "market-pilot-20261212T152702Z",
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "LQD",
+    "GLD",
+    "VNQ",
+    "DBC"
+  ],
+  "universe_rule": "Eleven current ETF symbols; cross-asset risk proxies with differing inception dates, not point-in-time or survivorship-free.",
+  "observation_unit": "calendar month; trailing 63 common trading-session returns per feature row",
+  "features": [
+    "spy_vol_63d",
+    "mean_pairwise_corr_63d",
+    "cross_asset_dispersion_63d"
+  ],
+  "feature_definitions": {
+    "spy_vol_63d": "annualized standard deviation of trailing 63 daily SPY log returns",
+    "mean_pairwise_corr_63d": "mean off-diagonal correlation of trailing 63 daily returns across the 11 ETFs",
+    "cross_asset_dispersion_63d": "annualized mean daily cross-sectional standard deviation across ETF returns over the same window"
+  },
+  "outcomes": {
+    "next_month_spy_vol": "annualized realized SPY volatility over the following complete calendar month",
+    "next_month_mean_pairwise_corr": "mean off-diagonal correlation across ETFs during following complete calendar month"
+  },
+  "sample": {
+    "daily_start": "2006-02-06",
+    "daily_end": "2026-12-11",
+    "training_end": "2014-12",
+    "holdout_start": "2015-01",
+    "holdout_end": "2026-10",
+    "training_months": 104,
+    "holdout_months": 142,
+    "holdout_high_profile_months": 3,
+    "higher_volatility_holdout_months": [
+      "2020-03",
+      "2020-04",
+      "2020-05"
+    ],
+    "holdout_cluster_transition_rate": 0.014184397163120567
+  },
+  "method": {
+    "algorithm": "k-means with Euclidean distance, 50 random starts, max 300 iterations",
+    "k": 2,
+    "seed": 530053,
+    "scaling": "training-only mean and sample standard deviation",
+    "fit": "training period through 2014-12; centers frozen for 2015 onward",
+    "state_naming": "the cluster with the higher training-only standardized SPY-volatility centroid is called higher-volatility; cluster identifiers are otherwise arbitrary",
+    "training_objective_sse": 166.39045610111614,
+    "iterations_best_restart": 4
+  },
+  "state_summary": {
+    "training": {
+      "lower training-volatility centroid": {
+        "months": 93,
+        "occupancy": 0.8942307692307693,
+        "mean_current_spy_vol": 0.14632729342919307,
+        "mean_current_pairwise_corr": 0.24086895884051618
+      },
+      "higher training-volatility centroid": {
+        "months": 11,
+        "occupancy": 0.10576923076923077,
+        "mean_current_spy_vol": 0.46489128590383955,
+        "mean_current_pairwise_corr": 0.2400088517858159
+      }
+    },
+    "holdout": {
+      "lower training-volatility centroid": {
+        "months": 139,
+        "occupancy": 0.9788732394366197,
+        "mean_current_spy_vol": 0.14499811238030982,
+        "mean_current_pairwise_corr": 0.2922316408206843,
+        "mean_next_month_spy_vol": 0.1445370830973665,
+        "median_next_month_spy_vol": 0.12090896085775105,
+        "mean_next_month_pairwise_corr": 0.2895200994543705
+      },
+      "higher training-volatility centroid": {
+        "months": 3,
+        "occupancy": 0.02112676056338028,
+        "mean_current_spy_vol": 0.5791578798230209,
+        "mean_current_pairwise_corr": 0.3289741755967932,
+        "mean_next_month_spy_vol": 0.3055518448731384,
+        "median_next_month_spy_vol": 0.2916369087330185,
+        "mean_next_month_pairwise_corr": 0.2508491259330001
+      }
+    }
+  },
+  "limitations": [
+    "The cluster count is fixed at two for illustration, not selected as a discovered true regime.",
+    "State names summarize training feature centroids; they do not assert latent or causal economic regimes.",
+    "Only adjusted prices are used; no order-book liquidity, macroeconomic series, or point-in-time universe is included.",
+    "Current ETF symbols with differing inception dates create selection and survivorship limitations.",
+    "Monthly observations and rolling windows overlap; state occupancy and forward summaries are dependent; no iid confidence intervals are reported.",
+    "No policy, net strategy return, trading cost, or incremental utility test is performed."
+  ]
+}

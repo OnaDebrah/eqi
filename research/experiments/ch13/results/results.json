@@ -1,0 +1,50 @@
+{
+  "seed": 2026,
+  "synthetic": true,
+  "gmv_weights": [
+    0.7303935650675093,
+    0.21401896006894572,
+    0.05817293881068659,
+    -0.0025854639471416183
+  ],
+  "gmv_return": 0.06967825337546682,
+  "gmv_volatility": 0.11126185949782658,
+  "rolling_months": 300,
+  "fallbacks": 102,
+  "results": {
+    "equal": {
+      "annual_arithmetic_return": 0.11443727340917824,
+      "annual_volatility": 0.15475774209449014,
+      "annual_sharpe": 0.61022648774184,
+      "mean_monthly_turnover": 0.03524438395984351
+    },
+    "gmv": {
+      "annual_arithmetic_return": 0.10384118773426401,
+      "annual_volatility": 0.12330051701082573,
+      "annual_sharpe": 0.6799743404717661,
+      "mean_monthly_turnover": 0.05697104761511915
+    },
+    "long_only_gmv": {
+      "annual_arithmetic_return": 0.10466659914991172,
+      "annual_volatility": 0.12173629463805412,
+      "annual_sharpe": 0.6954918366921067,
+      "mean_monthly_turnover": 0.04406177011537752
+    },
+    "tangency": {
+      "annual_arithmetic_return": 0.08703976304875932,
+      "annual_volatility": 0.1752741827717897,
+      "annual_sharpe": 0.3824850984246,
+      "mean_monthly_turnover": 0.4685529676424351
+    }
+  },
+  "demand_std": [
+    4.135849675974507,
+    2.5976855874685674,
+    2.0871753175793764,
+    1.6659114359293652
+  ],
+  "environment": {
+    "python": "3.15.2",
+    "numpy": "2.5.5"
+  }
+}

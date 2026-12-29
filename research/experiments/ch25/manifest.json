@@ -1,0 +1,38 @@
+{
+  "run_utc": "2026-12-10T17:21:31.725901+00:00",
+  "chapter": 25,
+  "experiments": [
+    "C25-SIGNAL-01",
+    "C25-PERF-01",
+    "C25-VOL-01",
+    "C25-COST-01",
+    "C25-CRISIS-01"
+  ],
+  "git_head": "ec02fa96092ddb7eb138df7c6ed6cf82cdf9f147",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch25/run.py",
+  "inputs": {
+    "research/experiments/ch25/run.py": "9d461f34106a834b6f8884bf3af440358d8c226a00e34630097c7006323cb99e",
+    "research/experiments/ch25/protocol.md": "ae1a141228e4f2ab37674274becfa4ba3be7f7fcbf86f843add39ff51540e79f",
+    "evoquant/python/evoquant/strategies/trend.py": "ae0567df95201888b2428b21e328e2b5a428adea45b4b6aa3fc5b611483dabc8"
+  },
+  "outputs": {
+    "assets.tex": "75a2b5c5e26901c66835bd01da961f7ec569f5f1477307e17096f46ef8d08919",
+    "costs.pdf": "5c18c1a6fd27ac6a79262debf4658b84cfd9659e9bf5644a978de46e7532f635",
+    "costs.tex": "067ba330bfc464a3b7f3504a13d15858f5f638fcb594b3ec3b8928dd0b6ec579",
+    "crisis.tex": "ef34e6d2d41a87baf8795138d61b90ea2eb0fd6fc929d61496000038072dab40",
+    "crisis_path.pdf": "fd8acc9e0e5c9c5f31b1aba17a9d65ffffd509e4fdd70c795eab151581447395",
+    "drawdown.pdf": "eeb7d528cdb248b0e71b38f422ee48a2421cabd4c7561bb4a7efa1195e54cacf",
+    "equity.pdf": "9a9a6dce3e2870a2aa067c3e1315c108e2e7c81fc365228044467c2e87bfa52f",
+    "lookbacks.tex": "f7ce1e59ac1f147562860d9014c62f521f209358a72ea930f2e425f26eff1827",
+    "performance_matrix.tex": "a676f19dbd3f98654a5dd52adfad425d169d07da7a8da9a84d18214883bb78e9",
+    "signal_corr.tex": "1ffa9768e71824cdd0a1d19e6faa003302e0864769ae9a6d86eaa1246cde4cf1",
+    "signals.tex": "5f1ac6b94fce6122221c2fb916dd6a909be742b036942b7f50f55841ed67e473",
+    "trend_detail.tex": "d5b04fd562ce46c1aa1f5738e40f0cabd96c956857ba10c0798cb5d56e2ce521",
+    "vol_target.tex": "0f130cfbc0aa7a51f017d337188edcc7ed1cf0fdef71b0ddb6f55e1c5f06f9bd"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "experiment_id": "C69-MKT-ALLOC-01",
+  "title": "Fixed multi-asset allocation rules on an ETF return panel",
+  "status": "registered_before_execution",
+  "registered_on": "2026-12-13",
+  "purpose": "Connect the synthetic strategy-sleeve allocation study to a descriptive historical multi-asset ETF allocation example, with rules frozen before holdout evaluation.",
+  "data": {
+    "source": "Cached Yahoo Finance adjusted-close bars in market-pilot-20261212T152702Z",
+    "assets": ["SPY", "QQQ", "IWM", "EFA", "EEM", "TLT", "IEF", "LQD", "GLD", "VNQ", "DBC"],
+    "sampling": "Monthly last available adjusted close; inner-aligned through November 2026; exclude incomplete December 2026.",
+    "target": "Following-month adjusted return.",
+    "common_decision_start": "2009-02",
+    "validation_diagnostic": ["2014-01", "2019-12"],
+    "locked_holdout_decisions": ["2020-01", "2026-10"],
+    "estimation_window": "Trailing 36 monthly returns through the decision month; no future data."
+  },
+  "methods": {
+    "equal_weight": "Fixed 1/11 weight per ETF, monthly rebalance.",
+    "inverse_volatility": "Inverse trailing 36-month sample volatility, long-only, maximum asset weight 0.35.",
+    "risk_parity": "Twenty-iteration equal-risk-contribution update from trailing 36-month covariance shrunk 15% toward its diagonal; long-only, maximum weight 0.35.",
+    "ewma_tilt": "Softmax of trailing 36-month exponentially weighted mean returns (decay 0.94, temperature 0.02); long-only, maximum weight 0.35.",
+    "reference": "SPY buy-and-hold; included as a descriptive fixed benchmark."
+  },
+  "cost_and_metrics": {
+    "transaction_cost": "10 basis points per unit one-way turnover; one-way turnover is half L1 change in risky asset and cash weights. Scenario only, not measured execution costs.",
+    "primary_outcome": "Annualized certainty-equivalent return, 12*(mean monthly net return - 0.5*4*sample variance).",
+    "secondary_outcomes": ["annualized geometric return", "annualized volatility", "zero-risk-free Sharpe", "maximum drawdown", "annualized one-way turnover", "terminal wealth"],
+    "uncertainty": "Paired circular six-month moving-block bootstrap, resampling monthly portfolio outcomes, 2,000 draws; descriptive given one historical path."
+  },
+  "hypotheses": [
+    "Risk-based and return-tilted allocations may differ from equal weight in holdout CE, volatility, and turnover; no ranking direction is prespecified.",
+    "Risk-based and return-tilted weights will create nonzero monthly turnover relative to fixed equal weights."
+  ],
+  "analysis_plan": "All method definitions are fixed. Validation is diagnostic only and does not tune the methods. Evaluate all prespecified methods on identical locked holdout decision months. Initialize holdout portfolios from cash and charge initial turnover. No holdout-based selection.",
+  "limitations": [
+    "The current ETF products form a retrospective universe; point-in-time fund membership and delistings are unavailable in this panel.",
+    "Adjusted monthly prices do not model execution, spreads, market impact, borrow, taxes, financing or capacity; turnover cost is a scenario.",
+    "One historical holdout path does not estimate future performance; block intervals are descriptive and have limited calibration.",
+    "The study compares asset allocation proxies, not the actual strategy return streams from Chapters I and II.",
+    "December 2026 is incomplete at retrieval and excluded."
+  ]
+}

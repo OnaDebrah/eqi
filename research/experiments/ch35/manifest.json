@@ -1,0 +1,37 @@
+{
+  "run_utc": "2026-12-28T06:11:37.626902+00:00",
+  "chapter": 35,
+  "experiments": [
+    "C35-EST-01",
+    "C35-DELAY-01",
+    "C35-ALLOC-01",
+    "C35-CP-01",
+    "C35-UNC-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch35/run.py",
+  "inputs": {
+    "research/experiments/ch35/run.py": "4d28eb6226546d3de69e59aa33834daeada51ed2c285921c4a4b55fbcf12a57b",
+    "research/experiments/ch35/protocol.md": "7ef5f2151df4f3ce697ab57cc3c04a376f28049e077fb93af5a83b7f3a857cb2",
+    "evoquant/python/evoquant/strategies/regimes.py": "c7a9ded4836896afd65a4a7cb8491dd46fe93e86f6eb111281bcf8ba1523c228",
+    "evoquant/python/evoquant/strategies/reversion.py": "c1d4c8dcc3ed11247f76c76d8e004b8e9125e118b97dd8e2bb566fdd896e768d",
+    "evoquant/python/evoquant/sampling.py": "f2b1e36583364deff59edc1482630aeb9bb7e1da82e73112220ee7732f079e94"
+  },
+  "outputs": {
+    "allocation.pdf": "60303a2cb0876c8b6cacf668cb583c11f43338dad2f6574e334c9cfd2c82feac",
+    "allocation.tex": "2288206e3deeff585b974eaeee3ecbdb4bf38f285c9d4ad91ad6cc22744915fd",
+    "changepoint.tex": "d399e69589e48cda3447738237bd4b4659ace2cfbf1929d7ed7bb977ec118b49",
+    "delay.tex": "2b7d0e1179a11470884fb9c2d8d6dbba866c3dd50628bd05a2e350ebae895521",
+    "estimation.tex": "12656f9865dcad208d9f68e3520760bd1b30551fa4585558f78e2f8211e12533",
+    "filter.pdf": "17825d4e7c3f4d697b8355a798e72c30dafab3e53ce81b70e37db547df0fcf95",
+    "market_allocation.tex": "533aef559f5606f9f5995b38afde93c24b50d02b56156c2c0b2365a6322eccd5",
+    "market_regimes.pdf": "5210327895d47a3918a66c5348f98d11859c33fa12ba607c14d18ba832cf9c27",
+    "regimes.pdf": "40f0157a968930303cd4f074fda733d55e78ca5e4d3a1a844c894f5df5ee9455",
+    "uncertainty.tex": "eff6ffc5f5af21b217ca3e4026c42399a5e92c0a7ff25e482aceb321ade3b291"
+  }
+}

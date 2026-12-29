@@ -1,0 +1,75 @@
+{
+  "experiment_id": "C67-PLAT-01",
+  "python_version": "3.15.2",
+  "host_platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "replications": 5,
+  "events_per_replication": 200000,
+  "accounts": 1000,
+  "checkpoint_interval": 25000,
+  "crash_position": 173000,
+  "per_replication": [
+    {
+      "replication": 0,
+      "direct_seconds": 0.21826853598759044,
+      "event_log_seconds": 4.343281831999775,
+      "direct_events_per_second": 916302.476190938,
+      "event_log_events_per_second": 46048.128520343824,
+      "event_log_to_direct_throughput_ratio": 0.05025428798551927,
+      "recovery_events_replayed": 23000,
+      "recovery_matches_clean_replay": true,
+      "ledger_conservation_pass": true
+    },
+    {
+      "replication": 1,
+      "direct_seconds": 0.22916046899626963,
+      "event_log_seconds": 9.01520245699794,
+      "direct_events_per_second": 872750.8757335267,
+      "event_log_events_per_second": 22184.748590393825,
+      "event_log_to_direct_throughput_ratio": 0.025419336957694903,
+      "recovery_events_replayed": 23000,
+      "recovery_matches_clean_replay": true,
+      "ledger_conservation_pass": true
+    },
+    {
+      "replication": 2,
+      "direct_seconds": 0.31643502999213524,
+      "event_log_seconds": 2.86190952299512,
+      "direct_events_per_second": 632041.275597619,
+      "event_log_events_per_second": 69883.41119557504,
+      "event_log_to_direct_throughput_ratio": 0.11056779658812255,
+      "recovery_events_replayed": 23000,
+      "recovery_matches_clean_replay": true,
+      "ledger_conservation_pass": true
+    },
+    {
+      "replication": 3,
+      "direct_seconds": 0.07539808101137169,
+      "event_log_seconds": 3.0145142349938396,
+      "direct_events_per_second": 2652587.4043112,
+      "event_log_events_per_second": 66345.68106473338,
+      "event_log_to_direct_throughput_ratio": 0.025011685178366976,
+      "recovery_events_replayed": 23000,
+      "recovery_matches_clean_replay": true,
+      "ledger_conservation_pass": true
+    },
+    {
+      "replication": 4,
+      "direct_seconds": 0.07990767899900675,
+      "event_log_seconds": 2.019604747998528,
+      "direct_events_per_second": 2502888.3644898008,
+      "event_log_events_per_second": 99029.27798035943,
+      "event_log_to_direct_throughput_ratio": 0.03956599878178984,
+      "recovery_events_replayed": 23000,
+      "recovery_matches_clean_replay": true,
+      "ledger_conservation_pass": true
+    }
+  ],
+  "median_event_log_to_direct_throughput_ratio": 0.03956599878178984,
+  "ratio_range": [
+    0.025011685178366976,
+    0.11056779658812255
+  ],
+  "recovery_replay_count": 23000,
+  "all_exact_reconciliation_checks_passed": true,
+  "interpretation": "Local synthetic microbenchmark; timings are host and filesystem specific, not production capacity evidence."
+}

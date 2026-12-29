@@ -1,0 +1,94 @@
+{
+  "seed": 2026,
+  "n": 1600,
+  "formation": 400,
+  "alpha": 0.49182039985825454,
+  "beta": 0.9049271163900243,
+  "ou": {
+    "kappa": 0.08403464132729789,
+    "theta": -0.00014431324635132665,
+    "sigma": 0.012387308926413945,
+    "half_life": 8.248350556531532
+  },
+  "cointegration_p": 0.005309077496594197,
+  "independent_p": 0.06299689812755196,
+  "scenarios": {
+    "stable_0": {
+      "total_return": 0.4542339903524968,
+      "sharpe_zero_cash": 1.6817536712887493,
+      "max_drawdown": 0.03310802567172055,
+      "mean_turnover": 0.022948956638225528,
+      "fees_initial_nav": 0.01834963709028024,
+      "entries": 14
+    },
+    "stable_0.001": {
+      "total_return": 0.41524911200986137,
+      "sharpe_zero_cash": 1.5569524848355094,
+      "max_drawdown": 0.033140700903180886,
+      "mean_turnover": 0.022959942765087483,
+      "fees_initial_nav": 0.05088141898585209,
+      "entries": 14
+    },
+    "stable_0.005": {
+      "total_return": 0.2688103395358856,
+      "sharpe_zero_cash": 1.0391768596131232,
+      "max_drawdown": 0.03552723310195882,
+      "mean_turnover": 0.02300410228434279,
+      "fees_initial_nav": 0.17251622726721666,
+      "entries": 14
+    },
+    "break_0": {
+      "total_return": 0.10436665397286005,
+      "sharpe_zero_cash": 0.5976781715406292,
+      "max_drawdown": 0.0753397322624999,
+      "mean_turnover": 0.019813581658820256,
+      "fees_initial_nav": 0.009082624948951968,
+      "entries": 12
+    },
+    "break_0.001": {
+      "total_return": 0.07851796854044357,
+      "sharpe_zero_cash": 0.45511830386670343,
+      "max_drawdown": 0.0856121853647025,
+      "mean_turnover": 0.019823327756828445,
+      "fees_initial_nav": 0.03522595096899317,
+      "entries": 12
+    },
+    "break_0.005": {
+      "total_return": -0.019428531865305465,
+      "sharpe_zero_cash": -0.08604178828364208,
+      "max_drawdown": 0.12578155058581242,
+      "mean_turnover": 0.019862506776835067,
+      "fees_initial_nav": 0.13420041814148162,
+      "entries": 12
+    },
+    "independent_0": {
+      "total_return": 0.373412550377068,
+      "sharpe_zero_cash": 0.9019252940983177,
+      "max_drawdown": 0.09074337434322,
+      "mean_turnover": 0.016208314301167936,
+      "fees_initial_nav": 0.028376400727558683,
+      "entries": 10
+    },
+    "independent_0.001": {
+      "total_return": 0.3473633231392099,
+      "sharpe_zero_cash": 0.8487607610837793,
+      "max_drawdown": 0.09537314408667075,
+      "mean_turnover": 0.016215962253967903,
+      "fees_initial_nav": 0.053337650404987516,
+      "entries": 10
+    },
+    "independent_0.005": {
+      "total_return": 0.24755300289023863,
+      "sharpe_zero_cash": 0.6329496050432963,
+      "max_drawdown": 0.11375942331476685,
+      "mean_turnover": 0.01624670362515828,
+      "fees_initial_nav": 0.1487393293528901,
+      "entries": 10
+    }
+  },
+  "kalman_innovation_rmse": 0.030023134777852678,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5"
+  }
+}

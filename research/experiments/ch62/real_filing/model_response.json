@@ -1,0 +1,32 @@
+{
+  "id": "09878620-2d1e-4ad5-ae3f-dc135419ce0b",
+  "object": "chat.completion",
+  "created": 1797129341,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"answers\":[{\"id\":\"Q1\",\"answer\":209586,\"unit\":\"USD millions\",\"citation\":\"iPhone: 209,586; 4%; 201,183; —; 200,583.\",\"page\":22,\"abstain\":false},{\"id\":\"Q2\",\"answer\":96169,\"unit\":\"USD millions\",\"citation\":\"Services: 109,158; 14%; 96,169; 13%; 85,200.\",\"page\":22,\"abstain\":false},{\"id\":\"Q3\",\"answer\":34550,\"unit\":\"USD millions\",\"citation\":\"Research and development: FY2025 34,550; change 10%; FY2024 31,370; change 5%; FY2023 29,915.\",\"page\":24,\"abstain\":false},{\"id\":\"Q4\",\"answer\":13.5,\"unit\":\"percent\",\"citation\":\"Services: 109,158; 14%; 96,169; 13%; 85,200.\",\"page\":22,\"abstain\":false,\"calculation\":\"((109158 - 96169) / 96169) * 100 = 13.5064%, rounded to one decimal place = 13.5%\"},{\"id\":\"Q5\",\"answer\":75.4,\"unit\":\"percent\",\"citation\":\"Services FY2025 75.4%; FY2024 73.9%; FY2023 70.8%.\",\"page\":23,\"abstain\":false},{\"id\":\"Q6\",\"answer\":null,\"unit\":\"percent\",\"citation\":null,\"page\":null,\"abstain\":true}]}",
+        "reasoning_content": "We need answer JSON only. Need parse. Need include answers array each id, answer number/null, unit, citation verbatim short evidence span or null, page 22/23/24 or null, abstain boolean. For calculations show formula in separate calculation field. Need answer only from excerpt. Need Q1 iPhone net sales FY2025 = 209,586 USD millions page22 citation \"iPhone: 209,586; 4%; 201,183; —; 200,583.\" Good.\n\nQ2 Services net sales FY2024 = 96,169 USD millions page22 citation \"Services: 109,158; 14%; 96,169; 13%; 85,200.\" Good.\n\nQ3 R&D expense FY2025 = 34,550 USD millions page24 citation \"Research and development: FY2025 34,550; change 10%; FY2024 31,370; change 5%; FY2023 29,915.\" Good.\n\nQ4 calculate FY2025 Services net-sales growth over FY2024 percentage using reported amounts and rounding one decimal. 109,158 vs 96,169. Growth = (109158 - 96169)/96169 *100. Difference = 12,989. /96,169 = 0.135058? Let's compute. 96,169 * 0.135 = 12,982.815. Difference 12,989 => 0.135064. Percent 13.5064% -> 13.5%. Check reported change says 14%, but calculated 13.5. Need answer 13.5 unit percent. Citation maybe \"Services: 109,158; 14%; 96,169; 13%; 85,200.\" page 22. calculation field formula. Need include calculation separate. Good.\n\nQ5 Services gross-margin percentage FY2025 = 75.4%. Page23 citation \"Services FY2025 75.4%; FY2024 73.9%; FY2023 70.8%.\" Unit percent. Good.\n\nQ6 iPhone gross margin percentage FY2025. Evidence does not state. Abstain true answer null unit maybe \"percent\"? citation null page null? Need answer null, unit \"percent\", citation null, page null, abstain true. Could set unit null? Schema says unit. Use \"percent\". Since no evidence. Must not infer. Good.\n\nNeed JSON with type json_object? It says response must strictly adhere schema {\"type\":\"json_object\"}. So top-level object. Include answers array. For Q4 calculation field. For others maybe omit calculation? Each entry must have id, answer, unit, citation, page, abstain. Additional calculation allowed for Q4. Could include calculation only Q4. Need ensure valid JSON. Let's craft concise. Citation must be verbatim short evidence span. For Q3 citation exact from evidence: \"Research and development: FY2025 34,550; change 10%; FY2024 31,370; change 5%; FY2023 29,915.\" It is verbatim. Page 24. Q5 citation \"Services FY2025 75.4%; FY2024 73.9%; FY2023 70.8%.\" Verbatim? Evidence says \"Gross margin percentage: Services FY2025 75.4%; FY2024 73.9%; FY2023 70.8%.\" Short span yes. Q1 citation \"iPhone: 209,586; 4%; 201,183; —; 200,583.\" good. Q2 \"Services: 109,158; 14%; 96,169; 13%; 85,200.\" good. Q4 citation same. Page 22.\n\nNeed final only JSON."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 713,
+    "completion_tokens": 1130,
+    "total_tokens": 1843,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 791
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 713
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

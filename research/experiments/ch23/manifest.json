@@ -1,0 +1,39 @@
+{
+  "run_utc": "2026-12-29T00:23:57.367137+00:00",
+  "chapter": 23,
+  "experiments": [
+    "C23-CURVE-01",
+    "C23-CAL-01",
+    "C23-HEDGE-01",
+    "C23-CREDIT-01"
+  ],
+  "git_head": "b4925f3297bd307ff34f8a78e3451daa4737051f",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-26.5.1-x86_64-i386-64bit-Mach-O",
+  "command": "PYTHONPATH=evoquant/python MPLCONFIGDIR=/tmp/qie-mpl .venv/bin/python research/experiments/ch23/run.py",
+  "inputs": {
+    "research/experiments/ch23/run.py": "a53b21e063d0889fd3f831f58ee9fef9c7331293cb9b209dcb9dabc5013b0739",
+    "research/experiments/ch23/protocol.md": "82d36500fc1a2616d56469371e54af661bea9f03706f4d89ad7bf61cc84c0dfc",
+    "evoquant/python/evoquant/pricing/rates.py": "a43b4ae299bb3bab53a43b734156ee5aaaac3bc614844971177d10013b6deec0",
+    "evoquant/python/evoquant/pricing/credit.py": "f6d31d501d38825c3fb88495cfd28a2da18f0450705d81250a610b8c0bd3bf34"
+  },
+  "outputs": {
+    "bond_risk.tex": "b50f22e45494e2200a1fccb1c7abe5605c5bbb1ab7fe54ee5126c36c5a08d7cf",
+    "calibration.csv": "13938ec18b22a80bd9cc01b278dd9b12d7fbbf225922a332c12d762c3602e7cc",
+    "calibration.tex": "2094fe470c8fedeb2b72cd54a1c4d5bdb085b8593e7da990a8831087806c3170",
+    "credit.pdf": "420bc0a6a00bb9652205a1404b90be59fd969b00f140554e972dbd44c1270984",
+    "credit_compare.tex": "ea36f932be3731d62ffb5ebb72be364db4b526d458f85971f92158463f13f5ec",
+    "credit_merton.tex": "618b1f0ba563dea049c49de29da70f626eb97c33cfa792c71e097bad757fcfab",
+    "credit_recovery.tex": "7fb276852f4dd81f3f6b3879814444bbd08982c429cfcf00892a8fca0c94cef8",
+    "curve_fit.pdf": "8ab8c1c6ecb3c43547cc6d1ec456345cc1eefd7a4e3d390f07779a3ae81b37db",
+    "curve_noise.csv": "98bcf7d25093944c0c1e84c4d7a4754974d3285bf640f96554427a36b47c3bed",
+    "curve_noise.tex": "5fe1fa1c1f9938027b079570e8476f8867a0a9c9872f454ab284ebdf9408b0f0",
+    "hedge.pdf": "84b47d29df87f4e9950ca377fa8a417c346b858ee17b21fec9b7d484e28347b0",
+    "hedge_parallel.tex": "ed1a27d8ca07a35ad16a53c4c246cba02f87b40b4efdf951e403984cdd289663",
+    "hedge_residual.tex": "988d75531593191d65caaad0c3896c3dc6438935d476d9328937b57070364bf8",
+    "shortrate.pdf": "27243751499d6ea9f26b12e3d1cc8067809f82e70f3402a59a0059cd36c18361"
+  }
+}

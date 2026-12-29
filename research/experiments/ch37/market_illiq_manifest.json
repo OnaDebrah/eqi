@@ -1,0 +1,17 @@
+{
+  "chapter": 37,
+  "experiment": "C37-MKT-ILLIQ-01",
+  "status": "exploratory_descriptive_market_data_illustration",
+  "generated_at_utc": "2026-12-29T01:13:46.421492+00:00",
+  "method": "Amihud daily |return| / dollar volume in USD millions, scaled by 1e6; trailing 252-session mean",
+  "inputs": {
+    "datasets/raw/market-pilot-20261212T152702Z/01_yahoo_finance_yfinance_SPY.json": "671c685d8c06bb540e48e160253603e4cc77991559227e76a127bc24c6bbeb7a",
+    "datasets/raw/market-pilot-20261212T152702Z/03_yahoo_finance_yfinance_IWM.json": "52bd7b336ae3413e73a25a42d174bdffca5d85dda35f7ab37db6198d55c4185c",
+    "research/experiments/ch37/run_market_illustration.py": "22df5c43bc23333e75dc7881325e55c46a849e42443306fefa82037328e3a7a0"
+  },
+  "outputs": {
+    "market_illiq_summary.tex": "e880fefeec4ae9a8eed822efb287c9ba4ac717dce1cf8db448211276ff5342fd",
+    "market_illiq.pdf": "eb042cf497a418b070a2399b3d3637a2340373639c44f6930aaec6c64da42051",
+    "market_illiq_metrics.json": "cafa4a22b5ee5a237b7a6c90a7eda21bf0639975b82e588b079d5e3e112045e5"
+  }
+}

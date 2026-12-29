@@ -1,0 +1,181 @@
+{
+  "experiment_id": "C59-MKT-RL-01",
+  "status": "exploratory_chronological_historical_bar_replay",
+  "source": "Cached Yahoo Finance daily adjusted-close bars",
+  "snapshot_id": "market-pilot-20261212T162009Z",
+  "assets": [
+    "GOOG",
+    "GOOGL",
+    "XOM",
+    "CVX",
+    "WMT",
+    "TGT",
+    "JPM",
+    "BAC"
+  ],
+  "universe_rule": "Eight current surviving US equities; no point-in-time or delisted universe.",
+  "data_start": "2004-08-19",
+  "data_end": "2026-12-11",
+  "state": "20-session log momentum bucketed at -2% and +2%, plus current long/cash position; shared tabular state across eight assets.",
+  "actions": {
+    "0": "cash",
+    "1": "long"
+  },
+  "event_order": "Observe close-t momentum and current position; set target position at close t; earn close-t to close-(t+1) adjusted-price return on new position; charge turnover cost on action; flatten at end of evaluation period.",
+  "transaction_cost_per_unit_turnover": 0.0005,
+  "training": {
+    "origin_end": "2013-12-31",
+    "episodes": 1000,
+    "episode_length_sessions": 252,
+    "gamma": 0.95,
+    "alpha": 0.2,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "training_asset_sessions": 18704,
+    "training_random_seed": 590259
+  },
+  "learned_policy_table": {
+    "negative": {
+      "cash": "cash",
+      "long": "cash"
+    },
+    "neutral": {
+      "cash": "cash",
+      "long": "cash"
+    },
+    "positive": {
+      "cash": "cash",
+      "long": "cash"
+    }
+  },
+  "learned_q_values": [
+    [
+      0.0018280647457024207,
+      -0.0006745606808183009
+    ],
+    [
+      0.0018794640534941713,
+      -0.0069811524720758
+    ],
+    [
+      0.002694778690744546,
+      -0.0023084703262988117
+    ],
+    [
+      0.0030233764885060385,
+      -0.002732868179241181
+    ],
+    [
+      0.003464011772236047,
+      -0.006807043512902044
+    ],
+    [
+      0.0028117655675980917,
+      -0.002259075571875464
+    ]
+  ],
+  "validation": {
+    "start": "2014-01-01",
+    "end": "2017-12-31",
+    "origins": 1006,
+    "used_for_tuning": false,
+    "metrics": {
+      "No trade": {
+        "cumulative_net_return": 0.0,
+        "annualized_geometric_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_rf_zero": 0.0,
+        "max_drawdown": 0.0,
+        "average_exposure": 0.0,
+        "turnover_per_asset_day": 0.0,
+        "trade_events_across_assets": 0
+      },
+      "Buy and hold": {
+        "cumulative_net_return": 0.5547090598451367,
+        "annualized_geometric_return": 0.11688262649540127,
+        "annualized_volatility": 0.14040992895254184,
+        "sharpe_rf_zero": 0.8576266871024657,
+        "max_drawdown": -0.14568916632470563,
+        "average_exposure": 1.0,
+        "turnover_per_asset_day": 0.0019880715705765406,
+        "trade_events_across_assets": 16
+      },
+      "Fixed momentum rule": {
+        "cumulative_net_return": 0.24260157573821317,
+        "annualized_geometric_return": 0.055917188854991196,
+        "annualized_volatility": 0.06673281212615148,
+        "sharpe_rf_zero": 0.8486535972824517,
+        "max_drawdown": -0.06232521395120216,
+        "average_exposure": 0.4128976143141153,
+        "turnover_per_asset_day": 0.09865805168986083,
+        "trade_events_across_assets": 794
+      },
+      "Q-learning": {
+        "cumulative_net_return": 0.0,
+        "annualized_geometric_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_rf_zero": 0.0,
+        "max_drawdown": 0.0,
+        "average_exposure": 0.0,
+        "turnover_per_asset_day": 0.0,
+        "trade_events_across_assets": 0
+      }
+    }
+  },
+  "holdout": {
+    "start": "2018-01-02",
+    "end": "2026-12-10",
+    "forecast_origins": 2248,
+    "metrics": {
+      "No trade": {
+        "cumulative_net_return": 0.0,
+        "annualized_geometric_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_rf_zero": 0.0,
+        "max_drawdown": 0.0,
+        "average_exposure": 0.0,
+        "turnover_per_asset_day": 0.0,
+        "trade_events_across_assets": 0
+      },
+      "Buy and hold": {
+        "cumulative_net_return": 2.486748406947049,
+        "annualized_geometric_return": 0.15028420794528863,
+        "annualized_volatility": 0.20488699692793227,
+        "sharpe_rf_zero": 0.7862188581618709,
+        "max_drawdown": -0.32386229913962405,
+        "average_exposure": 1.0,
+        "turnover_per_asset_day": 0.0008896797153024911,
+        "trade_events_across_assets": 16
+      },
+      "Fixed momentum rule": {
+        "cumulative_net_return": 0.6115885190043371,
+        "annualized_geometric_return": 0.054953016109928976,
+        "annualized_volatility": 0.10514057389744726,
+        "sharpe_rf_zero": 0.561459376317786,
+        "max_drawdown": -0.18666745322638212,
+        "average_exposure": 0.47125222419928825,
+        "turnover_per_asset_day": 0.0986432384341637,
+        "trade_events_across_assets": 1774
+      },
+      "Q-learning": {
+        "cumulative_net_return": 0.0,
+        "annualized_geometric_return": 0.0,
+        "annualized_volatility": 0.0,
+        "sharpe_rf_zero": 0.0,
+        "max_drawdown": 0.0,
+        "average_exposure": 0.0,
+        "turnover_per_asset_day": 0.0,
+        "trade_events_across_assets": 0
+      }
+    }
+  },
+  "portfolio_convention": "Eight separately funded sleeves with equal initial capital; portfolio wealth is the average of sleeve wealth, with no cross-asset rebalancing; cash return zero; long-only; no leverage.",
+  "limitations": [
+    "Historical replay is not a market simulator: actions do not affect prices and execution is assumed at the close.",
+    "The 5 bp one-way turnover charge is a stylized assumption, not measured execution cost or market impact.",
+    "Adjusted prices are retrospective; the eight symbols are current survivors without delisted securities or point-in-time eligibility.",
+    "The state is deliberately small and partially observed; no volatility, liquidity, cash, financing, borrow, or risk constraint is modeled.",
+    "Q-learning repeatedly replays sampled one-year segments from the same training period; exploration does not create independent market paths.",
+    "No statistical inference across independent market histories is available; the result is descriptive for one realized path."
+  ]
+}
